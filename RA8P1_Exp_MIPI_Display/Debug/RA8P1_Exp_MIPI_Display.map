@@ -1,0 +1,1427 @@
+     VMA      LMA     Size Align Out     In      Symbol
+       0        0        0     1 RAM_START = 0x22000000
+       0        0        0     1 RAM_LENGTH = 0x001d4000
+       0        0        0     1 FLASH_START = 0x02000000
+       0        0        0     1 FLASH_LENGTH = 0x00100000
+       0        0        0     1 DATA_FLASH_START = 0x27000000
+       0        0        0     1 DATA_FLASH_LENGTH = 0x00000000
+       0        0        0     1 SDRAM_START = 0x68000000
+       0        0        0     1 SDRAM_LENGTH = 0x08000000
+       0        0        0     1 OSPI0_CS0_START = 0x80000000
+       0        0        0     1 OSPI0_CS0_LENGTH = 0x10000000
+       0        0        0     1 OSPI0_CS1_START = 0x90000000
+       0        0        0     1 OSPI0_CS1_LENGTH = 0x10000000
+       0        0        0     1 OSPI1_CS0_START = 0x70000000
+       0        0        0     1 OSPI1_CS0_LENGTH = 0x08000000
+       0        0        0     1 OSPI1_CS1_START = 0x78000000
+       0        0        0     1 OSPI1_CS1_LENGTH = 0x08000000
+       0        0        0     1 OPTION_SETTING_OFS0_START = 0x02c9f040
+       0        0        0     1 OPTION_SETTING_OFS0_LENGTH = 0x00000004
+       0        0        0     1 OPTION_SETTING_OFS2_START = 0x02c9f044
+       0        0        0     1 OPTION_SETTING_OFS2_LENGTH = 0x00000004
+       0        0        0     1 OPTION_SETTING_SAS_START = 0x02c9f074
+       0        0        0     1 OPTION_SETTING_SAS_LENGTH = 0x00000004
+       0        0        0     1 OPTION_SETTING_OFS1_START = 0x12c9f4c0
+       0        0        0     1 OPTION_SETTING_OFS1_LENGTH = 0x00000004
+       0        0        0     1 OPTION_SETTING_OFS1_SEC_START = 0x02c9f0c0
+       0        0        0     1 OPTION_SETTING_OFS1_SEC_LENGTH = 0x00000004
+       0        0        0     1 OPTION_SETTING_OFS1_SEL_START = 0x02c9f120
+       0        0        0     1 OPTION_SETTING_OFS1_SEL_LENGTH = 0x00000004
+       0        0        0     1 OPTION_SETTING_OFS3_START = 0x12c9f4c4
+       0        0        0     1 OPTION_SETTING_OFS3_LENGTH = 0x00000004
+       0        0        0     1 OPTION_SETTING_OFS3_SEC_START = 0x02c9f0c4
+       0        0        0     1 OPTION_SETTING_OFS3_SEC_LENGTH = 0x00000004
+       0        0        0     1 OPTION_SETTING_OFS3_SEL_START = 0x02c9f124
+       0        0        0     1 OPTION_SETTING_OFS3_SEL_LENGTH = 0x00000004
+       0        0        0     1 OPTION_SETTING_BPS_START = 0x12c9f600
+       0        0        0     1 OPTION_SETTING_BPS_LENGTH = 0x00000080
+       0        0        0     1 OPTION_SETTING_BPS_SEC_START = 0x02c9f200
+       0        0        0     1 OPTION_SETTING_BPS_SEC_LENGTH = 0x00000080
+       0        0        0     1 OPTION_SETTING_OTP_FSBLCTRL0_START = 0x02e07600
+       0        0        0     1 OPTION_SETTING_OTP_FSBLCTRL0_LENGTH = 0x00000004
+       0        0        0     1 OPTION_SETTING_OTP_FSBLCTRL1_START = 0x02e07604
+       0        0        0     1 OPTION_SETTING_OTP_FSBLCTRL1_LENGTH = 0x00000004
+       0        0        0     1 OPTION_SETTING_OTP_FSBLCTRL2_START = 0x02e07608
+       0        0        0     1 OPTION_SETTING_OTP_FSBLCTRL2_LENGTH = 0x00000004
+       0        0        0     1 OPTION_SETTING_OTP_SAMR_START = 0x02e07614
+       0        0        0     1 OPTION_SETTING_OTP_SAMR_LENGTH = 0x00000004
+       0        0        0     1 OPTION_SETTING_OTP_SACC00_START = 0x02e07620
+       0        0        0     1 OPTION_SETTING_OTP_SACC00_LENGTH = 0x00000004
+       0        0        0     1 OPTION_SETTING_OTP_SACC10_START = 0x02e07630
+       0        0        0     1 OPTION_SETTING_OTP_SACC10_LENGTH = 0x00000004
+       0        0        0     1 OPTION_SETTING_OTP_SACC01_START = 0x02e07640
+       0        0        0     1 OPTION_SETTING_OTP_SACC01_LENGTH = 0x00000004
+       0        0        0     1 OPTION_SETTING_OTP_SACC11_START = 0x02e07650
+       0        0        0     1 OPTION_SETTING_OTP_SACC11_LENGTH = 0x00000004
+       0        0        0     1 OPTION_SETTING_OTP_SACC02_START = 0x02e07660
+       0        0        0     1 OPTION_SETTING_OTP_SACC02_LENGTH = 0x00000004
+       0        0        0     1 OPTION_SETTING_OTP_SACC12_START = 0x02e07670
+       0        0        0     1 OPTION_SETTING_OTP_SACC12_LENGTH = 0x00000004
+       0        0        0     1 OPTION_SETTING_OTP_SACC03_START = 0x02e07680
+       0        0        0     1 OPTION_SETTING_OTP_SACC03_LENGTH = 0x00000004
+       0        0        0     1 OPTION_SETTING_OTP_SACC13_START = 0x02e07690
+       0        0        0     1 OPTION_SETTING_OTP_SACC13_LENGTH = 0x00000004
+       0        0        0     1 OPTION_SETTING_OTP_PBPS_SEC_START = 0x02e17700
+       0        0        0     1 OPTION_SETTING_OTP_PBPS_SEC_LENGTH = 0x00000080
+       0        0        0     1 OPTION_SETTING_OTP_PBPS_START = 0x12e17780
+       0        0        0     1 OPTION_SETTING_OTP_PBPS_LENGTH = 0x00000080
+       0        0        0     1 OPTION_SETTING_OTP_ZHUK_START = 0x02e17920
+       0        0        0     1 OPTION_SETTING_OTP_ZHUK_LENGTH = 0x00000004
+       0        0        0     1 ITCM_START = 0x00000000
+       0        0        0     1 ITCM_LENGTH = 0x00020000
+       0        0        0     1 DTCM_START = 0x20000000
+       0        0        0     1 DTCM_LENGTH = 0x00020000
+90000000 90000000        0     1 .ospi0_cs1.startof
+90000000 90000000        0     1         __ddsc_OSPI0_CS1_START = .
+68000000 68000000        0     1 .sdram.startof
+68000000 68000000        0     1         __ddsc_SDRAM_START = .
+68000000 68000000        0     1 __sdram_from_ospi0_cs1$$
+68000000 68000000        0     1         __sdram_from_ospi0_cs1$$Base = .
+68000000 68000000        0     1         __sdram_from_ospi0_cs1$$Load = LOADADDR(__sdram_from_ospi0_cs1$$)
+68000000 68000000        0     1         __sdram_from_ospi0_cs1$$Limit = .
+80000000 80000000        0     1 .ospi0_cs0.startof
+80000000 80000000        0     1         __ddsc_OSPI0_CS0_START = .
+80000000 80000000        0     1 __ospi0_cs0_from_ospi0_cs1$$
+80000000 80000000        0     1         __ospi0_cs0_from_ospi0_cs1$$Base = .
+80000000 80000000        0     1         __ospi0_cs0_from_ospi0_cs1$$Load = LOADADDR(__ospi0_cs0_from_ospi0_cs1$$)
+80000000 80000000        0     1         __ospi0_cs0_from_ospi0_cs1$$Limit = .
+70000000 70000000        0     1 .ospi1_cs0.startof
+70000000 70000000        0     1         __ddsc_OSPI1_CS0_START = .
+70000000 70000000        0     1 __ospi1_cs0_from_ospi0_cs1$$
+70000000 70000000        0     1         __ospi1_cs0_from_ospi0_cs1$$Base = .
+70000000 70000000        0     1         __ospi1_cs0_from_ospi0_cs1$$Load = LOADADDR(__ospi1_cs0_from_ospi0_cs1$$)
+70000000 70000000        0     1         __ospi1_cs0_from_ospi0_cs1$$Limit = .
+       0        0        0     1 .itcm.startof
+       0        0        0     1         __ddsc_ITCM_START = .
+       0        0        0     1 __itcm_from_ospi0_cs1$$
+       0        0        0     1         __itcm_from_ospi0_cs1$$Base = .
+       0        0        0     1         __itcm_from_ospi0_cs1$$Load = LOADADDR(__itcm_from_ospi0_cs1$$)
+       0        0        0     1         __itcm_from_ospi0_cs1$$Limit = .
+20000000 20000000        0     1 .dtcm.startof
+20000000 20000000        0     1         __ddsc_DTCM_START = .
+20000000 20000000        0     1 __dtcm_from_ospi0_cs1$$
+20000000 20000000        0     1         __dtcm_from_ospi0_cs1$$Base = .
+20000000 20000000        0     1         __dtcm_from_ospi0_cs1$$Load = LOADADDR(__dtcm_from_ospi0_cs1$$)
+20000000 20000000        0     1         __dtcm_from_ospi0_cs1$$Limit = .
+22000000 22000000        0     1 .ram.startof
+22000000 22000000        0     1         __ddsc_RAM_START = .
+22000000 22000000        0     1 __ram_dtc_vector$$
+22000000 22000000        0     1         __ram_dtc_vector$$Base = .
+22000000 22000000        0     1         __ram_dtc_vector$$Limit = .
+22000000 22000000        0     1 __ram_from_ospi0_cs1$$
+22000000 22000000        0     1         __ram_from_ospi0_cs1$$Base = .
+22000000 22000000        0     1         __ram_from_ospi0_cs1$$Load = LOADADDR(__ram_from_ospi0_cs1$$)
+22000000 22000000        0     1         __ram_from_ospi0_cs1$$Limit = .
+90000000 90000000        0     1 __ospi0_cs1_readonly$$
+90000000 90000000        0     1         __ospi0_cs1_readonly$$Base = .
+90000000 90000000        0     1         __ospi0_cs1_readonly$$Limit = .
+90000000 90000000        0     1 __ospi0_cs1_noinit$$
+90000000 90000000        0     1         __ospi0_cs1_noinit$$Base = .
+90000000 90000000        0     1         __ospi0_cs1_noinit$$Limit = .
+90000000 90000000        0     1 .ospi0_cs1.endof
+90000000 90000000        0     1         __ddsc_OSPI0_CS1_END = .
+78000000 78000000        0     1 .ospi1_cs1.startof
+78000000 78000000        0     1         __ddsc_OSPI1_CS1_START = .
+68000000 68000000        0     1 __sdram_from_ospi1_cs1$$
+68000000 68000000        0     1         __sdram_from_ospi1_cs1$$Base = .
+68000000 68000000        0     1         __sdram_from_ospi1_cs1$$Load = LOADADDR(__sdram_from_ospi1_cs1$$)
+68000000 68000000        0     1         __sdram_from_ospi1_cs1$$Limit = .
+80000000 80000000        0     1 __ospi0_cs0_from_ospi1_cs1$$
+80000000 80000000        0     1         __ospi0_cs0_from_ospi1_cs1$$Base = .
+80000000 80000000        0     1         __ospi0_cs0_from_ospi1_cs1$$Load = LOADADDR(__ospi0_cs0_from_ospi1_cs1$$)
+80000000 80000000        0     1         __ospi0_cs0_from_ospi1_cs1$$Limit = .
+70000000 70000000        0     1 __ospi1_cs0_from_ospi1_cs1$$
+70000000 70000000        0     1         __ospi1_cs0_from_ospi1_cs1$$Base = .
+70000000 70000000        0     1         __ospi1_cs0_from_ospi1_cs1$$Load = LOADADDR(__ospi1_cs0_from_ospi1_cs1$$)
+70000000 70000000        0     1         __ospi1_cs0_from_ospi1_cs1$$Limit = .
+       0        0        0     1 __itcm_from_ospi1_cs1$$
+       0        0        0     1         __itcm_from_ospi1_cs1$$Base = .
+       0        0        0     1         __itcm_from_ospi1_cs1$$Load = LOADADDR(__itcm_from_ospi1_cs1$$)
+       0        0        0     1         __itcm_from_ospi1_cs1$$Limit = .
+20000000 20000000        0     1 __dtcm_from_ospi1_cs1$$
+20000000 20000000        0     1         __dtcm_from_ospi1_cs1$$Base = .
+20000000 20000000        0     1         __dtcm_from_ospi1_cs1$$Load = LOADADDR(__dtcm_from_ospi1_cs1$$)
+20000000 20000000        0     1         __dtcm_from_ospi1_cs1$$Limit = .
+22000000 22000000        0     1 __ram_from_ospi1_cs1$$
+22000000 22000000        0     1         __ram_from_ospi1_cs1$$Base = .
+22000000 22000000        0     1         __ram_from_ospi1_cs1$$Load = LOADADDR(__ram_from_ospi1_cs1$$)
+22000000 22000000        0     1         __ram_from_ospi1_cs1$$Limit = .
+78000000 78000000        0     1 __ospi1_cs1_readonly$$
+78000000 78000000        0     1         __ospi1_cs1_readonly$$Base = .
+78000000 78000000        0     1         __ospi1_cs1_readonly$$Limit = .
+78000000 78000000        0     1 __ospi1_cs1_noinit$$
+78000000 78000000        0     1         __ospi1_cs1_noinit$$Base = .
+78000000 78000000        0     1         __ospi1_cs1_noinit$$Limit = .
+78000000 78000000        0     1 .ospi1_cs1.endof
+78000000 78000000        0     1         __ddsc_OSPI1_CS1_END = .
+27000000 27000000        0     1 .data_flash.startof
+27000000 27000000        0     1         __ddsc_DATA_FLASH_START = .
+68000000 68000000        0     1 __sdram_from_data_flash$$
+68000000 68000000        0     1         __sdram_from_data_flash$$Base = .
+68000000 68000000        0     1         __sdram_from_data_flash$$Load = LOADADDR(__sdram_from_data_flash$$)
+68000000 68000000        0     1         __sdram_from_data_flash$$Limit = .
+80000000 80000000        0     1 __ospi0_cs0_from_data_flash$$
+80000000 80000000        0     1         __ospi0_cs0_from_data_flash$$Base = .
+80000000 80000000        0     1         __ospi0_cs0_from_data_flash$$Load = LOADADDR(__ospi0_cs0_from_data_flash$$)
+80000000 80000000        0     1         __ospi0_cs0_from_data_flash$$Limit = .
+70000000 70000000        0     1 __ospi1_cs0_from_data_flash$$
+70000000 70000000        0     1         __ospi1_cs0_from_data_flash$$Base = .
+70000000 70000000        0     1         __ospi1_cs0_from_data_flash$$Load = LOADADDR(__ospi1_cs0_from_data_flash$$)
+70000000 70000000        0     1         __ospi1_cs0_from_data_flash$$Limit = .
+       0        0        0     1 __itcm_from_data_flash$$
+       0        0        0     1         __itcm_from_data_flash$$Base = .
+       0        0        0     1         __itcm_from_data_flash$$Load = LOADADDR(__itcm_from_data_flash$$)
+       0        0        0     1         __itcm_from_data_flash$$Limit = .
+20000000 20000000        0     1 __dtcm_from_data_flash$$
+20000000 20000000        0     1         __dtcm_from_data_flash$$Base = .
+20000000 20000000        0     1         __dtcm_from_data_flash$$Load = LOADADDR(__dtcm_from_data_flash$$)
+20000000 20000000        0     1         __dtcm_from_data_flash$$Limit = .
+22000000 22000000        0     1 __ram_from_data_flash$$
+22000000 22000000        0     1         __ram_from_data_flash$$Base = .
+22000000 22000000        0     1         __ram_from_data_flash$$Load = LOADADDR(__ram_from_data_flash$$)
+22000000 22000000        0     1         __ram_from_data_flash$$Limit = .
+27000000 27000000        0     1 __data_flash_readonly$$
+27000000 27000000        0     1         __data_flash_readonly$$Base = .
+27000000 27000000        0     1         __data_flash_readonly$$Limit = .
+27000000 27000000        0     1 __data_flash_noinit$$
+27000000 27000000        0     1         __data_flash_noinit$$Base = .
+27000000 27000000        0     1         __data_flash_noinit$$Limit = .
+27000000 27000000        0     1 .data_flash.endof
+27000000 27000000        0     1         __ddsc_DATA_FLASH_END = .
+ 2000000  2000000        0     1 .flash.startof
+ 2000000  2000000        0     1         __ddsc_FLASH_START = .
+ 2000000  2000000       60     4 __flash_vectors$$
+ 2000000  2000000        0     1         __flash_vectors$$Base = .
+ 2000000  2000000        0     1         _VECTORS = .
+ 2000000  2000000       40     4         ./ra/fsp/src/bsp/cmsis/Device/RENESAS/Source/startup.o:(.fixed_vectors)
+ 2000000  2000000       40     1                 __Vectors
+ 2000040  2000040       20     4         ./ra_gen/vector_data.o:(.application_vectors)
+ 2000040  2000040       20     1                 g_vector_table
+ 2000060  2000060        0     1         __flash_vectors$$Limit = .
+ 2000060  2000060        0     1 __flash_noinit$$
+ 2000060  2000060        0     1         __flash_noinit$$Base = .
+ 2000060  2000060        0     1         __flash_noinit$$Limit = .
+68000000 68000000        0     1 __sdram_from_flash$$
+68000000 68000000        0     1         __sdram_from_flash$$Base = .
+68000000 68000000        0     1         __sdram_from_flash$$Load = LOADADDR(__sdram_from_flash$$)
+68000000 68000000        0     1         __sdram_from_flash$$Limit = .
+68000000 68000000        0     1 __sdram_noinit_nocache$$
+68000000 68000000        0     1         __sdram_noinit_nocache$$Base = .
+68000000 68000000        0     1         __sdram_noinit_nocache$$Limit = .
+68000000 68000000        0     1 __sdram_zero_nocache$$
+68000000 68000000        0     1         __sdram_zero_nocache$$Base = .
+68000000 68000000        0     1         . = ALIGN(32)
+68000000 68000000        0     1         __sdram_zero_nocache$$Limit = .
+68000000 68000000        0     1 __sdram_noinit$$
+68000000 68000000        0     1         __sdram_noinit$$Base = .
+68000000 68000000        0     1         __sdram_noinit$$Limit = .
+68000000 68000000        0     1 __sdram_zero$$
+68000000 68000000        0     1         __sdram_zero$$Base = .
+68000000 68000000        0     1         __sdram_zero$$Limit = .
+68000000 68000000        0     1 .sdram.endof
+68000000 68000000        0     1         __ddsc_SDRAM_END = .
+80000000 80000000        0     1 __ospi0_cs0_from_flash$$
+80000000 80000000        0     1         __ospi0_cs0_from_flash$$Base = .
+80000000 80000000        0     1         __ospi0_cs0_from_flash$$Load = LOADADDR(__ospi0_cs0_from_flash$$)
+80000000 80000000        0     1         __ospi0_cs0_from_flash$$Limit = .
+80000000 80000000        0     1 __ospi0_cs0_noinit_nocache$$
+80000000 80000000        0     1         __ospi0_cs0_noinit_nocache$$Base = .
+80000000 80000000        0     1         __ospi0_cs0_noinit_nocache$$Limit = .
+80000000 80000000        0     1 __ospi0_cs0_zero_nocache$$
+80000000 80000000        0     1         __ospi0_cs0_zero_nocache$$Base = .
+80000000 80000000        0     1         . = ALIGN(32)
+80000000 80000000        0     1         __ospi0_cs0_zero_nocache$$Limit = .
+80000000 80000000        0     1 __ospi0_cs0_noinit$$
+80000000 80000000        0     1         __ospi0_cs0_noinit$$Base = .
+80000000 80000000        0     1         __ospi0_cs0_noinit$$Limit = .
+80000000 80000000        0     1 __ospi0_cs0_zero$$
+80000000 80000000        0     1         __ospi0_cs0_zero$$Base = .
+80000000 80000000        0     1         __ospi0_cs0_zero$$Limit = .
+80000000 80000000        0     1 .ospi0_cs0.endof
+80000000 80000000        0     1         __ddsc_OSPI0_CS0_END = .
+70000000 70000000        0     1 __ospi1_cs0_from_flash$$
+70000000 70000000        0     1         __ospi1_cs0_from_flash$$Base = .
+70000000 70000000        0     1         __ospi1_cs0_from_flash$$Load = LOADADDR(__ospi1_cs0_from_flash$$)
+70000000 70000000        0     1         __ospi1_cs0_from_flash$$Limit = .
+70000000 70000000        0     1 __ospi1_cs0_noinit_nocache$$
+70000000 70000000        0     1         __ospi1_cs0_noinit_nocache$$Base = .
+70000000 70000000        0     1         __ospi1_cs0_noinit_nocache$$Limit = .
+70000000 70000000        0     1 __ospi1_cs0_zero_nocache$$
+70000000 70000000        0     1         __ospi1_cs0_zero_nocache$$Base = .
+70000000 70000000        0     1         . = ALIGN(32)
+70000000 70000000        0     1         __ospi1_cs0_zero_nocache$$Limit = .
+70000000 70000000        0     1 __ospi1_cs0_noinit$$
+70000000 70000000        0     1         __ospi1_cs0_noinit$$Base = .
+70000000 70000000        0     1         __ospi1_cs0_noinit$$Limit = .
+70000000 70000000        0     1 __ospi1_cs0_zero$$
+70000000 70000000        0     1         __ospi1_cs0_zero$$Base = .
+70000000 70000000        0     1         __ospi1_cs0_zero$$Limit = .
+70000000 70000000        0     1 .ospi1_cs0.endof
+70000000 70000000        0     1         __ddsc_OSPI1_CS0_END = .
+       0        0        0     1 __itcm_from_flash$$
+       0        0        0     1         __itcm_from_flash$$Base = .
+       0        0        0     1         __itcm_from_flash$$Load = LOADADDR(__itcm_from_flash$$)
+       0        0        0     1         __itcm_from_flash$$Limit = .
+       0        0        0     1 __itcm_noinit$$
+       0        0        0     1         __itcm_noinit$$Base = .
+       0        0        0     1         __itcm_noinit$$Limit = .
+       0        0        0     1 __itcm_zero$$
+       0        0        0     1         __itcm_zero$$Base = .
+       0        0        0     1         __itcm_zero$$Limit = .
+       0        0        0     1 .itcm.endof
+       0        0        0     1         __ddsc_ITCM_END = .
+20000000 20000000        0     1 __dtcm_from_flash$$
+20000000 20000000        0     1         __dtcm_from_flash$$Base = .
+20000000 20000000        0     1         __dtcm_from_flash$$Load = LOADADDR(__dtcm_from_flash$$)
+20000000 20000000        0     1         __dtcm_from_flash$$Limit = .
+20000000 20000000        0     1 __dtcm_noinit$$
+20000000 20000000        0     1         __dtcm_noinit$$Base = .
+20000000 20000000        0     1         __dtcm_noinit$$Limit = .
+20000000 20000000        0     1 __dtcm_zero$$
+20000000 20000000        0     1         __dtcm_zero$$Base = .
+20000000 20000000        0     1         __dtcm_zero$$Limit = .
+20000000 20000000        0     1 .dtcm.endof
+20000000 20000000        0     1         __ddsc_DTCM_END = .
+22000000  2000060        2     1 __ram_from_flash$$
+22000000  2000060        0     1         __ram_from_flash$$Base = .
+22000000  2000060        0     1         __ram_from_flash$$Load = LOADADDR(__ram_from_flash$$)
+22000000  2000060        2     1         ./ra/fsp/src/r_glcdc/r_glcdc.o:(.data.g_clut_data_latched)
+22000000  2000060        2     1                 g_clut_data_latched
+22000002  2000062        0     1         __ram_from_flash$$Limit = .
+22000020 22000020        0     1 __ram_noinit_nocache$$
+22000020 22000020        0     1         __ram_noinit_nocache$$Base = .
+22000020 22000020        0     1         __ram_noinit_nocache$$Limit = .
+22000020 22000020        0     1 __ram_zero_nocache$$
+22000020 22000020        0     1         __ram_zero_nocache$$Base = .
+22000020 22000020        0     1         . = ALIGN(32)
+22000020 22000020        0     1         __ram_zero_nocache$$Limit = .
+22000040 22000040    7842c    64 __ram_noinit$$
+22000040 22000040        0     1         __ram_noinit$$Base = .
+22000040 22000040      400     8         ./ra/fsp/src/bsp/cmsis/Device/RENESAS/Source/startup.o:(.bss.g_main_stack)
+22000040 22000040      400     1                 g_main_stack
+22000440 22000440    78000    64         ./ra_gen/common_data.o:(.ram_noinit)
+22000440 22000440    78000     1                 fb_background
+22078440 22078440       2c     4         ./ra/fsp/src/bsp/mcu/all/bsp_clocks.o:(.ram_noinit)
+22078440 22078440       2c     1                 g_clock_freq
+2207846c 2207846c        0     1         __ram_noinit$$Limit = .
+2207846c 2207846c      2e8     4 __ram_zero$$
+2207846c 2207846c        0     1         __ram_zero$$Base = .
+2207846c 2207846c        4     4         ./src/hal_entry.o:(.bss.display_error)
+2207846c 2207846c        4     1                 display_error
+22078470 22078470        1     1         ./src/hal_entry.o:(.bss.command_done)
+22078470 22078470        1     1                 command_done
+22078471 22078471        1     1         ./src/hal_entry.o:(.bss.frame_seen)
+22078471 22078471        1     1                 frame_seen
+22078472 22078472      200     2         ./src/hal_entry.o:(.bss.render_scene.ridge)
+22078472 22078472      200     1                 render_scene.ridge
+22078674 22078674        8     4         ./ra_gen/common_data.o:(.bss.g_mipi_phy0_ctrl)
+22078674 22078674        8     1                 g_mipi_phy0_ctrl
+2207867c 2207867c       18     4         ./ra_gen/common_data.o:(.bss.g_mipi_dsi0_ctrl)
+2207867c 2207867c       18     1                 g_mipi_dsi0_ctrl
+22078694 22078694       10     4         ./ra_gen/common_data.o:(.bss.g_display_ctrl)
+22078694 22078694       10     1                 g_display_ctrl
+220786a4 220786a4        8     4         ./ra_gen/common_data.o:(.bss.g_ioport_ctrl)
+220786a4 220786a4        8     1                 g_ioport_ctrl
+220786ac 220786ac        1     1         ./ra/fsp/src/r_mipi_dsi/r_mipi_dsi.o:(.bss.g_clock_state)
+220786ac 220786ac        1     1                 g_clock_state
+220786ad 220786ad        1     1         ./ra/fsp/src/r_mipi_dsi/r_mipi_dsi.o:(.bss.g_video_started)
+220786ad 220786ad        1     1                 g_video_started
+220786b0 220786b0        2     4         ./ra/fsp/src/r_glcdc/r_glcdc.o:(.bss.g_ctrl_blk.0)
+220786b0 220786b0        2     1                 g_ctrl_blk.0
+220786b2 220786b2        2     2         ./ra/fsp/src/r_glcdc/r_glcdc.o:(.bss.g_ctrl_blk.1)
+220786b2 220786b2        2     1                 g_ctrl_blk.1
+220786b4 220786b4        2     4         ./ra/fsp/src/r_glcdc/r_glcdc.o:(.bss.g_ctrl_blk.2)
+220786b4 220786b4        2     1                 g_ctrl_blk.2
+220786b6 220786b6        2     2         ./ra/fsp/src/r_glcdc/r_glcdc.o:(.bss.g_ctrl_blk.3)
+220786b6 220786b6        2     1                 g_ctrl_blk.3
+220786b8 220786b8        4     4         ./ra/fsp/src/r_glcdc/r_glcdc.o:(.bss.g_ctrl_blk.4)
+220786b8 220786b8        4     1                 g_ctrl_blk.4
+220786bc 220786bc        8     4         ./ra/fsp/src/r_glcdc/r_glcdc.o:(.bss.g_fade_pending)
+220786bc 220786bc        8     1                 g_fade_pending
+220786c4 220786c4        4     4         ./ra/fsp/src/r_glcdc/r_glcdc.o:(.bss.g_frame_ctr)
+220786c4 220786c4        4     1                 g_frame_ctr
+220786c8 220786c8       54     4         ./ra/fsp/src/bsp/mcu/all/bsp_group_irq.o:(.bss.g_bsp_group_irq_sources)
+220786c8 220786c8       54     1                 g_bsp_group_irq_sources
+2207871c 2207871c        4     4         ./ra/fsp/src/bsp/mcu/all/bsp_io.o:(.bss.g_protect_pfswe_counter)
+2207871c 2207871c        4     1                 g_protect_pfswe_counter
+22078720 22078720       20     4         ./ra/fsp/src/bsp/mcu/all/bsp_irq.o:(.bss.gp_renesas_isr_context)
+22078720 22078720       20     1                 gp_renesas_isr_context
+22078740 22078740        a     2         ./ra/fsp/src/bsp/mcu/all/bsp_register_protection.o:(.bss.g_protect_counters)
+22078740 22078740        a     1                 g_protect_counters
+2207874c 2207874c        4     4         ./ra/fsp/src/bsp/cmsis/Device/RENESAS/Source/system.o:(.bss.SystemCoreClock)
+2207874c 2207874c        4     1                 SystemCoreClock
+22078750 22078750        4     4         C:\software_install\Toolchain_LLVM\ATfE-22.1.0-Windows-x86_64\ATfE-22.1.0-Windows-x86_64\bin\..\lib\clang-runtimes/arm-none-eabi/armv8.1m.main_hard_fpdp_nomve_exn_rtti_unaligned_size\lib\libc.a(tls.c.o):(.bss.__tls)
+22078750 22078750        4     1                 __tls
+22078754 22078754        0     1         __ram_zero$$Limit = .
+22078754 22078754        0     1 __ram_tdata$$
+22078754 22078754        0     1         __ram_tdata$$Base = .
+22078754 22078754        0     1         __ram_tdata$$Load = LOADADDR(__ram_tdata$$)
+22078754 22078754        0     1         __ram_tdata$$Limit = .
+22078754 22078754        0     1 __ram_tbss$$
+22078754 22078754        0     1         __ram_tbss$$Base = .
+22078754 22078754        0     1         __ram_tbss$$Limit = .
+22078758 22078758        0     1 __ram_thread_stack$$
+22078758 22078758        0     1         __ram_thread_stack$$Base = .
+22078758 22078758        0     1         __ram_thread_stack$$Limit = .
+22078800 22078800        0     1 .ram.endof
+22078800 22078800        0     1         __ddsc_RAM_END = .
+22078800 22078800        0     1 .ram.flat_nsc
+22078800 22078800        0     1         __ddsc_RAM_NSC = .
+ 2000068  2000068     2e2e     8 __flash_readonly$$
+ 2000068  2000068        0     1         __flash_readonly$$Base = .
+ 2000068  2000068       4a     2         ./src/hal_entry.o:(.text.mipi_dsi_callback)
+ 2000068  2000068        0     1                 $t
+ 2000069  2000069       4a     1                 mipi_dsi_callback
+ 20000b2  20000b2       28     2         ./src/hal_entry.o:(.text.glcdc_callback)
+ 20000b2  20000b2        0     1                 $t
+ 20000b3  20000b3       28     1                 glcdc_callback
+ 20000e0  20000e0      67c     8         ./src/hal_entry.o:(.text.hal_entry)
+ 20000e0  20000e0        0     1                 $t
+ 20000e1  20000e1      67c     1                 hal_entry
+ 2000760  2000760       3c     8         ./src/hal_entry.o:(.text.wait_event)
+ 2000760  2000760        0     1                 $t
+ 2000761  2000761       3c     1                 wait_event
+ 200079c  200079c       1a     2         ./src/hal_warmstart.o:(.text.R_BSP_WarmStart)
+ 200079c  200079c        0     1                 $t
+ 200079d  200079d       1a     1                 R_BSP_WarmStart
+ 20007b6  20007b6        a     2         ./ra_gen/main.o:(.text.main)
+ 20007b6  20007b6        0     1                 $t
+ 20007b7  20007b7        a     1                 main
+ 20007c0  20007c0      114     8         ./ra/fsp/src/r_mipi_phy/r_mipi_phy.o:(.text.r_mipi_phy_open)
+ 20007c0  20007c0        0     1                 $t
+ 20007c1  20007c1      114     1                 r_mipi_phy_open
+ 20008d4  20008d4       2a     2         ./ra/fsp/src/r_mipi_phy/r_mipi_phy.o:(.text.r_mipi_phy_close)
+ 20008d4  20008d4        0     1                 $t
+ 20008d5  20008d5       2a     1                 r_mipi_phy_close
+ 2000900  2000900      2ba     8         ./ra/fsp/src/r_mipi_dsi/r_mipi_dsi.o:(.text.R_MIPI_DSI_Open)
+ 2000900  2000900        0     1                 $t
+ 2000901  2000901      2ba     1                 R_MIPI_DSI_Open
+ 2000bc0  2000bc0      1a0     8         ./ra/fsp/src/r_mipi_dsi/r_mipi_dsi.o:(.text.R_MIPI_DSI_Close)
+ 2000bc0  2000bc0        0     1                 $t
+ 2000bc1  2000bc1      1a0     1                 R_MIPI_DSI_Close
+ 2000d60  2000d60       9c     8         ./ra/fsp/src/r_mipi_dsi/r_mipi_dsi.o:(.text.R_MIPI_DSI_Start)
+ 2000d60  2000d60        0     1                 $t
+ 2000d61  2000d61       9c     1                 R_MIPI_DSI_Start
+ 2000e00  2000e00       3a     8         ./ra/fsp/src/r_mipi_dsi/r_mipi_dsi.o:(.text.R_MIPI_DSI_Stop)
+ 2000e00  2000e00        0     1                 $t
+ 2000e01  2000e01       3a     1                 R_MIPI_DSI_Stop
+ 2000e3a  2000e3a       58     2         ./ra/fsp/src/r_mipi_dsi/r_mipi_dsi.o:(.text.R_MIPI_DSI_UlpsEnter)
+ 2000e3a  2000e3a        0     1                 $t
+ 2000e3b  2000e3b       58     1                 R_MIPI_DSI_UlpsEnter
+ 2000e92  2000e92       4e     2         ./ra/fsp/src/r_mipi_dsi/r_mipi_dsi.o:(.text.R_MIPI_DSI_UlpsExit)
+ 2000e92  2000e92        0     1                 $t
+ 2000e93  2000e93       4e     1                 R_MIPI_DSI_UlpsExit
+ 2000ee0  2000ee0       d8     2         ./ra/fsp/src/r_mipi_dsi/r_mipi_dsi.o:(.text.R_MIPI_DSI_Command)
+ 2000ee0  2000ee0        0     1                 $t
+ 2000ee1  2000ee1       d8     1                 R_MIPI_DSI_Command
+ 2000fb8  2000fb8       22     2         ./ra/fsp/src/r_mipi_dsi/r_mipi_dsi.o:(.text.R_MIPI_DSI_StatusGet)
+ 2000fb8  2000fb8        0     1                 $t
+ 2000fb9  2000fb9       22     1                 R_MIPI_DSI_StatusGet
+ 2000fe0  2000fe0       48     8         ./ra/fsp/src/r_mipi_dsi/r_mipi_dsi.o:(.text.dsi_exit_reset)
+ 2000fe0  2000fe0        0     1                 $t
+ 2000fe1  2000fe1       48     1                 dsi_exit_reset
+ 2001028  2001028       74     2         ./ra/fsp/src/r_mipi_dsi/r_mipi_dsi.o:(.text.dsi_isr_enable)
+ 2001028  2001028        0     1                 $t
+ 2001029  2001029       74     1                 dsi_isr_enable
+ 200109c  200109c       7a     2         ./ra/fsp/src/r_mipi_dsi/r_mipi_dsi.o:(.text.mipi_dsi_seq0_isr)
+ 200109c  200109c        0     1                 $t
+ 200109d  200109d       7a     1                 mipi_dsi_seq0_isr
+ 2001116  2001116       7a     2         ./ra/fsp/src/r_mipi_dsi/r_mipi_dsi.o:(.text.mipi_dsi_seq1_isr)
+ 2001116  2001116        0     1                 $t
+ 2001117  2001117       7a     1                 mipi_dsi_seq1_isr
+ 2001190  2001190       ce     8         ./ra/fsp/src/r_mipi_dsi/r_mipi_dsi.o:(.text.mipi_dsi_vin1_isr)
+ 2001190  2001190        0     1                 $t
+ 2001191  2001191       ce     1                 mipi_dsi_vin1_isr
+ 200125e  200125e       90     2         ./ra/fsp/src/r_mipi_dsi/r_mipi_dsi.o:(.text.mipi_dsi_rcv_isr)
+ 200125e  200125e        0     1                 $t
+ 200125f  200125f       90     1                 mipi_dsi_rcv_isr
+ 20012ee  20012ee       7a     2         ./ra/fsp/src/r_mipi_dsi/r_mipi_dsi.o:(.text.mipi_dsi_ferr_isr)
+ 20012ee  20012ee        0     1                 $t
+ 20012ef  20012ef       7a     1                 mipi_dsi_ferr_isr
+ 2001368  2001368       a8     2         ./ra/fsp/src/r_mipi_dsi/r_mipi_dsi.o:(.text.mipi_dsi_ppi_isr)
+ 2001368  2001368        0     1                 $t
+ 2001369  2001369       a8     1                 mipi_dsi_ppi_isr
+ 2001410  2001410       16     2         ./ra/fsp/src/r_ioport/r_ioport.o:(.text.R_IOPORT_Open)
+ 2001410  2001410        0     1                 $t
+ 2001411  2001411       16     1                 R_IOPORT_Open
+ 2001426  2001426       32     2         ./ra/fsp/src/r_ioport/r_ioport.o:(.text.R_IOPORT_PinWrite)
+ 2001426  2001426        0     1                 $t
+ 2001427  2001427       32     1                 R_IOPORT_PinWrite
+ 2001458  2001458       c4     8         ./ra/fsp/src/r_ioport/r_ioport.o:(.text.r_ioport_pins_config)
+ 2001458  2001458        0     1                 $t
+ 2001459  2001459       c4     1                 r_ioport_pins_config
+ 2001520  2001520       da     8         ./ra/fsp/src/r_ioport/r_ioport.o:(.text.bsp_vbatt_init)
+ 2001520  2001520        0     1                 $t
+ 2001521  2001521       da     1                 bsp_vbatt_init
+ 20015fa  20015fa      400     2         ./ra/fsp/src/r_glcdc/r_glcdc.o:(.text.R_GLCDC_Open)
+ 20015fa  20015fa        0     1                 $t
+ 20015fb  20015fb      400     1                 R_GLCDC_Open
+ 20019fa  20019fa       3e     2         ./ra/fsp/src/r_glcdc/r_glcdc.o:(.text.R_GLCDC_Start)
+ 20019fa  20019fa        0     1                 $t
+ 20019fb  20019fb       3e     1                 R_GLCDC_Start
+ 2001a38  2001a38       4c     2         ./ra/fsp/src/r_glcdc/r_glcdc.o:(.text.R_GLCDC_BufferChange)
+ 2001a38  2001a38        0     1                 $t
+ 2001a39  2001a39       4c     1                 R_GLCDC_BufferChange
+ 2001a84  2001a84      23c     2         ./ra/fsp/src/r_glcdc/r_glcdc.o:(.text.r_glcdc_graphics_layer_set)
+ 2001a84  2001a84        0     1                 $t
+ 2001a85  2001a85      23c     1                 r_glcdc_graphics_layer_set
+ 2001cc0  2001cc0       82     2         ./ra/fsp/src/r_glcdc/r_glcdc.o:(.text.glcdc_line_detect_isr)
+ 2001cc0  2001cc0        0     1                 $t
+ 2001cc1  2001cc1       82     1                 glcdc_line_detect_isr
+ 2001d42  2001d42       54     2         ./ra/fsp/src/r_glcdc/r_glcdc.o:(.text.glcdc_underflow_1_isr)
+ 2001d42  2001d42        0     1                 $t
+ 2001d43  2001d43       54     1                 glcdc_underflow_1_isr
+ 2001d98  2001d98       aa     4         ./ra/fsp/src/bsp/mcu/all/bsp_clocks.o:(.text.SystemCoreClockUpdate)
+ 2001d98  2001d98        0     1                 $t
+ 2001d99  2001d99       aa     1                 SystemCoreClockUpdate
+ 2001db4  2001db4        0     1                 $d
+ 2001db8  2001db8        0     1                 $t
+ 2001e48  2001e48      288     8         ./ra/fsp/src/bsp/mcu/all/bsp_clocks.o:(.text.bsp_clock_init)
+ 2001e48  2001e48        0     1                 $t
+ 2001e49  2001e49      288     1                 bsp_clock_init
+ 20020b0  20020b0        0     1                 $d
+ 20020d0  20020d0        2     2         ./ra/fsp/src/bsp/mcu/all/bsp_clocks.o:(.text.R_BSP_SubClockStabilizeWaitAfterReset)
+ 20020d0  20020d0        0     1                 $t
+ 20020d1  20020d1        2     1                 R_BSP_SubClockStabilizeWaitAfterReset
+ 20020d8  20020d8       8a     8         ./ra/fsp/src/bsp/mcu/all/bsp_clocks.o:(.text.R_BSP_Init_RTC)
+ 20020d8  20020d8        0     1                 $t
+ 20020d9  20020d9       8a     1                 R_BSP_Init_RTC
+ 2002162  2002162        2     2         ./ra/fsp/src/bsp/mcu/all/bsp_common.o:(.text.bsp_init_internal)
+ 2002162  2002162        0     1                 $t
+ 2002163  2002163        2     1                 bsp_init_internal
+ 2002163  2002163        2     1                 bsp_init
+ 2002164  2002164       7a     2         ./ra/fsp/src/bsp/mcu/all/bsp_delay.o:(.text.R_BSP_SoftwareDelay)
+ 2002164  2002164        0     1                 $t
+ 2002165  2002165       7a     1                 R_BSP_SoftwareDelay
+ 20021e0  20021e0        8     8         ./ra/fsp/src/bsp/mcu/all/bsp_delay.o:(.text.bsp_prv_software_delay_loop)
+ 20021e0  20021e0        0     1                 sw_delay_loop
+ 20021e0  20021e0        0     1                 $t
+ 20021e1  20021e1        8     1                 bsp_prv_software_delay_loop
+ 20021e8  20021e8       4a     8         ./ra/fsp/src/bsp/mcu/all/bsp_group_irq.o:(.text.NMI_Handler)
+ 20021e8  20021e8        0     1                 $t
+ 20021e9  20021e9       4a     1                 NMI_Handler
+ 2002238  2002238       28     8         ./ra/fsp/src/bsp/mcu/all/bsp_irq.o:(.text.bsp_irq_cfg)
+ 2002238  2002238        0     1                 $t
+ 2002239  2002239       28     1                 bsp_irq_cfg
+ 2002260  2002260       4e     2         ./ra/fsp/src/bsp/mcu/all/bsp_register_protection.o:(.text.R_BSP_RegisterProtectEnable)
+ 2002260  2002260        0     1                 $t
+ 2002261  2002261       4e     1                 R_BSP_RegisterProtectEnable
+ 20022ae  20022ae       4c     2         ./ra/fsp/src/bsp/mcu/all/bsp_register_protection.o:(.text.R_BSP_RegisterProtectDisable)
+ 20022ae  20022ae        0     1                 $t
+ 20022af  20022af       4c     1                 R_BSP_RegisterProtectDisable
+ 2002300  2002300        a     8         ./ra/fsp/src/bsp/cmsis/Device/RENESAS/Source/startup.o:(.text.Reset_Handler)
+ 2002300  2002300        0     1                 $t
+ 2002301  2002301        a     1                 Reset_Handler
+ 200230a  200230a        4     2         ./ra/fsp/src/bsp/cmsis/Device/RENESAS/Source/startup.o:(.text.Default_Handler)
+ 200230a  200230a        0     1                 $t
+ 200230b  200230b        4     1                 Default_Handler
+ 200230b  200230b        4     1                 HardFault_Handler
+ 200230b  200230b        4     1                 MemManage_Handler
+ 200230b  200230b        4     1                 BusFault_Handler
+ 200230b  200230b        4     1                 UsageFault_Handler
+ 200230b  200230b        4     1                 SecureFault_Handler
+ 200230b  200230b        4     1                 SVC_Handler
+ 200230b  200230b        4     1                 DebugMon_Handler
+ 200230b  200230b        4     1                 PendSV_Handler
+ 200230b  200230b        4     1                 SysTick_Handler
+ 2002310  2002310      238     8         ./ra/fsp/src/bsp/cmsis/Device/RENESAS/Source/system.o:(.text.SystemInit)
+ 2002310  2002310        0     1                 $t
+ 2002311  2002311      238     1                 SystemInit
+ 2002400  2002400        0     1                 memset_64_loop_start_0
+ 2002408  2002408        0     1                 memset_64_loop_end_0
+ 2002410  2002410        0     1                 memset_64_loop_start_1
+ 2002418  2002418        0     1                 memset_64_loop_end_1
+ 2002548  2002548       5e     8         ./ra/fsp/src/bsp/cmsis/Device/RENESAS/Source/system.o:(.text.SystemRuntimeInit)
+ 2002548  2002548        0     1                 $t
+ 2002549  2002549       5e     1                 SystemRuntimeInit
+ 20025a8  20025a8       14     4         C:\software_install\Toolchain_LLVM\ATfE-22.1.0-Windows-x86_64\ATfE-22.1.0-Windows-x86_64\bin\..\lib\clang-runtimes/arm-none-eabi/armv8.1m.main_hard_fpdp_nomve_exn_rtti_unaligned_size\lib\libclang_rt.builtins.a(aeabi_uldivmod.S.obj):(.text)
+ 20025a8  20025a8        0     1                 $t
+ 20025a9  20025a9       14     1                 __aeabi_uldivmod
+ 20025bc  20025bc      1b4     2         C:\software_install\Toolchain_LLVM\ATfE-22.1.0-Windows-x86_64\ATfE-22.1.0-Windows-x86_64\bin\..\lib\clang-runtimes/arm-none-eabi/armv8.1m.main_hard_fpdp_nomve_exn_rtti_unaligned_size\lib\libclang_rt.builtins.a(udivmoddi4.c.obj):(.text.__udivmoddi4)
+ 20025bc  20025bc        0     1                 $t
+ 20025bd  20025bd      1b4     1                 __udivmoddi4
+ 2002770  2002770        8     2         C:\software_install\Toolchain_LLVM\ATfE-22.1.0-Windows-x86_64\ATfE-22.1.0-Windows-x86_64\bin\..\lib\clang-runtimes/arm-none-eabi/armv8.1m.main_hard_fpdp_nomve_exn_rtti_unaligned_size\lib\libc.a(bzero.c.o):(.text.bzero)
+ 2002770  2002770        0     1                 $t
+ 2002771  2002771        8     1                 bzero
+ 2002771  2002771        8     1                 __aeabi_memclr4
+ 2002771  2002771        8     1                 __aeabi_memclr8
+ 2002771  2002771        8     1                 __aeabi_memclr
+ 2002778  2002778       12     2         C:\software_install\Toolchain_LLVM\ATfE-22.1.0-Windows-x86_64\ATfE-22.1.0-Windows-x86_64\bin\..\lib\clang-runtimes/arm-none-eabi/armv8.1m.main_hard_fpdp_nomve_exn_rtti_unaligned_size\lib\libc.a(memcpy.c.o):(.text.memcpy)
+ 2002778  2002778        0     1                 $t
+ 2002779  2002779       12     1                 memcpy
+ 2002779  2002779       12     1                 __aeabi_memcpy4
+ 2002779  2002779       12     1                 __aeabi_memcpy8
+ 2002779  2002779       12     1                 __aeabi_memcpy
+ 200278a  200278a        e     2         C:\software_install\Toolchain_LLVM\ATfE-22.1.0-Windows-x86_64\ATfE-22.1.0-Windows-x86_64\bin\..\lib\clang-runtimes/arm-none-eabi/armv8.1m.main_hard_fpdp_nomve_exn_rtti_unaligned_size\lib\libc.a(memset.c.o):(.text.memset)
+ 200278a  200278a        0     1                 $t
+ 200278b  200278b        e     1                 memset
+ 2002798  2002798       14     4         C:\software_install\Toolchain_LLVM\ATfE-22.1.0-Windows-x86_64\ATfE-22.1.0-Windows-x86_64\bin\..\lib\clang-runtimes/arm-none-eabi/armv8.1m.main_hard_fpdp_nomve_exn_rtti_unaligned_size\lib\libc.a(set_tls.c.o):(.text._set_tls)
+ 2002798  2002798        0     1                 $t
+ 2002799  2002799       14     1                 _set_tls
+ 20027a4  20027a4        0     1                 $d
+ 20027ac  20027ac       28     4         C:\software_install\Toolchain_LLVM\ATfE-22.1.0-Windows-x86_64\ATfE-22.1.0-Windows-x86_64\bin\..\lib\clang-runtimes/arm-none-eabi/armv8.1m.main_hard_fpdp_nomve_exn_rtti_unaligned_size\lib\libc.a(libc_misc_inittls.c.o):(.text._init_tls)
+ 20027ac  20027ac        0     1                 $t
+ 20027ad  20027ad       28     1                 _init_tls
+ 20027c4  20027c4        0     1                 $d
+ 20027d4  20027d4      180     4         ./src/hal_entry.o:(.rodata.panel_init)
+ 20027d4  20027d4      180     1                 panel_init
+ 2002954  2002954       50     1         ./src/hal_entry.o:(.rodata.draw_fps.glyph)
+ 2002954  2002954       50     1                 draw_fps.glyph
+ 20029a4  20029a4       20     4         <internal>:(.rodata.cst32)
+ 20029c4  20029c4       18     4         ./ra_gen/common_data.o:(.rodata.g_mipi_phy0_timing)
+ 20029c4  20029c4       18     1                 g_mipi_phy0_timing
+ 20029dc  20029dc       10     4         ./ra_gen/common_data.o:(.rodata.g_mipi_phy0_cfg)
+ 20029dc  20029dc       10     1                 g_mipi_phy0_cfg
+ 20029ec  20029ec        c     4         ./ra_gen/common_data.o:(.rodata.g_mipi_phy0)
+ 20029ec  20029ec        c     1                 g_mipi_phy0
+ 20029f8  20029f8       10     4         ./ra_gen/common_data.o:(.rodata.g_mipi_dsi0_timing)
+ 20029f8  20029f8       10     1                 g_mipi_dsi0_timing
+ 2002a08  2002a08       24     4         ./ra_gen/common_data.o:(.rodata.g_mipi_dsi0_extended_cfg)
+ 2002a08  2002a08       24     1                 g_mipi_dsi0_extended_cfg
+ 2002a2c  2002a2c       6c     4         ./ra_gen/common_data.o:(.rodata.g_mipi_dsi0_cfg)
+ 2002a2c  2002a2c       6c     1                 g_mipi_dsi0_cfg
+ 2002a98  2002a98        c     4         ./ra_gen/common_data.o:(.rodata.g_mipi_dsi0)
+ 2002a98  2002a98        c     1                 g_mipi_dsi0
+ 2002aa4  2002aa4       10     4         ./ra_gen/common_data.o:(.rodata.g_display_extend_cfg)
+ 2002aa4  2002aa4       10     1                 g_display_extend_cfg
+ 2002ab4  2002ab4       88     4         ./ra_gen/common_data.o:(.rodata.g_display_cfg)
+ 2002ab4  2002ab4       88     1                 g_display_cfg
+ 2002b3c  2002b3c       38     4         ./ra_gen/pin_data.o:(.rodata.g_bsp_pin_cfg_data)
+ 2002b3c  2002b3c       38     1                 g_bsp_pin_cfg_data
+ 2002b74  2002b74        c     4         ./ra_gen/pin_data.o:(.rodata.g_bsp_pin_cfg)
+ 2002b74  2002b74        c     1                 g_bsp_pin_cfg
+ 2002b80  2002b80       10     2         ./ra_gen/vector_data.o:(.rodata.g_interrupt_event_link_select)
+ 2002b80  2002b80       10     1                 g_interrupt_event_link_select
+ 2002b90  2002b90        8     4         ./ra/fsp/src/r_mipi_phy/r_mipi_phy.o:(.rodata.g_mipi_phy)
+ 2002b90  2002b90        8     1                 g_mipi_phy
+ 2002b98  2002b98       20     4         ./ra/fsp/src/r_mipi_dsi/r_mipi_dsi.o:(.rodata.g_mipi_dsi)
+ 2002b98  2002b98       20     1                 g_mipi_dsi
+ 2002bb8  2002bb8        6     2         ./ra/fsp/src/r_ioport/r_ioport.o:(.rodata.g_vbatt_pins_input)
+ 2002bb8  2002bb8        6     1                 g_vbatt_pins_input
+ 2002bc0  2002bc0       20     4         <internal>:(.rodata.cst16)
+ 2002be0  2002be0        8     1         <internal>:(.rodata.cst8)
+ 2002be8  2002be8        8     1         <internal>:(.rodata.cst4)
+ 2002bf0  2002bf0       20     4         ./ra/fsp/src/bsp/mcu/ra8p1/bsp_linker.o:(.rodata.nocache_list)
+ 2002bf0  2002bf0       20     1                 nocache_list
+ 2002c10  2002c10       18     4         ./ra/fsp/src/bsp/mcu/ra8p1/bsp_linker.o:(.rodata.g_init_info)
+ 2002c10  2002c10       18     1                 g_init_info
+ 2002c28  2002c28       84     4         ./ra/fsp/src/bsp/mcu/ra8p1/bsp_linker.o:(.rodata.zero_list)
+ 2002c28  2002c28       84     1                 zero_list
+ 2002cac  2002cac      190     4         ./ra/fsp/src/bsp/mcu/ra8p1/bsp_linker.o:(.rodata.copy_list)
+ 2002cac  2002cac      190     1                 copy_list
+ 2002e3c  2002e3c        a     2         ./ra/fsp/src/bsp/mcu/all/bsp_register_protection.o:(.rodata.g_prcr_masks)
+ 2002e3c  2002e3c        a     1                 g_prcr_masks
+ 2002e48  2002e48       4e     4         ./ra/fsp/src/bsp/mcu/all/bsp_common.o:(.version)
+ 2002e48  2002e48        4     1                 g_fsp_version
+ 2002e4c  2002e4c        6     1                 g_fsp_version_string
+ 2002e52  2002e52       44     1                 g_fsp_version_build_string
+ 2002e96  2002e96        0     1         __flash_readonly$$Limit = .
+ 2002e96  2002e96        0     1 __flash_preinit_array$$
+ 2002e96  2002e96        0     1         __preinit_array_start = .
+ 2002e96  2002e96        0     1         __preinit_array_end = .
+ 2002e96  2002e96        0     1 __flash_init_array$$
+ 2002e96  2002e96        0     1         __init_array_start = .
+ 2002e96  2002e96        0     1         __init_array_end = .
+ 2002e96  2002e96        0     1 __flash_fini_array$$
+ 2002e96  2002e96        0     1         __fini_array_start = .
+ 2002e96  2002e96        0     1         __fini_array_end = .
+ 2002e96  2002e96        0     1 __flash_arm.exidx$$
+ 2002e96  2002e96        0     1         __exidx_start = .
+ 2002e96  2002e96        0     1         __exidx_end = .
+ 2003000  2003000        0     1 .flash.endof
+ 2003000  2003000        0     1         __ddsc_FLASH_END = .
+ 2003000  2003000        0     1 .flash.flat_nsc
+ 2003000  2003000        0     1         __ddsc_FLASH_NSC = .
+ 2c9f040  2c9f040        0     1 .option_setting_ofs0.startof
+ 2c9f040  2c9f040        0     1         __ddsc_OPTION_SETTING_OFS0_START = .
+ 2c9f040  2c9f040        4     4 __option_setting_ofs0_reg$$
+ 2c9f040  2c9f040        0     1         __option_setting_ofs0_reg$$Base = .
+ 2c9f040  2c9f040        4     4         ./ra/fsp/src/bsp/mcu/ra8p1/bsp_linker.o:(.option_setting_ofs0)
+ 2c9f040  2c9f040        4     1                 g_bsp_cfg_option_setting_ofs0
+ 2c9f044  2c9f044        0     1         __option_setting_ofs0_reg$$Limit = .
+ 2c9f044  2c9f044        0     1 .option_setting_ofs0.endof
+ 2c9f044  2c9f044        0     1         __ddsc_OPTION_SETTING_OFS0_END = .
+ 2c9f044  2c9f044        0     1 .option_setting_ofs2.startof
+ 2c9f044  2c9f044        0     1         __ddsc_OPTION_SETTING_OFS2_START = .
+ 2c9f044  2c9f044        4     4 __option_setting_ofs2_reg$$
+ 2c9f044  2c9f044        0     1         __option_setting_ofs2_reg$$Base = .
+ 2c9f044  2c9f044        4     4         ./ra/fsp/src/bsp/mcu/ra8p1/bsp_linker.o:(.option_setting_ofs2)
+ 2c9f044  2c9f044        4     1                 g_bsp_cfg_option_setting_ofs2
+ 2c9f048  2c9f048        0     1         __option_setting_ofs2_reg$$Limit = .
+ 2c9f048  2c9f048        0     1 .option_setting_ofs2.endof
+ 2c9f048  2c9f048        0     1         __ddsc_OPTION_SETTING_OFS2_END = .
+ 2c9f074  2c9f074        0     1 .option_setting_sas.startof
+ 2c9f074  2c9f074        0     1         __ddsc_OPTION_SETTING_SAS_START = .
+ 2c9f074  2c9f074        0     1 __option_setting_sas_reg$$
+ 2c9f074  2c9f074        0     1         __option_setting_sas_reg$$Base = .
+ 2c9f074  2c9f074        0     1         __option_setting_sas_reg$$Limit = .
+ 2c9f074  2c9f074        0     1 .option_setting_sas.endof
+ 2c9f074  2c9f074        0     1         __ddsc_OPTION_SETTING_SAS_END = .
+12c9f4c0 12c9f4c0        0     1 .option_setting_ofs1.startof
+12c9f4c0 12c9f4c0        0     1         __ddsc_OPTION_SETTING_OFS1_START = .
+12c9f4c0 12c9f4c0        0     1 __option_setting_ofs1_reg$$
+12c9f4c0 12c9f4c0        0     1         __option_setting_ofs1_reg$$Base = .
+12c9f4c0 12c9f4c0        0     1         __option_setting_ofs1_reg$$Limit = .
+12c9f4c0 12c9f4c0        0     1 .option_setting_ofs1.endof
+12c9f4c0 12c9f4c0        0     1         __ddsc_OPTION_SETTING_OFS1_END = .
+ 2c9f0c0  2c9f0c0        0     1 .option_setting_ofs1_sec.startof
+ 2c9f0c0  2c9f0c0        0     1         __ddsc_OPTION_SETTING_OFS1_SEC_START = .
+ 2c9f0c0  2c9f0c0        4     4 __option_setting_ofs1_sec_reg$$
+ 2c9f0c0  2c9f0c0        0     1         __option_setting_ofs1_sec_reg$$Base = .
+ 2c9f0c0  2c9f0c0        4     4         ./ra/fsp/src/bsp/mcu/ra8p1/bsp_linker.o:(.option_setting_ofs1_sec)
+ 2c9f0c0  2c9f0c0        4     1                 g_bsp_cfg_option_setting_ofs1_sec
+ 2c9f0c4  2c9f0c4        0     1         __option_setting_ofs1_sec_reg$$Limit = .
+ 2c9f0c4  2c9f0c4        0     1 .option_setting_ofs1_sec.endof
+ 2c9f0c4  2c9f0c4        0     1         __ddsc_OPTION_SETTING_OFS1_SEC_END = .
+ 2c9f120  2c9f120        0     1 .option_setting_ofs1_sel.startof
+ 2c9f120  2c9f120        0     1         __ddsc_OPTION_SETTING_OFS1_SEL_START = .
+ 2c9f120  2c9f120        4     4 __option_setting_ofs1_sel_reg$$
+ 2c9f120  2c9f120        0     1         __option_setting_ofs1_sel_reg$$Base = .
+ 2c9f120  2c9f120        4     4         ./ra/fsp/src/bsp/mcu/ra8p1/bsp_linker.o:(.option_setting_ofs1_sel)
+ 2c9f120  2c9f120        4     1                 g_bsp_cfg_option_setting_ofs1_sel
+ 2c9f124  2c9f124        0     1         __option_setting_ofs1_sel_reg$$Limit = .
+ 2c9f124  2c9f124        0     1 .option_setting_ofs1_sel.endof
+ 2c9f124  2c9f124        0     1         __ddsc_OPTION_SETTING_OFS1_SEL_END = .
+12c9f4c4 12c9f4c4        0     1 .option_setting_ofs3.startof
+12c9f4c4 12c9f4c4        0     1         __ddsc_OPTION_SETTING_OFS3_START = .
+12c9f4c4 12c9f4c4        0     1 __option_setting_ofs3_reg$$
+12c9f4c4 12c9f4c4        0     1         __option_setting_ofs3_reg$$Base = .
+12c9f4c4 12c9f4c4        0     1         __option_setting_ofs3_reg$$Limit = .
+12c9f4c4 12c9f4c4        0     1 .option_setting_ofs3.endof
+12c9f4c4 12c9f4c4        0     1         __ddsc_OPTION_SETTING_OFS3_END = .
+ 2c9f0c4  2c9f0c4        0     1 .option_setting_ofs3_sec.startof
+ 2c9f0c4  2c9f0c4        0     1         __ddsc_OPTION_SETTING_OFS3_SEC_START = .
+ 2c9f0c4  2c9f0c4        4     4 __option_setting_ofs3_sec_reg$$
+ 2c9f0c4  2c9f0c4        0     1         __option_setting_ofs3_sec_reg$$Base = .
+ 2c9f0c4  2c9f0c4        4     4         ./ra/fsp/src/bsp/mcu/ra8p1/bsp_linker.o:(.option_setting_ofs3_sec)
+ 2c9f0c4  2c9f0c4        4     1                 g_bsp_cfg_option_setting_ofs3_sec
+ 2c9f0c8  2c9f0c8        0     1         __option_setting_ofs3_sec_reg$$Limit = .
+ 2c9f0c8  2c9f0c8        0     1 .option_setting_ofs3_sec.endof
+ 2c9f0c8  2c9f0c8        0     1         __ddsc_OPTION_SETTING_OFS3_SEC_END = .
+ 2c9f124  2c9f124        0     1 .option_setting_ofs3_sel.startof
+ 2c9f124  2c9f124        0     1         __ddsc_OPTION_SETTING_OFS3_SEL_START = .
+ 2c9f124  2c9f124        4     4 __option_setting_ofs3_sel_reg$$
+ 2c9f124  2c9f124        0     1         __option_setting_ofs3_sel_reg$$Base = .
+ 2c9f124  2c9f124        4     4         ./ra/fsp/src/bsp/mcu/ra8p1/bsp_linker.o:(.option_setting_ofs3_sel)
+ 2c9f124  2c9f124        4     1                 g_bsp_cfg_option_setting_ofs3_sel
+ 2c9f128  2c9f128        0     1         __option_setting_ofs3_sel_reg$$Limit = .
+ 2c9f128  2c9f128        0     1 .option_setting_ofs3_sel.endof
+ 2c9f128  2c9f128        0     1         __ddsc_OPTION_SETTING_OFS3_SEL_END = .
+12c9f600 12c9f600        0     1 .option_setting_bps.startof
+12c9f600 12c9f600        0     1         __ddsc_OPTION_SETTING_BPS_START = .
+12c9f600 12c9f600        0     1 __option_setting_bps_reg$$
+12c9f600 12c9f600        0     1         __option_setting_bps_reg$$Base = .
+12c9f600 12c9f600        0     1         __option_setting_bps_reg$$Limit = .
+12c9f600 12c9f600        0     1 .option_setting_bps.endof
+12c9f600 12c9f600        0     1         __ddsc_OPTION_SETTING_BPS_END = .
+ 2c9f200  2c9f200        0     1 .option_setting_bps_sec.startof
+ 2c9f200  2c9f200        0     1         __ddsc_OPTION_SETTING_BPS_SEC_START = .
+ 2c9f200  2c9f200        0     1 __option_setting_bps_sec_reg$$
+ 2c9f200  2c9f200        0     1         __option_setting_bps_sec_reg$$Base = .
+ 2c9f200  2c9f200        0     1         __option_setting_bps_sec_reg$$Limit = .
+ 2c9f200  2c9f200        0     1 .option_setting_bps_sec.endof
+ 2c9f200  2c9f200        0     1         __ddsc_OPTION_SETTING_BPS_SEC_END = .
+ 2e07600  2e07600        0     1 .option_setting_otp_fsblctrl0.startof
+ 2e07600  2e07600        0     1         __ddsc_OPTION_SETTING_OTP_FSBLCTRL0_START = .
+ 2e07600  2e07600        0     1 __option_setting_otp_fsblctrl0_reg$$
+ 2e07600  2e07600        0     1         __option_setting_otp_fsblctrl0_reg$$Base = .
+ 2e07600  2e07600        0     1         __option_setting_otp_fsblctrl0_reg$$Limit = .
+ 2e07600  2e07600        0     1 .option_setting_otp_fsblctrl0.endof
+ 2e07600  2e07600        0     1         __ddsc_OPTION_SETTING_OTP_FSBLCTRL0_END = .
+ 2e07604  2e07604        0     1 .option_setting_otp_fsblctrl1.startof
+ 2e07604  2e07604        0     1         __ddsc_OPTION_SETTING_OTP_FSBLCTRL1_START = .
+ 2e07604  2e07604        0     1 __option_setting_otp_fsblctrl1_reg$$
+ 2e07604  2e07604        0     1         __option_setting_otp_fsblctrl1_reg$$Base = .
+ 2e07604  2e07604        0     1         __option_setting_otp_fsblctrl1_reg$$Limit = .
+ 2e07604  2e07604        0     1 .option_setting_otp_fsblctrl1.endof
+ 2e07604  2e07604        0     1         __ddsc_OPTION_SETTING_OTP_FSBLCTRL1_END = .
+ 2e07608  2e07608        0     1 .option_setting_otp_fsblctrl2.startof
+ 2e07608  2e07608        0     1         __ddsc_OPTION_SETTING_OTP_FSBLCTRL2_START = .
+ 2e07608  2e07608        0     1 __option_setting_otp_fsblctrl2_reg$$
+ 2e07608  2e07608        0     1         __option_setting_otp_fsblctrl2_reg$$Base = .
+ 2e07608  2e07608        0     1         __option_setting_otp_fsblctrl2_reg$$Limit = .
+ 2e07608  2e07608        0     1 .option_setting_otp_fsblctrl2.endof
+ 2e07608  2e07608        0     1         __ddsc_OPTION_SETTING_OTP_FSBLCTRL2_END = .
+ 2e07614  2e07614        0     1 .option_setting_otp_samr.startof
+ 2e07614  2e07614        0     1         __ddsc_OPTION_SETTING_OTP_SAMR_START = .
+ 2e07614  2e07614        0     1 __option_setting_otp_samr_reg$$
+ 2e07614  2e07614        0     1         __option_setting_otp_samr_reg$$Base = .
+ 2e07614  2e07614        0     1         __option_setting_otp_samr_reg$$Limit = .
+ 2e07614  2e07614        0     1 .option_setting_otp_samr.endof
+ 2e07614  2e07614        0     1         __ddsc_OPTION_SETTING_OTP_SAMR_END = .
+ 2e07620  2e07620        0     1 .option_setting_otp_sacc00.startof
+ 2e07620  2e07620        0     1         __ddsc_OPTION_SETTING_OTP_SACC00_START = .
+ 2e07620  2e07620        0     1 __option_setting_otp_sacc00_reg$$
+ 2e07620  2e07620        0     1         __option_setting_otp_sacc00_reg$$Base = .
+ 2e07620  2e07620        0     1         __option_setting_otp_sacc00_reg$$Limit = .
+ 2e07620  2e07620        0     1 .option_setting_otp_sacc00.endof
+ 2e07620  2e07620        0     1         __ddsc_OPTION_SETTING_OTP_SACC00_END = .
+ 2e07630  2e07630        0     1 .option_setting_otp_sacc10.startof
+ 2e07630  2e07630        0     1         __ddsc_OPTION_SETTING_OTP_SACC10_START = .
+ 2e07630  2e07630        0     1 __option_setting_otp_sacc10_reg$$
+ 2e07630  2e07630        0     1         __option_setting_otp_sacc10_reg$$Base = .
+ 2e07630  2e07630        0     1         __option_setting_otp_sacc10_reg$$Limit = .
+ 2e07630  2e07630        0     1 .option_setting_otp_sacc10.endof
+ 2e07630  2e07630        0     1         __ddsc_OPTION_SETTING_OTP_SACC10_END = .
+ 2e07640  2e07640        0     1 .option_setting_otp_sacc01.startof
+ 2e07640  2e07640        0     1         __ddsc_OPTION_SETTING_OTP_SACC01_START = .
+ 2e07640  2e07640        0     1 __option_setting_otp_sacc01_reg$$
+ 2e07640  2e07640        0     1         __option_setting_otp_sacc01_reg$$Base = .
+ 2e07640  2e07640        0     1         __option_setting_otp_sacc01_reg$$Limit = .
+ 2e07640  2e07640        0     1 .option_setting_otp_sacc01.endof
+ 2e07640  2e07640        0     1         __ddsc_OPTION_SETTING_OTP_SACC01_END = .
+ 2e07650  2e07650        0     1 .option_setting_otp_sacc11.startof
+ 2e07650  2e07650        0     1         __ddsc_OPTION_SETTING_OTP_SACC11_START = .
+ 2e07650  2e07650        0     1 __option_setting_otp_sacc11_reg$$
+ 2e07650  2e07650        0     1         __option_setting_otp_sacc11_reg$$Base = .
+ 2e07650  2e07650        0     1         __option_setting_otp_sacc11_reg$$Limit = .
+ 2e07650  2e07650        0     1 .option_setting_otp_sacc11.endof
+ 2e07650  2e07650        0     1         __ddsc_OPTION_SETTING_OTP_SACC11_END = .
+ 2e07660  2e07660        0     1 .option_setting_otp_sacc02.startof
+ 2e07660  2e07660        0     1         __ddsc_OPTION_SETTING_OTP_SACC02_START = .
+ 2e07660  2e07660        0     1 __option_setting_otp_sacc02_reg$$
+ 2e07660  2e07660        0     1         __option_setting_otp_sacc02_reg$$Base = .
+ 2e07660  2e07660        0     1         __option_setting_otp_sacc02_reg$$Limit = .
+ 2e07660  2e07660        0     1 .option_setting_otp_sacc02.endof
+ 2e07660  2e07660        0     1         __ddsc_OPTION_SETTING_OTP_SACC02_END = .
+ 2e07670  2e07670        0     1 .option_setting_otp_sacc12.startof
+ 2e07670  2e07670        0     1         __ddsc_OPTION_SETTING_OTP_SACC12_START = .
+ 2e07670  2e07670        0     1 __option_setting_otp_sacc12_reg$$
+ 2e07670  2e07670        0     1         __option_setting_otp_sacc12_reg$$Base = .
+ 2e07670  2e07670        0     1         __option_setting_otp_sacc12_reg$$Limit = .
+ 2e07670  2e07670        0     1 .option_setting_otp_sacc12.endof
+ 2e07670  2e07670        0     1         __ddsc_OPTION_SETTING_OTP_SACC12_END = .
+ 2e07680  2e07680        0     1 .option_setting_otp_sacc03.startof
+ 2e07680  2e07680        0     1         __ddsc_OPTION_SETTING_OTP_SACC03_START = .
+ 2e07680  2e07680        0     1 __option_setting_otp_sacc03_reg$$
+ 2e07680  2e07680        0     1         __option_setting_otp_sacc03_reg$$Base = .
+ 2e07680  2e07680        0     1         __option_setting_otp_sacc03_reg$$Limit = .
+ 2e07680  2e07680        0     1 .option_setting_otp_sacc03.endof
+ 2e07680  2e07680        0     1         __ddsc_OPTION_SETTING_OTP_SACC03_END = .
+ 2e07690  2e07690        0     1 .option_setting_otp_sacc13.startof
+ 2e07690  2e07690        0     1         __ddsc_OPTION_SETTING_OTP_SACC13_START = .
+ 2e07690  2e07690        0     1 __option_setting_otp_sacc13_reg$$
+ 2e07690  2e07690        0     1         __option_setting_otp_sacc13_reg$$Base = .
+ 2e07690  2e07690        0     1         __option_setting_otp_sacc13_reg$$Limit = .
+ 2e07690  2e07690        0     1 .option_setting_otp_sacc13.endof
+ 2e07690  2e07690        0     1         __ddsc_OPTION_SETTING_OTP_SACC13_END = .
+ 2e17700  2e17700        0     1 .option_setting_otp_pbps_sec.startof
+ 2e17700  2e17700        0     1         __ddsc_OPTION_SETTING_OTP_PBPS_SEC_START = .
+ 2e17700  2e17700        0     1 __option_setting_otp_pbps_sec_reg$$
+ 2e17700  2e17700        0     1         __option_setting_otp_pbps_sec_reg$$Base = .
+ 2e17700  2e17700        0     1         __option_setting_otp_pbps_sec_reg$$Limit = .
+ 2e17700  2e17700        0     1 .option_setting_otp_pbps_sec.endof
+ 2e17700  2e17700        0     1         __ddsc_OPTION_SETTING_OTP_PBPS_SEC_END = .
+12e17780 12e17780        0     1 .option_setting_otp_pbps.startof
+12e17780 12e17780        0     1         __ddsc_OPTION_SETTING_OTP_PBPS_START = .
+12e17780 12e17780        0     1 __option_setting_otp_pbps_reg$$
+12e17780 12e17780        0     1         __option_setting_otp_pbps_reg$$Base = .
+12e17780 12e17780        0     1         __option_setting_otp_pbps_reg$$Limit = .
+12e17780 12e17780        0     1 .option_setting_otp_pbps.endof
+12e17780 12e17780        0     1         __ddsc_OPTION_SETTING_OTP_PBPS_END = .
+ 2e17920  2e17920        0     1 .option_setting_otp_zhuk.startof
+ 2e17920  2e17920        0     1         __ddsc_OPTION_SETTING_OTP_ZHUK_START = .
+ 2e17920  2e17920        0     1 __option_setting_otp_zhuk_reg$$
+ 2e17920  2e17920        0     1         __option_setting_otp_zhuk_reg$$Base = .
+ 2e17920  2e17920        0     1         __option_setting_otp_zhuk_reg$$Limit = .
+ 2e17920  2e17920        0     1 .option_setting_otp_zhuk.endof
+ 2e17920  2e17920        0     1         __ddsc_OPTION_SETTING_OTP_ZHUK_END = .
+ 2e17920  2e17920        0     1 PROVIDE( __tls_base = ADDR (__ram_tdata$$))
+ 2e17920  2e17920        0     1 PROVIDE( __tdata_source = LOADADDR (__ram_tdata$$))
+ 2e17920  2e17920        0     1 PROVIDE( __tdata_size = SIZEOF (__ram_tdata$$))
+ 2e17920  2e17920        0     1 PROVIDE( __tbss_offset = ADDR (__ram_tbss$$) - ADDR (__ram_tdata$$))
+ 2e17920  2e17920        0     1 PROVIDE( __tbss_size = SIZEOF (__ram_tbss$$))
+ 2e17920  2e17920        0     1 PROVIDE( __arm32_tls_tcb_offset = 8)
+       0        0       3c     1 .ARM.attributes
+       0        0       3c     1         C:\software_install\Toolchain_LLVM\ATfE-22.1.0-Windows-x86_64\ATfE-22.1.0-Windows-x86_64\bin\..\lib\clang-runtimes/arm-none-eabi/armv8.1m.main_hard_fpdp_nomve_exn_rtti_unaligned_size\lib\crt0.o:(.ARM.attributes)
+       0        0     1cf6     1 .debug_loclists
+       0        0      4d6     1         ./src/hal_entry.o:(.debug_loclists)
+     4d6      4d6       1e     1         ./src/hal_warmstart.o:(.debug_loclists)
+     4f4      4f4       8c     1         ./ra/fsp/src/r_mipi_phy/r_mipi_phy.o:(.debug_loclists)
+     580      580      4f9     1         ./ra/fsp/src/r_mipi_dsi/r_mipi_dsi.o:(.debug_loclists)
+     a79      a79      41c     1         ./ra/fsp/src/r_ioport/r_ioport.o:(.debug_loclists)
+     e95      e95      84a     1         ./ra/fsp/src/r_glcdc/r_glcdc.o:(.debug_loclists)
+    16df     16df      2ae     1         ./ra/fsp/src/bsp/mcu/all/bsp_clocks.o:(.debug_loclists)
+    198d     198d       1d     1         ./ra/fsp/src/bsp/mcu/all/bsp_common.o:(.debug_loclists)
+    19aa     19aa      10a     1         ./ra/fsp/src/bsp/mcu/all/bsp_delay.o:(.debug_loclists)
+    1ab4     1ab4       35     1         ./ra/fsp/src/bsp/mcu/all/bsp_group_irq.o:(.debug_loclists)
+    1ae9     1ae9       5c     1         ./ra/fsp/src/bsp/mcu/all/bsp_ipc.o:(.debug_loclists)
+    1b45     1b45       50     1         ./ra/fsp/src/bsp/mcu/all/bsp_ospi_b.o:(.debug_loclists)
+    1b95     1b95       5c     1         ./ra/fsp/src/bsp/mcu/all/bsp_register_protection.o:(.debug_loclists)
+    1bf1     1bf1       1e     1         ./ra/fsp/src/bsp/mcu/all/bsp_sbrk.o:(.debug_loclists)
+    1c0f     1c0f       36     1         ./ra/fsp/src/bsp/mcu/all/bsp_sdram.o:(.debug_loclists)
+    1c45     1c45       b1     1         ./ra/fsp/src/bsp/cmsis/Device/RENESAS/Source/system.o:(.debug_loclists)
+       0        0     2b50     1 .debug_abbrev
+       0        0      322     1         ./src/hal_entry.o:(.debug_abbrev)
+     322      322      106     1         ./src/hal_warmstart.o:(.debug_abbrev)
+     428      428      280     1         ./ra_gen/common_data.o:(.debug_abbrev)
+     6a8      6a8       4d     1         ./ra_gen/hal_data.o:(.debug_abbrev)
+     6f5      6f5       3c     1         ./ra_gen/main.o:(.debug_abbrev)
+     731      731       e6     1         ./ra_gen/pin_data.o:(.debug_abbrev)
+     817      817       a8     1         ./ra_gen/vector_data.o:(.debug_abbrev)
+     8bf      8bf      281     1         ./ra/fsp/src/r_mipi_phy/r_mipi_phy.o:(.debug_abbrev)
+     b40      b40      4bf     1         ./ra/fsp/src/r_mipi_dsi/r_mipi_dsi.o:(.debug_abbrev)
+     fff      fff      312     1         ./ra/fsp/src/r_ioport/r_ioport.o:(.debug_abbrev)
+    1311     1311      44c     1         ./ra/fsp/src/r_glcdc/r_glcdc.o:(.debug_abbrev)
+    175d     175d       a2     1         ./ra/fsp/src/bsp/mcu/ra8p1/bsp_linker.o:(.debug_abbrev)
+    17ff     17ff      34b     1         ./ra/fsp/src/bsp/mcu/all/bsp_clocks.o:(.debug_abbrev)
+    1b4a     1b4a      149     1         ./ra/fsp/src/bsp/mcu/all/bsp_common.o:(.debug_abbrev)
+    1c93     1c93       ad     1         ./ra/fsp/src/bsp/mcu/all/bsp_delay.o:(.debug_abbrev)
+    1d40     1d40      208     1         ./ra/fsp/src/bsp/mcu/all/bsp_group_irq.o:(.debug_abbrev)
+    1f48     1f48       44     1         ./ra/fsp/src/bsp/mcu/all/bsp_io.o:(.debug_abbrev)
+    1f8c     1f8c      1d3     1         ./ra/fsp/src/bsp/mcu/all/bsp_ipc.o:(.debug_abbrev)
+    215f     215f      17a     1         ./ra/fsp/src/bsp/mcu/all/bsp_irq.o:(.debug_abbrev)
+    22d9     22d9      10a     1         ./ra/fsp/src/bsp/mcu/all/bsp_ospi_b.o:(.debug_abbrev)
+    23e3     23e3      1f6     1         ./ra/fsp/src/bsp/mcu/all/bsp_register_protection.o:(.debug_abbrev)
+    25d9     25d9       67     1         ./ra/fsp/src/bsp/mcu/all/bsp_sbrk.o:(.debug_abbrev)
+    2640     2640      1c4     1         ./ra/fsp/src/bsp/mcu/all/bsp_sdram.o:(.debug_abbrev)
+    2804     2804       a7     1         ./ra/fsp/src/bsp/cmsis/Device/RENESAS/Source/startup.o:(.debug_abbrev)
+    28ab     28ab      2a5     1         ./ra/fsp/src/bsp/cmsis/Device/RENESAS/Source/system.o:(.debug_abbrev)
+       0        0    4709f     1 .debug_info
+       0        0     2a45     1         ./src/hal_entry.o:(.debug_info)
+    2a45     2a45      9fb     1         ./src/hal_warmstart.o:(.debug_info)
+    3440     3440     244a     1         ./ra_gen/common_data.o:(.debug_info)
+    588a     588a       3a     1         ./ra_gen/hal_data.o:(.debug_info)
+    58c4     58c4       37     1         ./ra_gen/main.o:(.debug_info)
+    58fb     58fb      49b     1         ./ra_gen/pin_data.o:(.debug_info)
+    5d96     5d96      90c     1         ./ra_gen/vector_data.o:(.debug_info)
+    66a2     66a2     5dfd     1         ./ra/fsp/src/r_mipi_phy/r_mipi_phy.o:(.debug_info)
+    c49f     c49f     d637     1         ./ra/fsp/src/r_mipi_dsi/r_mipi_dsi.o:(.debug_info)
+   19ad6    19ad6     8193     1         ./ra/fsp/src/r_ioport/r_ioport.o:(.debug_info)
+   21c69    21c69     55dc     1         ./ra/fsp/src/r_glcdc/r_glcdc.o:(.debug_info)
+   27245    27245      20b     1         ./ra/fsp/src/bsp/mcu/ra8p1/bsp_linker.o:(.debug_info)
+   27450    27450     8954     1         ./ra/fsp/src/bsp/mcu/all/bsp_clocks.o:(.debug_info)
+   2fda4    2fda4      59c     1         ./ra/fsp/src/bsp/mcu/all/bsp_common.o:(.debug_info)
+   30340    30340      104     1         ./ra/fsp/src/bsp/mcu/all/bsp_delay.o:(.debug_info)
+   30444    30444     11d9     1         ./ra/fsp/src/bsp/mcu/all/bsp_group_irq.o:(.debug_info)
+   3161d    3161d       43     1         ./ra/fsp/src/bsp/mcu/all/bsp_io.o:(.debug_info)
+   31660    31660     1623     1         ./ra/fsp/src/bsp/mcu/all/bsp_ipc.o:(.debug_info)
+   32c83    32c83     15b8     1         ./ra/fsp/src/bsp/mcu/all/bsp_irq.o:(.debug_info)
+   3423b    3423b      592     1         ./ra/fsp/src/bsp/mcu/all/bsp_ospi_b.o:(.debug_info)
+   347cd    347cd     52d9     1         ./ra/fsp/src/bsp/mcu/all/bsp_register_protection.o:(.debug_info)
+   39aa6    39aa6       5f     1         ./ra/fsp/src/bsp/mcu/all/bsp_sbrk.o:(.debug_info)
+   39b05    39b05     6a9e     1         ./ra/fsp/src/bsp/mcu/all/bsp_sdram.o:(.debug_info)
+   405a3    405a3       b1     1         ./ra/fsp/src/bsp/cmsis/Device/RENESAS/Source/startup.o:(.debug_info)
+   40654    40654     6a4b     1         ./ra/fsp/src/bsp/cmsis/Device/RENESAS/Source/system.o:(.debug_info)
+       0        0      51b     1 .debug_rnglists
+       0        0       fa     1         ./src/hal_entry.o:(.debug_rnglists)
+      fa       fa       18     1         ./ra/fsp/src/r_mipi_phy/r_mipi_phy.o:(.debug_rnglists)
+     112      112      121     1         ./ra/fsp/src/r_mipi_dsi/r_mipi_dsi.o:(.debug_rnglists)
+     233      233       5e     1         ./ra/fsp/src/r_ioport/r_ioport.o:(.debug_rnglists)
+     291      291      101     1         ./ra/fsp/src/r_glcdc/r_glcdc.o:(.debug_rnglists)
+     392      392       a7     1         ./ra/fsp/src/bsp/mcu/all/bsp_clocks.o:(.debug_rnglists)
+     439      439       1a     1         ./ra/fsp/src/bsp/mcu/all/bsp_common.o:(.debug_rnglists)
+     453      453       17     1         ./ra/fsp/src/bsp/mcu/all/bsp_delay.o:(.debug_rnglists)
+     46a      46a       17     1         ./ra/fsp/src/bsp/mcu/all/bsp_group_irq.o:(.debug_rnglists)
+     481      481       20     1         ./ra/fsp/src/bsp/mcu/all/bsp_ipc.o:(.debug_rnglists)
+     4a1      4a1       17     1         ./ra/fsp/src/bsp/mcu/all/bsp_register_protection.o:(.debug_rnglists)
+     4b8      4b8       1b     1         ./ra/fsp/src/bsp/mcu/all/bsp_sdram.o:(.debug_rnglists)
+     4d3      4d3       17     1         ./ra/fsp/src/bsp/cmsis/Device/RENESAS/Source/startup.o:(.debug_rnglists)
+     4ea      4ea       31     1         ./ra/fsp/src/bsp/cmsis/Device/RENESAS/Source/system.o:(.debug_rnglists)
+       0        0    13b24     1 .debug_str_offsets
+       0        0     10e8     1         ./src/hal_entry.o:(.debug_str_offsets)
+    10e8     10e8      820     1         ./src/hal_warmstart.o:(.debug_str_offsets)
+    1908     1908     1220     1         ./ra_gen/common_data.o:(.debug_str_offsets)
+    2b28     2b28       1c     1         ./ra_gen/hal_data.o:(.debug_str_offsets)
+    2b44     2b44       1c     1         ./ra_gen/main.o:(.debug_str_offsets)
+    2b60     2b60      428     1         ./ra_gen/pin_data.o:(.debug_str_offsets)
+    2f88     2f88      804     1         ./ra_gen/vector_data.o:(.debug_str_offsets)
+    378c     378c     189c     1         ./ra/fsp/src/r_mipi_phy/r_mipi_phy.o:(.debug_str_offsets)
+    5028     5028     2588     1         ./ra/fsp/src/r_mipi_dsi/r_mipi_dsi.o:(.debug_str_offsets)
+    75b0     75b0     224c     1         ./ra/fsp/src/r_ioport/r_ioport.o:(.debug_str_offsets)
+    97fc     97fc     19f8     1         ./ra/fsp/src/r_glcdc/r_glcdc.o:(.debug_str_offsets)
+    b1f4     b1f4       ac     1         ./ra/fsp/src/bsp/mcu/ra8p1/bsp_linker.o:(.debug_str_offsets)
+    b2a0     b2a0     1e40     1         ./ra/fsp/src/bsp/mcu/all/bsp_clocks.o:(.debug_str_offsets)
+    d0e0     d0e0      468     1         ./ra/fsp/src/bsp/mcu/all/bsp_common.o:(.debug_str_offsets)
+    d548     d548       74     1         ./ra/fsp/src/bsp/mcu/all/bsp_delay.o:(.debug_str_offsets)
+    d5bc     d5bc      7e0     1         ./ra/fsp/src/bsp/mcu/all/bsp_group_irq.o:(.debug_str_offsets)
+    dd9c     dd9c       24     1         ./ra/fsp/src/bsp/mcu/all/bsp_io.o:(.debug_str_offsets)
+    ddc0     ddc0      8a8     1         ./ra/fsp/src/bsp/mcu/all/bsp_ipc.o:(.debug_str_offsets)
+    e668     e668      b8c     1         ./ra/fsp/src/bsp/mcu/all/bsp_irq.o:(.debug_str_offsets)
+    f1f4     f1f4      494     1         ./ra/fsp/src/bsp/mcu/all/bsp_ospi_b.o:(.debug_str_offsets)
+    f688     f688     1328     1         ./ra/fsp/src/bsp/mcu/all/bsp_register_protection.o:(.debug_str_offsets)
+   109b0    109b0       2c     1         ./ra/fsp/src/bsp/mcu/all/bsp_sbrk.o:(.debug_str_offsets)
+   109dc    109dc     16fc     1         ./ra/fsp/src/bsp/mcu/all/bsp_sdram.o:(.debug_str_offsets)
+   120d8    120d8       3c     1         ./ra/fsp/src/bsp/cmsis/Device/RENESAS/Source/startup.o:(.debug_str_offsets)
+   12114    12114     1a10     1         ./ra/fsp/src/bsp/cmsis/Device/RENESAS/Source/system.o:(.debug_str_offsets)
+       0        0    15838     1 .debug_str
+       0        0    15838     1         <internal>:(.debug_str)
+       0        0      624     1 .debug_addr
+       0        0       5c     1         ./src/hal_entry.o:(.debug_addr)
+      5c       5c       10     1         ./src/hal_warmstart.o:(.debug_addr)
+      6c       6c       50     1         ./ra_gen/common_data.o:(.debug_addr)
+      bc       bc        c     1         ./ra_gen/hal_data.o:(.debug_addr)
+      c8       c8        c     1         ./ra_gen/main.o:(.debug_addr)
+      d4       d4       10     1         ./ra_gen/pin_data.o:(.debug_addr)
+      e4       e4       10     1         ./ra_gen/vector_data.o:(.debug_addr)
+      f4       f4       18     1         ./ra/fsp/src/r_mipi_phy/r_mipi_phy.o:(.debug_addr)
+     10c      10c      124     1         ./ra/fsp/src/r_mipi_dsi/r_mipi_dsi.o:(.debug_addr)
+     230      230       90     1         ./ra/fsp/src/r_ioport/r_ioport.o:(.debug_addr)
+     2c0      2c0      128     1         ./ra/fsp/src/r_glcdc/r_glcdc.o:(.debug_addr)
+     3e8      3e8       30     1         ./ra/fsp/src/bsp/mcu/ra8p1/bsp_linker.o:(.debug_addr)
+     418      418       b0     1         ./ra/fsp/src/bsp/mcu/all/bsp_clocks.o:(.debug_addr)
+     4c8      4c8       20     1         ./ra/fsp/src/bsp/mcu/all/bsp_common.o:(.debug_addr)
+     4e8      4e8       20     1         ./ra/fsp/src/bsp/mcu/all/bsp_delay.o:(.debug_addr)
+     508      508       1c     1         ./ra/fsp/src/bsp/mcu/all/bsp_group_irq.o:(.debug_addr)
+     524      524        c     1         ./ra/fsp/src/bsp/mcu/all/bsp_io.o:(.debug_addr)
+     530      530       24     1         ./ra/fsp/src/bsp/mcu/all/bsp_ipc.o:(.debug_addr)
+     554      554       18     1         ./ra/fsp/src/bsp/mcu/all/bsp_irq.o:(.debug_addr)
+     56c      56c       14     1         ./ra/fsp/src/bsp/mcu/all/bsp_ospi_b.o:(.debug_addr)
+     580      580       2c     1         ./ra/fsp/src/bsp/mcu/all/bsp_register_protection.o:(.debug_addr)
+     5ac      5ac        c     1         ./ra/fsp/src/bsp/mcu/all/bsp_sbrk.o:(.debug_addr)
+     5b8      5b8       14     1         ./ra/fsp/src/bsp/mcu/all/bsp_sdram.o:(.debug_addr)
+     5cc      5cc       1c     1         ./ra/fsp/src/bsp/cmsis/Device/RENESAS/Source/startup.o:(.debug_addr)
+     5e8      5e8       3c     1         ./ra/fsp/src/bsp/cmsis/Device/RENESAS/Source/system.o:(.debug_addr)
+       0        0       29     1 .comment
+       0        0       29     1         <internal>:(.comment)
+       0        0      aac     4 .debug_frame
+       0        0       64     4         ./src/hal_entry.o:(.debug_frame)
+      64       64       24     4         ./src/hal_warmstart.o:(.debug_frame)
+      88       88       24     4         ./ra_gen/common_data.o:(.debug_frame)
+      ac       ac       24     4         ./ra_gen/hal_data.o:(.debug_frame)
+      d0       d0       2c     4         ./ra_gen/main.o:(.debug_frame)
+      fc       fc       44     4         ./ra/fsp/src/r_mipi_phy/r_mipi_phy.o:(.debug_frame)
+     140      140      1e4     4         ./ra/fsp/src/r_mipi_dsi/r_mipi_dsi.o:(.debug_frame)
+     324      324      160     4         ./ra/fsp/src/r_ioport/r_ioport.o:(.debug_frame)
+     484      484      1c4     4         ./ra/fsp/src/r_glcdc/r_glcdc.o:(.debug_frame)
+     648      648      168     4         ./ra/fsp/src/bsp/mcu/all/bsp_clocks.o:(.debug_frame)
+     7b0      7b0       44     4         ./ra/fsp/src/bsp/mcu/all/bsp_common.o:(.debug_frame)
+     7f4      7f4       34     4         ./ra/fsp/src/bsp/mcu/all/bsp_delay.o:(.debug_frame)
+     828      828       44     4         ./ra/fsp/src/bsp/mcu/all/bsp_group_irq.o:(.debug_frame)
+     86c      86c       6c     4         ./ra/fsp/src/bsp/mcu/all/bsp_ipc.o:(.debug_frame)
+     8d8      8d8       2c     4         ./ra/fsp/src/bsp/mcu/all/bsp_irq.o:(.debug_frame)
+     904      904       30     4         ./ra/fsp/src/bsp/mcu/all/bsp_ospi_b.o:(.debug_frame)
+     934      934       3c     4         ./ra/fsp/src/bsp/mcu/all/bsp_register_protection.o:(.debug_frame)
+     970      970       2c     4         ./ra/fsp/src/bsp/mcu/all/bsp_sbrk.o:(.debug_frame)
+     99c      99c       58     4         ./ra/fsp/src/bsp/mcu/all/bsp_sdram.o:(.debug_frame)
+     9f4      9f4       34     4         ./ra/fsp/src/bsp/cmsis/Device/RENESAS/Source/startup.o:(.debug_frame)
+     a28      a28       60     4         ./ra/fsp/src/bsp/cmsis/Device/RENESAS/Source/system.o:(.debug_frame)
+     a88      a88       24     4         C:\software_install\Toolchain_LLVM\ATfE-22.1.0-Windows-x86_64\ATfE-22.1.0-Windows-x86_64\bin\..\lib\clang-runtimes/arm-none-eabi/armv8.1m.main_hard_fpdp_nomve_exn_rtti_unaligned_size\lib\libc.a(read_tp.S.o):(.debug_frame)
+       0        0     450a     1 .debug_line
+       0        0      55a     1         ./src/hal_entry.o:(.debug_line)
+     55a      55a      119     1         ./src/hal_warmstart.o:(.debug_line)
+     673      673      18e     1         ./ra_gen/common_data.o:(.debug_line)
+     801      801       81     1         ./ra_gen/hal_data.o:(.debug_line)
+     882      882       71     1         ./ra_gen/main.o:(.debug_line)
+     8f3      8f3       bc     1         ./ra_gen/pin_data.o:(.debug_line)
+     9af      9af       9f     1         ./ra_gen/vector_data.o:(.debug_line)
+     a4e      a4e      224     1         ./ra/fsp/src/r_mipi_phy/r_mipi_phy.o:(.debug_line)
+     c72      c72      d29     1         ./ra/fsp/src/r_mipi_dsi/r_mipi_dsi.o:(.debug_line)
+    199b     199b      5b0     1         ./ra/fsp/src/r_ioport/r_ioport.o:(.debug_line)
+    1f4b     1f4b      c57     1         ./ra/fsp/src/r_glcdc/r_glcdc.o:(.debug_line)
+    2ba2     2ba2       a7     1         ./ra/fsp/src/bsp/mcu/ra8p1/bsp_linker.o:(.debug_line)
+    2c49     2c49      8f2     1         ./ra/fsp/src/bsp/mcu/all/bsp_clocks.o:(.debug_line)
+    353b     353b      10d     1         ./ra/fsp/src/bsp/mcu/all/bsp_common.o:(.debug_line)
+    3648     3648      145     1         ./ra/fsp/src/bsp/mcu/all/bsp_delay.o:(.debug_line)
+    378d     378d      158     1         ./ra/fsp/src/bsp/mcu/all/bsp_group_irq.o:(.debug_line)
+    38e5     38e5       8e     1         ./ra/fsp/src/bsp/mcu/all/bsp_io.o:(.debug_line)
+    3973     3973      1b4     1         ./ra/fsp/src/bsp/mcu/all/bsp_ipc.o:(.debug_line)
+    3b27     3b27      103     1         ./ra/fsp/src/bsp/mcu/all/bsp_irq.o:(.debug_line)
+    3c2a     3c2a      12c     1         ./ra/fsp/src/bsp/mcu/all/bsp_ospi_b.o:(.debug_line)
+    3d56     3d56      11f     1         ./ra/fsp/src/bsp/mcu/all/bsp_register_protection.o:(.debug_line)
+    3e75     3e75       b3     1         ./ra/fsp/src/bsp/mcu/all/bsp_sbrk.o:(.debug_line)
+    3f28     3f28      222     1         ./ra/fsp/src/bsp/mcu/all/bsp_sdram.o:(.debug_line)
+    414a     414a       be     1         ./ra/fsp/src/bsp/cmsis/Device/RENESAS/Source/startup.o:(.debug_line)
+    4208     4208      302     1         ./ra/fsp/src/bsp/cmsis/Device/RENESAS/Source/system.o:(.debug_line)
+       0        0      d11     1 .debug_line_str
+       0        0      d11     1         <internal>:(.debug_line_str)
+       0        0     2540     4 .symtab
+       0        0     2540     4         <internal>:(.symtab)
+       0        0     1130     1 .shstrtab
+       0        0     1130     1         <internal>:(.shstrtab)
+       0        0     334f     1 .strtab
+       0        0     334f     1         <internal>:(.strtab)
+
+Cross Reference Table
+
+Symbol                                            File
+memcpy                                            C:\software_install\Toolchain_LLVM\ATfE-22.1.0-Windows-x86_64\ATfE-22.1.0-Windows-x86_64\bin\..\lib\clang-runtimes/arm-none-eabi/armv8.1m.main_hard_fpdp_nomve_exn_rtti_unaligned_size\lib\libc.a(memcpy.c.o)
+                                                  C:\software_install\Toolchain_LLVM\ATfE-22.1.0-Windows-x86_64\ATfE-22.1.0-Windows-x86_64\bin\..\lib\clang-runtimes/arm-none-eabi/armv8.1m.main_hard_fpdp_nomve_exn_rtti_unaligned_size\lib\crt0.o
+memset                                            C:\software_install\Toolchain_LLVM\ATfE-22.1.0-Windows-x86_64\ATfE-22.1.0-Windows-x86_64\bin\..\lib\clang-runtimes/arm-none-eabi/armv8.1m.main_hard_fpdp_nomve_exn_rtti_unaligned_size\lib\libc.a(memset.c.o)
+                                                  C:\software_install\Toolchain_LLVM\ATfE-22.1.0-Windows-x86_64\ATfE-22.1.0-Windows-x86_64\bin\..\lib\clang-runtimes/arm-none-eabi/armv8.1m.main_hard_fpdp_nomve_exn_rtti_unaligned_size\lib\crt0.o
+                                                  C:\software_install\Toolchain_LLVM\ATfE-22.1.0-Windows-x86_64\ATfE-22.1.0-Windows-x86_64\bin\..\lib\clang-runtimes/arm-none-eabi/armv8.1m.main_hard_fpdp_nomve_exn_rtti_unaligned_size\lib\libc.a(bzero.c.o)
+_set_tls                                          C:\software_install\Toolchain_LLVM\ATfE-22.1.0-Windows-x86_64\ATfE-22.1.0-Windows-x86_64\bin\..\lib\clang-runtimes/arm-none-eabi/armv8.1m.main_hard_fpdp_nomve_exn_rtti_unaligned_size\lib\libc.a(set_tls.c.o)
+                                                  C:\software_install\Toolchain_LLVM\ATfE-22.1.0-Windows-x86_64\ATfE-22.1.0-Windows-x86_64\bin\..\lib\clang-runtimes/arm-none-eabi/armv8.1m.main_hard_fpdp_nomve_exn_rtti_unaligned_size\lib\crt0.o
+                                                  ./ra/fsp/src/bsp/cmsis/Device/RENESAS/Source/system.o
+main                                              ./ra_gen/main.o
+                                                  C:\software_install\Toolchain_LLVM\ATfE-22.1.0-Windows-x86_64\ATfE-22.1.0-Windows-x86_64\bin\..\lib\clang-runtimes/arm-none-eabi/armv8.1m.main_hard_fpdp_nomve_exn_rtti_unaligned_size\lib\crt0.o
+                                                  ./ra/fsp/src/bsp/cmsis/Device/RENESAS/Source/startup.o
+__tls_base                                        fsp_gen.lld:1285
+                                                  C:\software_install\Toolchain_LLVM\ATfE-22.1.0-Windows-x86_64\ATfE-22.1.0-Windows-x86_64\bin\..\lib\clang-runtimes/arm-none-eabi/armv8.1m.main_hard_fpdp_nomve_exn_rtti_unaligned_size\lib\crt0.o
+                                                  ./ra/fsp/src/bsp/cmsis/Device/RENESAS/Source/system.o
+mipi_dsi_callback                                 ./src/hal_entry.o
+                                                  ./ra_gen/common_data.o
+glcdc_callback                                    ./src/hal_entry.o
+                                                  ./ra_gen/common_data.o
+hal_entry                                         ./src/hal_entry.o
+                                                  ./ra_gen/main.o
+g_ioport_ctrl                                     ./ra_gen/common_data.o
+                                                  ./src/hal_entry.o
+                                                  ./src/hal_warmstart.o
+R_IOPORT_PinWrite                                 ./ra/fsp/src/r_ioport/r_ioport.o
+                                                  ./src/hal_entry.o
+R_BSP_SoftwareDelay                               ./ra/fsp/src/bsp/mcu/all/bsp_delay.o
+                                                  ./src/hal_entry.o
+                                                  ./ra/fsp/src/r_mipi_dsi/r_mipi_dsi.o
+                                                  ./ra/fsp/src/r_ioport/r_ioport.o
+                                                  ./ra/fsp/src/r_glcdc/r_glcdc.o
+                                                  ./ra/fsp/src/bsp/mcu/all/bsp_clocks.o
+g_display_ctrl                                    ./ra_gen/common_data.o
+                                                  ./src/hal_entry.o
+g_display_cfg                                     ./ra_gen/common_data.o
+                                                  ./src/hal_entry.o
+R_GLCDC_Open                                      ./ra/fsp/src/r_glcdc/r_glcdc.o
+                                                  ./src/hal_entry.o
+g_mipi_dsi0_ctrl                                  ./ra_gen/common_data.o
+                                                  ./src/hal_entry.o
+R_MIPI_DSI_Command                                ./ra/fsp/src/r_mipi_dsi/r_mipi_dsi.o
+                                                  ./src/hal_entry.o
+R_GLCDC_Start                                     ./ra/fsp/src/r_glcdc/r_glcdc.o
+                                                  ./src/hal_entry.o
+fb_background                                     ./ra_gen/common_data.o
+                                                  ./src/hal_entry.o
+R_GLCDC_BufferChange                              ./ra/fsp/src/r_glcdc/r_glcdc.o
+                                                  ./src/hal_entry.o
+SystemCoreClock                                   ./ra/fsp/src/bsp/cmsis/Device/RENESAS/Source/system.o
+                                                  ./src/hal_entry.o
+                                                  ./ra/fsp/src/r_mipi_phy/r_mipi_phy.o
+                                                  ./ra/fsp/src/bsp/mcu/all/bsp_clocks.o
+                                                  ./ra/fsp/src/bsp/mcu/all/bsp_delay.o
+R_BSP_WarmStart                                   ./src/hal_warmstart.o
+                                                  ./ra/fsp/src/bsp/cmsis/Device/RENESAS/Source/system.o
+g_bsp_pin_cfg                                     ./ra_gen/pin_data.o
+                                                  ./src/hal_warmstart.o
+                                                  ./ra_gen/common_data.o
+R_IOPORT_Open                                     ./ra/fsp/src/r_ioport/r_ioport.o
+                                                  ./src/hal_warmstart.o
+g_mipi_phy0_timing                                ./ra_gen/common_data.o
+g_mipi_phy0_cfg                                   ./ra_gen/common_data.o
+g_mipi_phy0_ctrl                                  ./ra_gen/common_data.o
+g_mipi_phy0                                       ./ra_gen/common_data.o
+g_mipi_phy                                        ./ra/fsp/src/r_mipi_phy/r_mipi_phy.o
+                                                  ./ra_gen/common_data.o
+g_mipi_dsi0_timing                                ./ra_gen/common_data.o
+g_mipi_dsi0_extended_cfg                          ./ra_gen/common_data.o
+g_mipi_dsi0_cfg                                   ./ra_gen/common_data.o
+g_mipi_dsi0                                       ./ra_gen/common_data.o
+g_mipi_dsi                                        ./ra/fsp/src/r_mipi_dsi/r_mipi_dsi.o
+                                                  ./ra_gen/common_data.o
+g_display_extend_cfg                              ./ra_gen/common_data.o
+g_bsp_pin_cfg_data                                ./ra_gen/pin_data.o
+g_vector_table                                    ./ra_gen/vector_data.o
+glcdc_line_detect_isr                             ./ra/fsp/src/r_glcdc/r_glcdc.o
+                                                  ./ra_gen/vector_data.o
+glcdc_underflow_1_isr                             ./ra/fsp/src/r_glcdc/r_glcdc.o
+                                                  ./ra_gen/vector_data.o
+mipi_dsi_seq0_isr                                 ./ra/fsp/src/r_mipi_dsi/r_mipi_dsi.o
+                                                  ./ra_gen/vector_data.o
+mipi_dsi_seq1_isr                                 ./ra/fsp/src/r_mipi_dsi/r_mipi_dsi.o
+                                                  ./ra_gen/vector_data.o
+mipi_dsi_vin1_isr                                 ./ra/fsp/src/r_mipi_dsi/r_mipi_dsi.o
+                                                  ./ra_gen/vector_data.o
+mipi_dsi_rcv_isr                                  ./ra/fsp/src/r_mipi_dsi/r_mipi_dsi.o
+                                                  ./ra_gen/vector_data.o
+mipi_dsi_ferr_isr                                 ./ra/fsp/src/r_mipi_dsi/r_mipi_dsi.o
+                                                  ./ra_gen/vector_data.o
+mipi_dsi_ppi_isr                                  ./ra/fsp/src/r_mipi_dsi/r_mipi_dsi.o
+                                                  ./ra_gen/vector_data.o
+g_interrupt_event_link_select                     ./ra_gen/vector_data.o
+                                                  ./ra/fsp/src/bsp/mcu/all/bsp_irq.o
+r_mipi_phy_open                                   ./ra/fsp/src/r_mipi_phy/r_mipi_phy.o
+                                                  ./ra/fsp/src/r_mipi_dsi/r_mipi_dsi.o
+r_mipi_phy_close                                  ./ra/fsp/src/r_mipi_phy/r_mipi_phy.o
+                                                  ./ra/fsp/src/r_mipi_dsi/r_mipi_dsi.o
+R_MIPI_DSI_Open                                   ./ra/fsp/src/r_mipi_dsi/r_mipi_dsi.o
+R_MIPI_DSI_Close                                  ./ra/fsp/src/r_mipi_dsi/r_mipi_dsi.o
+gp_renesas_isr_context                            ./ra/fsp/src/bsp/mcu/all/bsp_irq.o
+                                                  ./ra/fsp/src/r_mipi_dsi/r_mipi_dsi.o
+                                                  ./ra/fsp/src/r_glcdc/r_glcdc.o
+R_MIPI_DSI_Start                                  ./ra/fsp/src/r_mipi_dsi/r_mipi_dsi.o
+R_MIPI_DSI_Stop                                   ./ra/fsp/src/r_mipi_dsi/r_mipi_dsi.o
+R_MIPI_DSI_UlpsEnter                              ./ra/fsp/src/r_mipi_dsi/r_mipi_dsi.o
+R_MIPI_DSI_UlpsExit                               ./ra/fsp/src/r_mipi_dsi/r_mipi_dsi.o
+R_MIPI_DSI_StatusGet                              ./ra/fsp/src/r_mipi_dsi/r_mipi_dsi.o
+g_protect_pfswe_counter                           ./ra/fsp/src/bsp/mcu/all/bsp_io.o
+                                                  ./ra/fsp/src/r_ioport/r_ioport.o
+R_BSP_RegisterProtectDisable                      ./ra/fsp/src/bsp/mcu/all/bsp_register_protection.o
+                                                  ./ra/fsp/src/r_ioport/r_ioport.o
+                                                  ./ra/fsp/src/bsp/mcu/all/bsp_clocks.o
+                                                  ./ra/fsp/src/bsp/mcu/all/bsp_sdram.o
+                                                  ./ra/fsp/src/bsp/cmsis/Device/RENESAS/Source/system.o
+R_BSP_RegisterProtectEnable                       ./ra/fsp/src/bsp/mcu/all/bsp_register_protection.o
+                                                  ./ra/fsp/src/r_ioport/r_ioport.o
+                                                  ./ra/fsp/src/bsp/mcu/all/bsp_clocks.o
+                                                  ./ra/fsp/src/bsp/mcu/all/bsp_sdram.o
+                                                  ./ra/fsp/src/bsp/cmsis/Device/RENESAS/Source/system.o
+__aeabi_memcpy4                                   C:\software_install\Toolchain_LLVM\ATfE-22.1.0-Windows-x86_64\ATfE-22.1.0-Windows-x86_64\bin\..\lib\clang-runtimes/arm-none-eabi/armv8.1m.main_hard_fpdp_nomve_exn_rtti_unaligned_size\lib\libc.a(memcpy.c.o)
+                                                  ./ra/fsp/src/r_glcdc/r_glcdc.o
+                                                  ./ra/fsp/src/bsp/mcu/all/bsp_ospi_b.o
+                                                  ./ra/fsp/src/bsp/cmsis/Device/RENESAS/Source/system.o
+__aeabi_memcpy                                    C:\software_install\Toolchain_LLVM\ATfE-22.1.0-Windows-x86_64\ATfE-22.1.0-Windows-x86_64\bin\..\lib\clang-runtimes/arm-none-eabi/armv8.1m.main_hard_fpdp_nomve_exn_rtti_unaligned_size\lib\libc.a(memcpy.c.o)
+                                                  ./ra/fsp/src/r_glcdc/r_glcdc.o
+                                                  C:\software_install\Toolchain_LLVM\ATfE-22.1.0-Windows-x86_64\ATfE-22.1.0-Windows-x86_64\bin\..\lib\clang-runtimes/arm-none-eabi/armv8.1m.main_hard_fpdp_nomve_exn_rtti_unaligned_size\lib\libc.a(libc_misc_inittls.c.o)
+__sdram_noinit_nocache$$Base                      fsp_gen.lld:417
+                                                  ./ra/fsp/src/bsp/mcu/ra8p1/bsp_linker.o
+__sdram_zero_nocache$$Limit                       fsp_gen.lld:429
+                                                  ./ra/fsp/src/bsp/mcu/ra8p1/bsp_linker.o
+__ospi0_cs0_noinit_nocache$$Base                  fsp_gen.lld:467
+                                                  ./ra/fsp/src/bsp/mcu/ra8p1/bsp_linker.o
+__ospi0_cs0_zero_nocache$$Limit                   fsp_gen.lld:479
+                                                  ./ra/fsp/src/bsp/mcu/ra8p1/bsp_linker.o
+__ospi1_cs0_noinit_nocache$$Base                  fsp_gen.lld:517
+                                                  ./ra/fsp/src/bsp/mcu/ra8p1/bsp_linker.o
+__ospi1_cs0_zero_nocache$$Limit                   fsp_gen.lld:529
+                                                  ./ra/fsp/src/bsp/mcu/ra8p1/bsp_linker.o
+__ram_noinit_nocache$$Base                        fsp_gen.lld:635
+                                                  ./ra/fsp/src/bsp/mcu/ra8p1/bsp_linker.o
+__ram_zero_nocache$$Limit                         fsp_gen.lld:648
+                                                  ./ra/fsp/src/bsp/mcu/ra8p1/bsp_linker.o
+g_init_info                                       ./ra/fsp/src/bsp/mcu/ra8p1/bsp_linker.o
+                                                  ./ra/fsp/src/bsp/mcu/all/bsp_ospi_b.o
+                                                  ./ra/fsp/src/bsp/cmsis/Device/RENESAS/Source/system.o
+__sdram_zero_nocache$$Base                        fsp_gen.lld:425
+                                                  ./ra/fsp/src/bsp/mcu/ra8p1/bsp_linker.o
+__sdram_zero$$Base                                fsp_gen.lld:442
+                                                  ./ra/fsp/src/bsp/mcu/ra8p1/bsp_linker.o
+__sdram_zero$$Limit                               fsp_gen.lld:445
+                                                  ./ra/fsp/src/bsp/mcu/ra8p1/bsp_linker.o
+__ospi0_cs0_zero_nocache$$Base                    fsp_gen.lld:475
+                                                  ./ra/fsp/src/bsp/mcu/ra8p1/bsp_linker.o
+__ospi0_cs0_zero$$Base                            fsp_gen.lld:492
+                                                  ./ra/fsp/src/bsp/mcu/ra8p1/bsp_linker.o
+__ospi0_cs0_zero$$Limit                           fsp_gen.lld:495
+                                                  ./ra/fsp/src/bsp/mcu/ra8p1/bsp_linker.o
+__ospi1_cs0_zero_nocache$$Base                    fsp_gen.lld:525
+                                                  ./ra/fsp/src/bsp/mcu/ra8p1/bsp_linker.o
+__ospi1_cs0_zero$$Base                            fsp_gen.lld:542
+                                                  ./ra/fsp/src/bsp/mcu/ra8p1/bsp_linker.o
+__ospi1_cs0_zero$$Limit                           fsp_gen.lld:545
+                                                  ./ra/fsp/src/bsp/mcu/ra8p1/bsp_linker.o
+__itcm_zero$$Base                                 fsp_gen.lld:575
+                                                  ./ra/fsp/src/bsp/mcu/ra8p1/bsp_linker.o
+__itcm_zero$$Limit                                fsp_gen.lld:578
+                                                  ./ra/fsp/src/bsp/mcu/ra8p1/bsp_linker.o
+__dtcm_zero$$Base                                 fsp_gen.lld:608
+                                                  ./ra/fsp/src/bsp/mcu/ra8p1/bsp_linker.o
+__dtcm_zero$$Limit                                fsp_gen.lld:611
+                                                  ./ra/fsp/src/bsp/mcu/ra8p1/bsp_linker.o
+__ram_zero_nocache$$Base                          fsp_gen.lld:643
+                                                  ./ra/fsp/src/bsp/mcu/ra8p1/bsp_linker.o
+__ram_zero$$Base                                  fsp_gen.lld:664
+                                                  ./ra/fsp/src/bsp/mcu/ra8p1/bsp_linker.o
+__ram_zero$$Limit                                 fsp_gen.lld:668
+                                                  ./ra/fsp/src/bsp/mcu/ra8p1/bsp_linker.o
+__ram_tbss$$Base                                  fsp_gen.lld:682
+                                                  ./ra/fsp/src/bsp/mcu/ra8p1/bsp_linker.o
+__ram_tbss$$Limit                                 fsp_gen.lld:687
+                                                  ./ra/fsp/src/bsp/mcu/ra8p1/bsp_linker.o
+__sdram_from_ospi0_cs1$$Base                      fsp_gen.lld:61
+                                                  ./ra/fsp/src/bsp/mcu/ra8p1/bsp_linker.o
+__sdram_from_ospi0_cs1$$Limit                     fsp_gen.lld:66
+                                                  ./ra/fsp/src/bsp/mcu/ra8p1/bsp_linker.o
+__sdram_from_ospi0_cs1$$Load                      fsp_gen.lld:61
+                                                  ./ra/fsp/src/bsp/mcu/ra8p1/bsp_linker.o
+__sdram_from_ospi1_cs1$$Base                      fsp_gen.lld:192
+                                                  ./ra/fsp/src/bsp/mcu/ra8p1/bsp_linker.o
+__sdram_from_ospi1_cs1$$Limit                     fsp_gen.lld:197
+                                                  ./ra/fsp/src/bsp/mcu/ra8p1/bsp_linker.o
+__sdram_from_ospi1_cs1$$Load                      fsp_gen.lld:192
+                                                  ./ra/fsp/src/bsp/mcu/ra8p1/bsp_linker.o
+__sdram_from_data_flash$$Base                     fsp_gen.lld:292
+                                                  ./ra/fsp/src/bsp/mcu/ra8p1/bsp_linker.o
+__sdram_from_data_flash$$Limit                    fsp_gen.lld:297
+                                                  ./ra/fsp/src/bsp/mcu/ra8p1/bsp_linker.o
+__sdram_from_data_flash$$Load                     fsp_gen.lld:292
+                                                  ./ra/fsp/src/bsp/mcu/ra8p1/bsp_linker.o
+__sdram_from_flash$$Base                          fsp_gen.lld:407
+                                                  ./ra/fsp/src/bsp/mcu/ra8p1/bsp_linker.o
+__sdram_from_flash$$Limit                         fsp_gen.lld:412
+                                                  ./ra/fsp/src/bsp/mcu/ra8p1/bsp_linker.o
+__sdram_from_flash$$Load                          fsp_gen.lld:407
+                                                  ./ra/fsp/src/bsp/mcu/ra8p1/bsp_linker.o
+__ospi0_cs0_from_ospi0_cs1$$Base                  fsp_gen.lld:78
+                                                  ./ra/fsp/src/bsp/mcu/ra8p1/bsp_linker.o
+__ospi0_cs0_from_ospi0_cs1$$Limit                 fsp_gen.lld:83
+                                                  ./ra/fsp/src/bsp/mcu/ra8p1/bsp_linker.o
+__ospi0_cs0_from_ospi0_cs1$$Load                  fsp_gen.lld:78
+                                                  ./ra/fsp/src/bsp/mcu/ra8p1/bsp_linker.o
+__ospi0_cs0_from_ospi1_cs1$$Base                  fsp_gen.lld:204
+                                                  ./ra/fsp/src/bsp/mcu/ra8p1/bsp_linker.o
+__ospi0_cs0_from_ospi1_cs1$$Limit                 fsp_gen.lld:209
+                                                  ./ra/fsp/src/bsp/mcu/ra8p1/bsp_linker.o
+__ospi0_cs0_from_ospi1_cs1$$Load                  fsp_gen.lld:204
+                                                  ./ra/fsp/src/bsp/mcu/ra8p1/bsp_linker.o
+__ospi0_cs0_from_data_flash$$Base                 fsp_gen.lld:304
+                                                  ./ra/fsp/src/bsp/mcu/ra8p1/bsp_linker.o
+__ospi0_cs0_from_data_flash$$Limit                fsp_gen.lld:309
+                                                  ./ra/fsp/src/bsp/mcu/ra8p1/bsp_linker.o
+__ospi0_cs0_from_data_flash$$Load                 fsp_gen.lld:304
+                                                  ./ra/fsp/src/bsp/mcu/ra8p1/bsp_linker.o
+__ospi0_cs0_from_flash$$Base                      fsp_gen.lld:457
+                                                  ./ra/fsp/src/bsp/mcu/ra8p1/bsp_linker.o
+__ospi0_cs0_from_flash$$Limit                     fsp_gen.lld:462
+                                                  ./ra/fsp/src/bsp/mcu/ra8p1/bsp_linker.o
+__ospi0_cs0_from_flash$$Load                      fsp_gen.lld:457
+                                                  ./ra/fsp/src/bsp/mcu/ra8p1/bsp_linker.o
+__ospi1_cs0_from_ospi0_cs1$$Base                  fsp_gen.lld:95
+                                                  ./ra/fsp/src/bsp/mcu/ra8p1/bsp_linker.o
+__ospi1_cs0_from_ospi0_cs1$$Limit                 fsp_gen.lld:100
+                                                  ./ra/fsp/src/bsp/mcu/ra8p1/bsp_linker.o
+__ospi1_cs0_from_ospi0_cs1$$Load                  fsp_gen.lld:95
+                                                  ./ra/fsp/src/bsp/mcu/ra8p1/bsp_linker.o
+__ospi1_cs0_from_ospi1_cs1$$Base                  fsp_gen.lld:216
+                                                  ./ra/fsp/src/bsp/mcu/ra8p1/bsp_linker.o
+__ospi1_cs0_from_ospi1_cs1$$Limit                 fsp_gen.lld:221
+                                                  ./ra/fsp/src/bsp/mcu/ra8p1/bsp_linker.o
+__ospi1_cs0_from_ospi1_cs1$$Load                  fsp_gen.lld:216
+                                                  ./ra/fsp/src/bsp/mcu/ra8p1/bsp_linker.o
+__ospi1_cs0_from_data_flash$$Base                 fsp_gen.lld:316
+                                                  ./ra/fsp/src/bsp/mcu/ra8p1/bsp_linker.o
+__ospi1_cs0_from_data_flash$$Limit                fsp_gen.lld:321
+                                                  ./ra/fsp/src/bsp/mcu/ra8p1/bsp_linker.o
+__ospi1_cs0_from_data_flash$$Load                 fsp_gen.lld:316
+                                                  ./ra/fsp/src/bsp/mcu/ra8p1/bsp_linker.o
+__ospi1_cs0_from_flash$$Base                      fsp_gen.lld:507
+                                                  ./ra/fsp/src/bsp/mcu/ra8p1/bsp_linker.o
+__ospi1_cs0_from_flash$$Limit                     fsp_gen.lld:512
+                                                  ./ra/fsp/src/bsp/mcu/ra8p1/bsp_linker.o
+__ospi1_cs0_from_flash$$Load                      fsp_gen.lld:507
+                                                  ./ra/fsp/src/bsp/mcu/ra8p1/bsp_linker.o
+__itcm_from_ospi0_cs1$$Base                       fsp_gen.lld:112
+                                                  ./ra/fsp/src/bsp/mcu/ra8p1/bsp_linker.o
+__itcm_from_ospi0_cs1$$Limit                      fsp_gen.lld:117
+                                                  ./ra/fsp/src/bsp/mcu/ra8p1/bsp_linker.o
+__itcm_from_ospi0_cs1$$Load                       fsp_gen.lld:112
+                                                  ./ra/fsp/src/bsp/mcu/ra8p1/bsp_linker.o
+__itcm_from_ospi1_cs1$$Base                       fsp_gen.lld:228
+                                                  ./ra/fsp/src/bsp/mcu/ra8p1/bsp_linker.o
+__itcm_from_ospi1_cs1$$Limit                      fsp_gen.lld:233
+                                                  ./ra/fsp/src/bsp/mcu/ra8p1/bsp_linker.o
+__itcm_from_ospi1_cs1$$Load                       fsp_gen.lld:228
+                                                  ./ra/fsp/src/bsp/mcu/ra8p1/bsp_linker.o
+__itcm_from_data_flash$$Base                      fsp_gen.lld:328
+                                                  ./ra/fsp/src/bsp/mcu/ra8p1/bsp_linker.o
+__itcm_from_data_flash$$Limit                     fsp_gen.lld:333
+                                                  ./ra/fsp/src/bsp/mcu/ra8p1/bsp_linker.o
+__itcm_from_data_flash$$Load                      fsp_gen.lld:328
+                                                  ./ra/fsp/src/bsp/mcu/ra8p1/bsp_linker.o
+__itcm_from_flash$$Base                           fsp_gen.lld:557
+                                                  ./ra/fsp/src/bsp/mcu/ra8p1/bsp_linker.o
+__itcm_from_flash$$Limit                          fsp_gen.lld:562
+                                                  ./ra/fsp/src/bsp/mcu/ra8p1/bsp_linker.o
+__itcm_from_flash$$Load                           fsp_gen.lld:557
+                                                  ./ra/fsp/src/bsp/mcu/ra8p1/bsp_linker.o
+__dtcm_from_ospi0_cs1$$Base                       fsp_gen.lld:129
+                                                  ./ra/fsp/src/bsp/mcu/ra8p1/bsp_linker.o
+__dtcm_from_ospi0_cs1$$Limit                      fsp_gen.lld:134
+                                                  ./ra/fsp/src/bsp/mcu/ra8p1/bsp_linker.o
+__dtcm_from_ospi0_cs1$$Load                       fsp_gen.lld:129
+                                                  ./ra/fsp/src/bsp/mcu/ra8p1/bsp_linker.o
+__dtcm_from_ospi1_cs1$$Base                       fsp_gen.lld:240
+                                                  ./ra/fsp/src/bsp/mcu/ra8p1/bsp_linker.o
+__dtcm_from_ospi1_cs1$$Limit                      fsp_gen.lld:245
+                                                  ./ra/fsp/src/bsp/mcu/ra8p1/bsp_linker.o
+__dtcm_from_ospi1_cs1$$Load                       fsp_gen.lld:240
+                                                  ./ra/fsp/src/bsp/mcu/ra8p1/bsp_linker.o
+__dtcm_from_data_flash$$Base                      fsp_gen.lld:340
+                                                  ./ra/fsp/src/bsp/mcu/ra8p1/bsp_linker.o
+__dtcm_from_data_flash$$Limit                     fsp_gen.lld:345
+                                                  ./ra/fsp/src/bsp/mcu/ra8p1/bsp_linker.o
+__dtcm_from_data_flash$$Load                      fsp_gen.lld:340
+                                                  ./ra/fsp/src/bsp/mcu/ra8p1/bsp_linker.o
+__dtcm_from_flash$$Base                           fsp_gen.lld:590
+                                                  ./ra/fsp/src/bsp/mcu/ra8p1/bsp_linker.o
+__dtcm_from_flash$$Limit                          fsp_gen.lld:595
+                                                  ./ra/fsp/src/bsp/mcu/ra8p1/bsp_linker.o
+__dtcm_from_flash$$Load                           fsp_gen.lld:590
+                                                  ./ra/fsp/src/bsp/mcu/ra8p1/bsp_linker.o
+__ram_from_ospi0_cs1$$Base                        fsp_gen.lld:152
+                                                  ./ra/fsp/src/bsp/mcu/ra8p1/bsp_linker.o
+__ram_from_ospi0_cs1$$Limit                       fsp_gen.lld:157
+                                                  ./ra/fsp/src/bsp/mcu/ra8p1/bsp_linker.o
+__ram_from_ospi0_cs1$$Load                        fsp_gen.lld:152
+                                                  ./ra/fsp/src/bsp/mcu/ra8p1/bsp_linker.o
+__ram_from_ospi1_cs1$$Base                        fsp_gen.lld:252
+                                                  ./ra/fsp/src/bsp/mcu/ra8p1/bsp_linker.o
+__ram_from_ospi1_cs1$$Limit                       fsp_gen.lld:257
+                                                  ./ra/fsp/src/bsp/mcu/ra8p1/bsp_linker.o
+__ram_from_ospi1_cs1$$Load                        fsp_gen.lld:252
+                                                  ./ra/fsp/src/bsp/mcu/ra8p1/bsp_linker.o
+__ram_from_data_flash$$Base                       fsp_gen.lld:352
+                                                  ./ra/fsp/src/bsp/mcu/ra8p1/bsp_linker.o
+__ram_from_data_flash$$Limit                      fsp_gen.lld:357
+                                                  ./ra/fsp/src/bsp/mcu/ra8p1/bsp_linker.o
+__ram_from_data_flash$$Load                       fsp_gen.lld:352
+                                                  ./ra/fsp/src/bsp/mcu/ra8p1/bsp_linker.o
+__ram_from_flash$$Base                            fsp_gen.lld:623
+                                                  ./ra/fsp/src/bsp/mcu/ra8p1/bsp_linker.o
+__ram_from_flash$$Limit                           fsp_gen.lld:630
+                                                  ./ra/fsp/src/bsp/mcu/ra8p1/bsp_linker.o
+__ram_from_flash$$Load                            fsp_gen.lld:623
+                                                  ./ra/fsp/src/bsp/mcu/ra8p1/bsp_linker.o
+__ram_tdata$$Base                                 fsp_gen.lld:673
+                                                  ./ra/fsp/src/bsp/mcu/ra8p1/bsp_linker.o
+__ram_tdata$$Limit                                fsp_gen.lld:677
+                                                  ./ra/fsp/src/bsp/mcu/ra8p1/bsp_linker.o
+__ram_tdata$$Load                                 fsp_gen.lld:673
+                                                  ./ra/fsp/src/bsp/mcu/ra8p1/bsp_linker.o
+SystemCoreClockUpdate                             ./ra/fsp/src/bsp/mcu/all/bsp_clocks.o
+                                                  ./ra/fsp/src/bsp/cmsis/Device/RENESAS/Source/system.o
+bsp_clock_init                                    ./ra/fsp/src/bsp/mcu/all/bsp_clocks.o
+                                                  ./ra/fsp/src/bsp/cmsis/Device/RENESAS/Source/system.o
+R_BSP_SubClockStabilizeWaitAfterReset             ./ra/fsp/src/bsp/mcu/all/bsp_clocks.o
+R_BSP_Init_RTC                                    ./ra/fsp/src/bsp/mcu/all/bsp_clocks.o
+                                                  ./ra/fsp/src/bsp/cmsis/Device/RENESAS/Source/system.o
+bsp_init_internal                                 ./ra/fsp/src/bsp/mcu/all/bsp_common.o
+bsp_init                                          ./ra/fsp/src/bsp/mcu/all/bsp_common.o
+                                                  ./ra/fsp/src/bsp/cmsis/Device/RENESAS/Source/system.o
+bsp_prv_software_delay_loop                       ./ra/fsp/src/bsp/mcu/all/bsp_delay.o
+g_bsp_group_irq_sources                           ./ra/fsp/src/bsp/mcu/all/bsp_group_irq.o
+NMI_Handler                                       ./ra/fsp/src/bsp/mcu/all/bsp_group_irq.o
+                                                  ./ra/fsp/src/bsp/cmsis/Device/RENESAS/Source/startup.o
+bsp_irq_cfg                                       ./ra/fsp/src/bsp/mcu/all/bsp_irq.o
+                                                  ./ra/fsp/src/bsp/cmsis/Device/RENESAS/Source/system.o
+g_protect_counters                                ./ra/fsp/src/bsp/mcu/all/bsp_register_protection.o
+Reset_Handler                                     ./ra/fsp/src/bsp/cmsis/Device/RENESAS/Source/startup.o
+SystemInit                                        ./ra/fsp/src/bsp/cmsis/Device/RENESAS/Source/system.o
+                                                  ./ra/fsp/src/bsp/cmsis/Device/RENESAS/Source/startup.o
+Default_Handler                                   ./ra/fsp/src/bsp/cmsis/Device/RENESAS/Source/startup.o
+g_main_stack                                      ./ra/fsp/src/bsp/cmsis/Device/RENESAS/Source/startup.o
+                                                  ./ra/fsp/src/bsp/cmsis/Device/RENESAS/Source/system.o
+__Vectors                                         ./ra/fsp/src/bsp/cmsis/Device/RENESAS/Source/startup.o
+                                                  ./ra/fsp/src/bsp/cmsis/Device/RENESAS/Source/system.o
+HardFault_Handler                                 ./ra/fsp/src/bsp/cmsis/Device/RENESAS/Source/startup.o
+MemManage_Handler                                 ./ra/fsp/src/bsp/cmsis/Device/RENESAS/Source/startup.o
+BusFault_Handler                                  ./ra/fsp/src/bsp/cmsis/Device/RENESAS/Source/startup.o
+UsageFault_Handler                                ./ra/fsp/src/bsp/cmsis/Device/RENESAS/Source/startup.o
+SecureFault_Handler                               ./ra/fsp/src/bsp/cmsis/Device/RENESAS/Source/startup.o
+SVC_Handler                                       ./ra/fsp/src/bsp/cmsis/Device/RENESAS/Source/startup.o
+DebugMon_Handler                                  ./ra/fsp/src/bsp/cmsis/Device/RENESAS/Source/startup.o
+PendSV_Handler                                    ./ra/fsp/src/bsp/cmsis/Device/RENESAS/Source/startup.o
+SysTick_Handler                                   ./ra/fsp/src/bsp/cmsis/Device/RENESAS/Source/startup.o
+_init_tls                                         C:\software_install\Toolchain_LLVM\ATfE-22.1.0-Windows-x86_64\ATfE-22.1.0-Windows-x86_64\bin\..\lib\clang-runtimes/arm-none-eabi/armv8.1m.main_hard_fpdp_nomve_exn_rtti_unaligned_size\lib\libc.a(libc_misc_inittls.c.o)
+                                                  ./ra/fsp/src/bsp/cmsis/Device/RENESAS/Source/system.o
+__init_array_start                                fsp_gen.lld:750
+                                                  ./ra/fsp/src/bsp/cmsis/Device/RENESAS/Source/system.o
+__init_array_end                                  fsp_gen.lld:753
+                                                  ./ra/fsp/src/bsp/cmsis/Device/RENESAS/Source/system.o
+__aeabi_memclr4                                   C:\software_install\Toolchain_LLVM\ATfE-22.1.0-Windows-x86_64\ATfE-22.1.0-Windows-x86_64\bin\..\lib\clang-runtimes/arm-none-eabi/armv8.1m.main_hard_fpdp_nomve_exn_rtti_unaligned_size\lib\libc.a(bzero.c.o)
+                                                  ./ra/fsp/src/bsp/cmsis/Device/RENESAS/Source/system.o
+bzero                                             C:\software_install\Toolchain_LLVM\ATfE-22.1.0-Windows-x86_64\ATfE-22.1.0-Windows-x86_64\bin\..\lib\clang-runtimes/arm-none-eabi/armv8.1m.main_hard_fpdp_nomve_exn_rtti_unaligned_size\lib\libc.a(bzero.c.o)
+__aeabi_memclr8                                   C:\software_install\Toolchain_LLVM\ATfE-22.1.0-Windows-x86_64\ATfE-22.1.0-Windows-x86_64\bin\..\lib\clang-runtimes/arm-none-eabi/armv8.1m.main_hard_fpdp_nomve_exn_rtti_unaligned_size\lib\libc.a(bzero.c.o)
+__aeabi_memclr                                    C:\software_install\Toolchain_LLVM\ATfE-22.1.0-Windows-x86_64\ATfE-22.1.0-Windows-x86_64\bin\..\lib\clang-runtimes/arm-none-eabi/armv8.1m.main_hard_fpdp_nomve_exn_rtti_unaligned_size\lib\libc.a(bzero.c.o)
+                                                  C:\software_install\Toolchain_LLVM\ATfE-22.1.0-Windows-x86_64\ATfE-22.1.0-Windows-x86_64\bin\..\lib\clang-runtimes/arm-none-eabi/armv8.1m.main_hard_fpdp_nomve_exn_rtti_unaligned_size\lib\libc.a(libc_misc_inittls.c.o)
+__aeabi_memcpy8                                   C:\software_install\Toolchain_LLVM\ATfE-22.1.0-Windows-x86_64\ATfE-22.1.0-Windows-x86_64\bin\..\lib\clang-runtimes/arm-none-eabi/armv8.1m.main_hard_fpdp_nomve_exn_rtti_unaligned_size\lib\libc.a(memcpy.c.o)
+__tls                                             C:\software_install\Toolchain_LLVM\ATfE-22.1.0-Windows-x86_64\ATfE-22.1.0-Windows-x86_64\bin\..\lib\clang-runtimes/arm-none-eabi/armv8.1m.main_hard_fpdp_nomve_exn_rtti_unaligned_size\lib\libc.a(tls.c.o)
+                                                  C:\software_install\Toolchain_LLVM\ATfE-22.1.0-Windows-x86_64\ATfE-22.1.0-Windows-x86_64\bin\..\lib\clang-runtimes/arm-none-eabi/armv8.1m.main_hard_fpdp_nomve_exn_rtti_unaligned_size\lib\libc.a(read_tp.S.o)
+                                                  C:\software_install\Toolchain_LLVM\ATfE-22.1.0-Windows-x86_64\ATfE-22.1.0-Windows-x86_64\bin\..\lib\clang-runtimes/arm-none-eabi/armv8.1m.main_hard_fpdp_nomve_exn_rtti_unaligned_size\lib\libc.a(set_tls.c.o)
+__arm32_tls_tcb_offset                            fsp_gen.lld:1290
+                                                  C:\software_install\Toolchain_LLVM\ATfE-22.1.0-Windows-x86_64\ATfE-22.1.0-Windows-x86_64\bin\..\lib\clang-runtimes/arm-none-eabi/armv8.1m.main_hard_fpdp_nomve_exn_rtti_unaligned_size\lib\libc.a(set_tls.c.o)
+__tdata_source                                    fsp_gen.lld:1286
+                                                  C:\software_install\Toolchain_LLVM\ATfE-22.1.0-Windows-x86_64\ATfE-22.1.0-Windows-x86_64\bin\..\lib\clang-runtimes/arm-none-eabi/armv8.1m.main_hard_fpdp_nomve_exn_rtti_unaligned_size\lib\libc.a(libc_misc_inittls.c.o)
+__tdata_size                                      fsp_gen.lld:1287
+                                                  C:\software_install\Toolchain_LLVM\ATfE-22.1.0-Windows-x86_64\ATfE-22.1.0-Windows-x86_64\bin\..\lib\clang-runtimes/arm-none-eabi/armv8.1m.main_hard_fpdp_nomve_exn_rtti_unaligned_size\lib\libc.a(libc_misc_inittls.c.o)
+__tbss_offset                                     fsp_gen.lld:1288
+                                                  C:\software_install\Toolchain_LLVM\ATfE-22.1.0-Windows-x86_64\ATfE-22.1.0-Windows-x86_64\bin\..\lib\clang-runtimes/arm-none-eabi/armv8.1m.main_hard_fpdp_nomve_exn_rtti_unaligned_size\lib\libc.a(libc_misc_inittls.c.o)
+__tbss_size                                       fsp_gen.lld:1289
+                                                  C:\software_install\Toolchain_LLVM\ATfE-22.1.0-Windows-x86_64\ATfE-22.1.0-Windows-x86_64\bin\..\lib\clang-runtimes/arm-none-eabi/armv8.1m.main_hard_fpdp_nomve_exn_rtti_unaligned_size\lib\libc.a(libc_misc_inittls.c.o)
