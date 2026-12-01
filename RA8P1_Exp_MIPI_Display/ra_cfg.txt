@@ -247,8 +247,8 @@ FSP Configuration
   RA8P1 Core 0 Options
   RA8P1 event data
   RA Common
-    Main stack size (bytes): 0x400
-    Heap size (bytes): 0
+    Main stack size (bytes): 0x10000
+    Heap size (bytes): 0x10000
     Bootloader Secondary XIP: Disabled
     MCU Vcc (mV): 3300
     Parameter checking: Disabled
@@ -627,6 +627,73 @@ FSP Configuration
     *(.bss.g_heap): RAM Uninitialized
     *(.bss.g_main_stack): RAM Uninitialized
     
+  Module "LVGL"
+    General: Custom lv_conf.h: 
+    LVGL: Display: LV_COLOR_DEPTH: 16
+    LVGL: Memory: LV_MEM_SIZE: 0x10000
+    LVGL: Memory: LV_DRAW_LAYER_SIMPLE_BUF_SIZE: 0x6000
+    LVGL: Memory: LV_DRAW_LAYER_MAX_MEMORY: 0
+    LVGL: Memory: LV_DRAW_THREAD_STACK_SIZE: 0x2000
+    LVGL: OS Integration: LV_USE_OS: LV_OS_NONE
+    LVGL: OS Integration: LV_DRAW_THREAD_PRIO: LV_THREAD_PRIO_HIGH
+    LVGL: Software Rendering: LV_DRAW_SW_SUPPORT_RGB565: Enabled
+    LVGL: Software Rendering: LV_DRAW_SW_SUPPORT_RGB565_SWAPPED: Enabled
+    LVGL: Software Rendering: LV_DRAW_SW_SUPPORT_RGB565A8: Enabled
+    LVGL: Software Rendering: LV_DRAW_SW_SUPPORT_RGB888: Enabled
+    LVGL: Software Rendering: LV_DRAW_SW_SUPPORT_XRGB8888: Enabled
+    LVGL: Software Rendering: LV_DRAW_SW_SUPPORT_ARGB8888: Enabled
+    LVGL: Software Rendering: LV_DRAW_SW_SUPPORT_ARGB8888_PREMULTIPLIED: Enabled
+    LVGL: Software Rendering: LV_DRAW_SW_SUPPORT_L8: Enabled
+    LVGL: Software Rendering: LV_DRAW_SW_SUPPORT_AL88: Enabled
+    LVGL: Software Rendering: LV_DRAW_SW_SUPPORT_A8: Enabled
+    LVGL: Software Rendering: LV_DRAW_SW_SUPPORT_I1: Enabled
+    LVGL: Hardware Rendering: LV_USE_DRAW_DAVE2D: Enabled
+    LVGL: Debug: LV_ASSERT_HANDLER_INCLUDE: <stdint.h>
+    LVGL: Debug: LV_ASSERT_HANDLER: 
+    LVGL: Widgets: LV_USE_OBJ_NAME: Enabled
+    LVGL: Input Devices: LV_USE_GESTURE_RECOGNITION: Disabled
+    LVGL: Fonts: Montserrat: LV_FONT_MONTSERRAT_8: Enabled
+    LVGL: Fonts: Montserrat: LV_FONT_MONTSERRAT_10: Enabled
+    LVGL: Fonts: Montserrat: LV_FONT_MONTSERRAT_12: Enabled
+    LVGL: Fonts: Montserrat: LV_FONT_MONTSERRAT_14: Enabled
+    LVGL: Fonts: Montserrat: LV_FONT_MONTSERRAT_16: Enabled
+    LVGL: Fonts: Montserrat: LV_FONT_MONTSERRAT_18: Enabled
+    LVGL: Fonts: Montserrat: LV_FONT_MONTSERRAT_20: Enabled
+    LVGL: Fonts: Montserrat: LV_FONT_MONTSERRAT_22: Enabled
+    LVGL: Fonts: Montserrat: LV_FONT_MONTSERRAT_24: Enabled
+    LVGL: Fonts: Montserrat: LV_FONT_MONTSERRAT_26: Enabled
+    LVGL: Fonts: Montserrat: LV_FONT_MONTSERRAT_28: Enabled
+    LVGL: Fonts: Montserrat: LV_FONT_MONTSERRAT_30: Enabled
+    LVGL: Fonts: Montserrat: LV_FONT_MONTSERRAT_32: Enabled
+    LVGL: Fonts: Montserrat: LV_FONT_MONTSERRAT_34: Enabled
+    LVGL: Fonts: Montserrat: LV_FONT_MONTSERRAT_36: Enabled
+    LVGL: Fonts: Montserrat: LV_FONT_MONTSERRAT_38: Enabled
+    LVGL: Fonts: Montserrat: LV_FONT_MONTSERRAT_40: Enabled
+    LVGL: Fonts: Montserrat: LV_FONT_MONTSERRAT_42: Enabled
+    LVGL: Fonts: Montserrat: LV_FONT_MONTSERRAT_44: Enabled
+    LVGL: Fonts: Montserrat: LV_FONT_MONTSERRAT_46: Enabled
+    LVGL: Fonts: Montserrat: LV_FONT_MONTSERRAT_48: Enabled
+    LVGL: Fonts: DejaVu: LV_FONT_DEJAVU_16_PERSIAN_HEBREW: Enabled
+    LVGL: Fonts: SourceHanSansSC: LV_FONT_SOURCE_HAN_SANS_SC_14_CJK: Enabled
+    LVGL: Fonts: SourceHanSansSC: LV_FONT_SOURCE_HAN_SANS_SC_16_CJK: Enabled
+    LVGL: Fonts: Unscii: LV_FONT_UNSCII_8: Enabled
+    LVGL: Fonts: Unscii: LV_FONT_UNSCII_16: Enabled
+    LVGL: Fonts: LV_FONT_DEFAULT: lv_font_montserrat_14
+    LVGL: Fonts: LV_USE_FONT_PLACEHOLDER: Enabled
+    LVGL: Fonts: LV_USE_BIDI: Disabled
+    LVGL: Fonts: LV_USE_ARABIC_PERSIAN_CHARS: Disabled
+    LVGL: Input Devices: LV_USE_IME_PINYIN: Disabled
+    LVGL: Input Devices: LV_IME_PINYIN_USE_DEFAULT_DICT: Enabled
+    LVGL: Input Devices: LV_IME_PINYIN_CAND_TEXT_NUM: 6
+    LVGL: Input Devices: LV_IME_PINYIN_USE_K9_MODE: Enabled
+    LVGL: Input Devices: LV_IME_PINYIN_K9_CAND_TEXT_NUM: 3
+    LVGL: Fonts: LV_USE_FONT_MANAGER: Disabled
+    LVGL: Fonts: LV_FONT_MANAGER_NAME_MAX_LEN: 32
+    
+  Module "LVGL Port (rm_lvgl_port)"
+    Parameter Checking: Default (BSP)
+    Provide Tick Callback: Enabled
+    
   Module "I/O Port (r_ioport)"
     Parameter Checking: Default (BSP)
     CCD Support: Not Supported
@@ -639,6 +706,11 @@ FSP Configuration
     Parameter Checking: Default (BSP)
     Color Correction: Off
     
+  Module "D/AVE 2D Port Interface (r_drw)"
+    Allow Indirect Mode: Enabled
+    Memory Allocation: Default
+    
+  Module "D/AVE 2D (r_drw)"
   HAL
     Instance "g_ioport I/O Port (r_ioport)"
       Name: g_ioport
@@ -648,247 +720,264 @@ FSP Configuration
       4th Port ELC Trigger Source: Disabled
       Pin Configuration Name: g_bsp_pin_cfg
       
-    Instance "g_display Graphics LCD (r_glcdc)"
-      General: Name: g_display
-      Interrupts: Callback Function: glcdc_callback
-      Interrupts: Line Detect Interrupt Priority: Priority 12
-      Interrupts: Underflow 1 Interrupt Priority: Priority 12
-      Interrupts: Underflow 2 Interrupt Priority: Disabled
-      Input: Graphics Layer 1: General: Enabled: Yes
-      Input: Graphics Layer 1: General: Horizontal size: 256
-      Input: Graphics Layer 1: General: Vertical size: 480
-      Input: Graphics Layer 1: General: Horizontal position: 0
-      Input: Graphics Layer 1: General: Vertical position: 0
-      Input: Graphics Layer 1: Framebuffer: Framebuffer name: fb_background
-      Input: Graphics Layer 1: Framebuffer: Number of framebuffers: 2
-      Input: Graphics Layer 1: Framebuffer: Section for framebuffer allocation: .ram_noinit
-      Input: Graphics Layer 1: General: Color format: RGB565 (16-bit)
-      Input: Graphics Layer 1: General: Line descending mode: Disabled
-      Input: Graphics Layer 1: Line Repeat: Enable: Off
-      Input: Graphics Layer 1: Line Repeat: Repeat count: 0
-      Input: Graphics Layer 1: Fading: Mode: None
-      Input: Graphics Layer 1: Fading: Speed: 0
-      Input: Graphics Layer 2: General: Enabled: No
-      Input: Graphics Layer 2: General: Horizontal size: 20
-      Input: Graphics Layer 2: General: Vertical size: 85
-      Input: Graphics Layer 2: General: Horizontal position: 0
-      Input: Graphics Layer 2: General: Vertical position: 0
-      Input: Graphics Layer 2: Framebuffer: Framebuffer name: fb_foreground
-      Input: Graphics Layer 2: Framebuffer: Number of framebuffers: 1
-      Input: Graphics Layer 2: Framebuffer: Section for framebuffer allocation: .ram_noinit
-      Input: Graphics Layer 2: General: Color format: RGB888 (32-bit)
-      Input: Graphics Layer 2: General: Line descending mode: Disabled
-      Input: Graphics Layer 2: Line Repeat: Enable: Off
-      Input: Graphics Layer 2: Line Repeat: Repeat count: 0
-      Input: Graphics Layer 2: Fading: Mode: None
-      Input: Graphics Layer 2: Fading: Speed: 0
-      Output: Timing: Horizontal total cycles: 350
-      Output: Timing: Horizontal active video cycles: 222
-      Output: Timing: Horizontal back porch cycles: 40
-      Output: Timing: Horizontal sync signal cycles: 40
-      Output: Timing: Horizontal sync signal polarity: Low active
-      Output: Timing: Vertical total lines: 496
-      Output: Timing: Vertical active video lines: 480
-      Output: Timing: Vertical back porch lines: 8
-      Output: Timing: Vertical sync signal lines: 4
-      Output: Timing: Vertical sync signal polarity: Low active
-      Output: Timing: Data Enable Signal Polarity: High active
-      Output: Timing: Sync edge: Falling edge
-      Output: Format: Color format: 16bits RGB565
-      Output: Format: Color order: RGB
-      Output: Format: Endian: Little endian
-      Output: Background: Alpha: 255
-      Output: Background: Red: 0
-      Output: Background: Green: 0
-      Output: Background: Blue: 0
-      CLUT: Enabled: No
-      CLUT: Size: 256
-      TCON: Hsync pin select: LCD_TCON1
-      TCON: Vsync pin select: LCD_TCON0
-      TCON: Data enable (DE) pin select: LCD_TCON2
-      TCON: Panel clock source: Internal clock (GLCDCLK)
-      TCON: Panel clock division ratio: 1/24
-      Color Correction: Process order: Brightness/contrast first
-      Color Correction: Brightness: Enabled: No
-      Color Correction: Brightness: Red channel: 512
-      Color Correction: Brightness: Green channel: 512
-      Color Correction: Brightness: Blue channel: 512
-      Color Correction: Contrast: Enabled: No
-      Color Correction: Contrast: Red channel gain: 128
-      Color Correction: Contrast: Green channel gain: 128
-      Color Correction: Contrast: Blue channel gain: 128
-      Color Correction: Gamma: Red: Off
-      Color Correction: Gamma: Green: Off
-      Color Correction: Gamma: Blue: Off
-      Color Correction: Gamma: Table Mode: Variable
-      Color Correction: Gamma: Tables: Red: Gain: 0: 1024
-      Color Correction: Gamma: Tables: Red: Gain: 1: 1024
-      Color Correction: Gamma: Tables: Red: Gain: 2: 1024
-      Color Correction: Gamma: Tables: Red: Gain: 3: 1024
-      Color Correction: Gamma: Tables: Red: Gain: 4: 1024
-      Color Correction: Gamma: Tables: Red: Gain: 5: 1024
-      Color Correction: Gamma: Tables: Red: Gain: 6: 1024
-      Color Correction: Gamma: Tables: Red: Gain: 7: 1024
-      Color Correction: Gamma: Tables: Red: Gain: 8: 1024
-      Color Correction: Gamma: Tables: Red: Gain: 9: 1024
-      Color Correction: Gamma: Tables: Red: Gain: 10: 1024
-      Color Correction: Gamma: Tables: Red: Gain: 11: 1024
-      Color Correction: Gamma: Tables: Red: Gain: 12: 1024
-      Color Correction: Gamma: Tables: Red: Gain: 13: 1024
-      Color Correction: Gamma: Tables: Red: Gain: 14: 1024
-      Color Correction: Gamma: Tables: Red: Gain: 15: 1024
-      Color Correction: Gamma: Tables: Red: Threshold: 1: 64
-      Color Correction: Gamma: Tables: Red: Threshold: 2: 128
-      Color Correction: Gamma: Tables: Red: Threshold: 3: 192
-      Color Correction: Gamma: Tables: Red: Threshold: 4: 256
-      Color Correction: Gamma: Tables: Red: Threshold: 5: 320
-      Color Correction: Gamma: Tables: Red: Threshold: 6: 384
-      Color Correction: Gamma: Tables: Red: Threshold: 7: 448
-      Color Correction: Gamma: Tables: Red: Threshold: 8: 512
-      Color Correction: Gamma: Tables: Red: Threshold: 9: 576
-      Color Correction: Gamma: Tables: Red: Threshold: 10: 640
-      Color Correction: Gamma: Tables: Red: Threshold: 11: 704
-      Color Correction: Gamma: Tables: Red: Threshold: 12: 768
-      Color Correction: Gamma: Tables: Red: Threshold: 13: 832
-      Color Correction: Gamma: Tables: Red: Threshold: 14: 896
-      Color Correction: Gamma: Tables: Red: Threshold: 15: 960
-      Color Correction: Gamma: Tables: Green: Gain: 0: 1024
-      Color Correction: Gamma: Tables: Green: Gain: 1: 1024
-      Color Correction: Gamma: Tables: Green: Gain: 2: 1024
-      Color Correction: Gamma: Tables: Green: Gain: 3: 1024
-      Color Correction: Gamma: Tables: Green: Gain: 4: 1024
-      Color Correction: Gamma: Tables: Green: Gain: 5: 1024
-      Color Correction: Gamma: Tables: Green: Gain: 6: 1024
-      Color Correction: Gamma: Tables: Green: Gain: 7: 1024
-      Color Correction: Gamma: Tables: Green: Gain: 8: 1024
-      Color Correction: Gamma: Tables: Green: Gain: 9: 1024
-      Color Correction: Gamma: Tables: Green: Gain: 10: 1024
-      Color Correction: Gamma: Tables: Green: Gain: 11: 1024
-      Color Correction: Gamma: Tables: Green: Gain: 12: 1024
-      Color Correction: Gamma: Tables: Green: Gain: 13: 1024
-      Color Correction: Gamma: Tables: Green: Gain: 14: 1024
-      Color Correction: Gamma: Tables: Green: Gain: 15: 1024
-      Color Correction: Gamma: Tables: Green: Threshold: 1: 64
-      Color Correction: Gamma: Tables: Green: Threshold: 2: 128
-      Color Correction: Gamma: Tables: Green: Threshold: 3: 192
-      Color Correction: Gamma: Tables: Green: Threshold: 4: 256
-      Color Correction: Gamma: Tables: Green: Threshold: 5: 320
-      Color Correction: Gamma: Tables: Green: Threshold: 6: 384
-      Color Correction: Gamma: Tables: Green: Threshold: 7: 448
-      Color Correction: Gamma: Tables: Green: Threshold: 8: 512
-      Color Correction: Gamma: Tables: Green: Threshold: 9: 576
-      Color Correction: Gamma: Tables: Green: Threshold: 10: 640
-      Color Correction: Gamma: Tables: Green: Threshold: 11: 704
-      Color Correction: Gamma: Tables: Green: Threshold: 12: 768
-      Color Correction: Gamma: Tables: Green: Threshold: 13: 832
-      Color Correction: Gamma: Tables: Green: Threshold: 14: 896
-      Color Correction: Gamma: Tables: Green: Threshold: 15: 960
-      Color Correction: Gamma: Tables: Blue: Gain: 0: 1024
-      Color Correction: Gamma: Tables: Blue: Gain: 1: 1024
-      Color Correction: Gamma: Tables: Blue: Gain: 2: 1024
-      Color Correction: Gamma: Tables: Blue: Gain: 3: 1024
-      Color Correction: Gamma: Tables: Blue: Gain: 4: 1024
-      Color Correction: Gamma: Tables: Blue: Gain: 5: 1024
-      Color Correction: Gamma: Tables: Blue: Gain: 6: 1024
-      Color Correction: Gamma: Tables: Blue: Gain: 7: 1024
-      Color Correction: Gamma: Tables: Blue: Gain: 8: 1024
-      Color Correction: Gamma: Tables: Blue: Gain: 9: 1024
-      Color Correction: Gamma: Tables: Blue: Gain: 10: 1024
-      Color Correction: Gamma: Tables: Blue: Gain: 11: 1024
-      Color Correction: Gamma: Tables: Blue: Gain: 12: 1024
-      Color Correction: Gamma: Tables: Blue: Gain: 13: 1024
-      Color Correction: Gamma: Tables: Blue: Gain: 14: 1024
-      Color Correction: Gamma: Tables: Blue: Gain: 15: 1024
-      Color Correction: Gamma: Tables: Blue: Threshold: 1: 64
-      Color Correction: Gamma: Tables: Blue: Threshold: 2: 128
-      Color Correction: Gamma: Tables: Blue: Threshold: 3: 192
-      Color Correction: Gamma: Tables: Blue: Threshold: 4: 256
-      Color Correction: Gamma: Tables: Blue: Threshold: 5: 320
-      Color Correction: Gamma: Tables: Blue: Threshold: 6: 384
-      Color Correction: Gamma: Tables: Blue: Threshold: 7: 448
-      Color Correction: Gamma: Tables: Blue: Threshold: 8: 512
-      Color Correction: Gamma: Tables: Blue: Threshold: 9: 576
-      Color Correction: Gamma: Tables: Blue: Threshold: 10: 640
-      Color Correction: Gamma: Tables: Blue: Threshold: 11: 704
-      Color Correction: Gamma: Tables: Blue: Threshold: 12: 768
-      Color Correction: Gamma: Tables: Blue: Threshold: 13: 832
-      Color Correction: Gamma: Tables: Blue: Threshold: 14: 896
-      Color Correction: Gamma: Tables: Blue: Threshold: 15: 960
-      Dithering: Enabled: No
-      Dithering: Mode: Truncate
-      Dithering: Pattern A: Pattern 11
-      Dithering: Pattern B: Pattern 11
-      Dithering: Pattern C: Pattern 11
-      Dithering: Pattern D: Pattern 11
-      
-      Instance "g_mipi_dsi0 MIPI Display (r_mipi_dsi)"
-        General: Name: g_mipi_dsi0
-        Options: LCD External Clock Hz: 0
-        Low Power: Ultra Low Power State Wakeup Period (us): 1000
-        Clock Lane: Continuous Mode: Enable
-        Data Lane: Number of Data Lanes: 1
-        Video Mode: Pixel Packet: Sync Pulse: HSE and VSE are not transmitted
-        Video Mode: Pixel Packet: Virtual Channel ID: 0
-        Video Mode: Delay Override (0 to disable): 0
-        Video Mode: Prevent LP Transition: 
-        Interrupts: dsi_seq0 Interrupt Priority: Priority 12
-        Interrupts: dsi_seq1 Interrupt Priority: Priority 12
-        Interrupts: dsi_vin1 Interrupt Priority: Priority 12
-        Interrupts: dsi_rcv Interrupt Priority: Priority 12
-        Interrupts: dsi_ferr Interrupt Priority: Priority 12
-        Interrupts: dsi_ppi Interrupt Priority: Priority 12
-        Interrupts: Receive Interrupt Enable: BTA Request End, LP-RX Host Processor Timeout, Turnaround Acknowledge Timeout, Response Packet Receive, EoTp Receive, Tearing Effect Trigger Receive, ACK Trigger Receive, External Tearing Effect Detect, Malform Error, Multi Bit ECC Error, Unexpected Packet Error, Word Count Error, CRC Error, Internal Bus Error, Receive Buffer Overflow Error, Peripheral Response Timeout Error, No Response Error, Retrun Packet Size Error, Single Bit ECC Error, Acknowledge and Error Report Receive
-        Interrupts: Fatal Error Interrupt Enable: HS TX Timeout, LP-RX Host Processor Timeout, Turnaround Acknowledge Timeout, Escape mode Entry Error, LPDT Sync Error, Control Error, LP0 Contention Error, LP1 Contention Error
-        Interrupts: Physical Lane Interrupt Enable: 
-        Interrupts: Video Mode Interrupt Enable: Video Buffer Underflow Error, Video Buffer Overflow Error
-        Interrupts: Sequence Channel 0 Interrupt Enable: All Actions Finish, All Descriptors Finish, Tx Internal Bus Error, Receive Fatal Error, Receive Fail, Receive Packet Data Fail, Receive Correctable Error Interrupt, Receive Acknowledge and Error Report Packet
-        Interrupts: Sequence Channel 1 Interrupt Enable: All Actions Finish, All Descriptors Finish, Packet Size Error, Tx Internal Bus Error, Receive Fatal Error, Receive Fail, Receive Packet Data Fail, Receive Correctable Error Interrupt, Receive Acknowledge and Error Report Packet
-        Interrupts: Callback: mipi_dsi_callback
-        Interrupts: Callback Context: NULL
-        Options: Data Scramble Enable: Disable
-        Options: EoTP Enable: Enable
-        Options: ECC Check Enable: Enable
-        Options: CRC Enable: 
-        Options: Maximum Return Packet Size: 1
-        Options: External Tearing Effect Detection Sense Select: Rising Edge
-        Options: HS-TX Timeout Count (us): 0
-        Options: LP-RX Host Processor Timeout (us): 0
-        Options: Turnaround Acknowledge Timeout (us): 0
-        Options: Peripheral Response Timeout (us): 0
-        Options: LP Write Response Timeout (us): 0
-        Options: LP Read Response Timeout (us): 0
-        Options: HS Write Response Timeout (us): 0
-        Options: HS Read Response Timeout (us): 0
+    Instance "LVGL"
+      Instance "LVGL Port (rm_lvgl_port)"
+        Name: g_rm_lvgl_port0
+        Target Display Layer: Graphics Layer 1
+        Callback Function: NULL
+        Dynamic renderer control variable: gp_dave2d_enable
         
-        Instance "g_mipi_phy0 MIPI Physical Layer (r_mipi_phy)"
-          General: Name: g_mipi_phy0
-          DSI PLL Frequency (MHz): 480.00
-          Timing: LP Clock Divider: 5
-          Timing: TINIT (ns): 600000
-          Timing: THSPREP: ns: 40
-          Timing: THSPREP: UI: 5
-          Timing: THSSETT: ns: 200
-          Timing: THSSETT: UI: 0
-          Timing: THSZERO: ns: 105
-          Timing: THSZERO: UI: 6
-          Timing: THSTRAIL: ns: 60
-          Timing: THSTRAIL: UI: 4
-          Timing: TCLKPOST: ns: 60
-          Timing: TCLKPOST: UI: 52
-          Timing: TCLKPRE: ns: 0
-          Timing: TCLKPRE: UI: 8
-          Timing: TCLKPREP: ns: 75
-          Timing: TCLKPREP: UI: 0
-          Timing: TCLKSETT: ns: 500
-          Timing: TCLKSETT: UI: 0
-          Timing: TCLKMISS: ns: 300
-          Timing: TCLKMISS: UI: 0
-          Timing: TLPX: ns: 50
-          Timing: TLPX: UI: 0
-          Timing: TCLKTRL: ns: 60
-          Timing: TCLKTRL: UI: 0
-          Timing: TCLKZERO: ns: 230
-          Timing: TCLKZERO: UI: 0
-          Timing: THSEXIT: ns: 100
-          Timing: THSEXIT: UI: 0
+        Instance "g_display Graphics LCD (r_glcdc)"
+          General: Name: g_display
+          Interrupts: Callback Function: _rm_lvgl_port_display_callback
+          Interrupts: Line Detect Interrupt Priority: Priority 12
+          Interrupts: Underflow 1 Interrupt Priority: Priority 12
+          Interrupts: Underflow 2 Interrupt Priority: Disabled
+          Input: Graphics Layer 1: General: Enabled: Yes
+          Input: Graphics Layer 1: General: Horizontal size: 256
+          Input: Graphics Layer 1: General: Vertical size: 480
+          Input: Graphics Layer 1: General: Horizontal position: 0
+          Input: Graphics Layer 1: General: Vertical position: 0
+          Input: Graphics Layer 1: Framebuffer: Framebuffer name: fb_background
+          Input: Graphics Layer 1: Framebuffer: Number of framebuffers: 2
+          Input: Graphics Layer 1: Framebuffer: Section for framebuffer allocation: .ram_noinit
+          Input: Graphics Layer 1: General: Color format: RGB565 (16-bit)
+          Input: Graphics Layer 1: General: Line descending mode: Disabled
+          Input: Graphics Layer 1: Line Repeat: Enable: Off
+          Input: Graphics Layer 1: Line Repeat: Repeat count: 0
+          Input: Graphics Layer 1: Fading: Mode: None
+          Input: Graphics Layer 1: Fading: Speed: 0
+          Input: Graphics Layer 2: General: Enabled: No
+          Input: Graphics Layer 2: General: Horizontal size: 20
+          Input: Graphics Layer 2: General: Vertical size: 85
+          Input: Graphics Layer 2: General: Horizontal position: 0
+          Input: Graphics Layer 2: General: Vertical position: 0
+          Input: Graphics Layer 2: Framebuffer: Framebuffer name: fb_foreground
+          Input: Graphics Layer 2: Framebuffer: Number of framebuffers: 1
+          Input: Graphics Layer 2: Framebuffer: Section for framebuffer allocation: .ram_noinit
+          Input: Graphics Layer 2: General: Color format: RGB888 (32-bit)
+          Input: Graphics Layer 2: General: Line descending mode: Disabled
+          Input: Graphics Layer 2: Line Repeat: Enable: Off
+          Input: Graphics Layer 2: Line Repeat: Repeat count: 0
+          Input: Graphics Layer 2: Fading: Mode: None
+          Input: Graphics Layer 2: Fading: Speed: 0
+          Output: Timing: Horizontal total cycles: 350
+          Output: Timing: Horizontal active video cycles: 222
+          Output: Timing: Horizontal back porch cycles: 40
+          Output: Timing: Horizontal sync signal cycles: 40
+          Output: Timing: Horizontal sync signal polarity: Low active
+          Output: Timing: Vertical total lines: 496
+          Output: Timing: Vertical active video lines: 480
+          Output: Timing: Vertical back porch lines: 8
+          Output: Timing: Vertical sync signal lines: 4
+          Output: Timing: Vertical sync signal polarity: Low active
+          Output: Timing: Data Enable Signal Polarity: High active
+          Output: Timing: Sync edge: Falling edge
+          Output: Format: Color format: 16bits RGB565
+          Output: Format: Color order: RGB
+          Output: Format: Endian: Little endian
+          Output: Background: Alpha: 255
+          Output: Background: Red: 0
+          Output: Background: Green: 0
+          Output: Background: Blue: 0
+          CLUT: Enabled: No
+          CLUT: Size: 256
+          TCON: Hsync pin select: LCD_TCON1
+          TCON: Vsync pin select: LCD_TCON0
+          TCON: Data enable (DE) pin select: LCD_TCON2
+          TCON: Panel clock source: Internal clock (GLCDCLK)
+          TCON: Panel clock division ratio: 1/24
+          Color Correction: Process order: Brightness/contrast first
+          Color Correction: Brightness: Enabled: No
+          Color Correction: Brightness: Red channel: 512
+          Color Correction: Brightness: Green channel: 512
+          Color Correction: Brightness: Blue channel: 512
+          Color Correction: Contrast: Enabled: No
+          Color Correction: Contrast: Red channel gain: 128
+          Color Correction: Contrast: Green channel gain: 128
+          Color Correction: Contrast: Blue channel gain: 128
+          Color Correction: Gamma: Red: Off
+          Color Correction: Gamma: Green: Off
+          Color Correction: Gamma: Blue: Off
+          Color Correction: Gamma: Table Mode: Variable
+          Color Correction: Gamma: Tables: Red: Gain: 0: 1024
+          Color Correction: Gamma: Tables: Red: Gain: 1: 1024
+          Color Correction: Gamma: Tables: Red: Gain: 2: 1024
+          Color Correction: Gamma: Tables: Red: Gain: 3: 1024
+          Color Correction: Gamma: Tables: Red: Gain: 4: 1024
+          Color Correction: Gamma: Tables: Red: Gain: 5: 1024
+          Color Correction: Gamma: Tables: Red: Gain: 6: 1024
+          Color Correction: Gamma: Tables: Red: Gain: 7: 1024
+          Color Correction: Gamma: Tables: Red: Gain: 8: 1024
+          Color Correction: Gamma: Tables: Red: Gain: 9: 1024
+          Color Correction: Gamma: Tables: Red: Gain: 10: 1024
+          Color Correction: Gamma: Tables: Red: Gain: 11: 1024
+          Color Correction: Gamma: Tables: Red: Gain: 12: 1024
+          Color Correction: Gamma: Tables: Red: Gain: 13: 1024
+          Color Correction: Gamma: Tables: Red: Gain: 14: 1024
+          Color Correction: Gamma: Tables: Red: Gain: 15: 1024
+          Color Correction: Gamma: Tables: Red: Threshold: 1: 64
+          Color Correction: Gamma: Tables: Red: Threshold: 2: 128
+          Color Correction: Gamma: Tables: Red: Threshold: 3: 192
+          Color Correction: Gamma: Tables: Red: Threshold: 4: 256
+          Color Correction: Gamma: Tables: Red: Threshold: 5: 320
+          Color Correction: Gamma: Tables: Red: Threshold: 6: 384
+          Color Correction: Gamma: Tables: Red: Threshold: 7: 448
+          Color Correction: Gamma: Tables: Red: Threshold: 8: 512
+          Color Correction: Gamma: Tables: Red: Threshold: 9: 576
+          Color Correction: Gamma: Tables: Red: Threshold: 10: 640
+          Color Correction: Gamma: Tables: Red: Threshold: 11: 704
+          Color Correction: Gamma: Tables: Red: Threshold: 12: 768
+          Color Correction: Gamma: Tables: Red: Threshold: 13: 832
+          Color Correction: Gamma: Tables: Red: Threshold: 14: 896
+          Color Correction: Gamma: Tables: Red: Threshold: 15: 960
+          Color Correction: Gamma: Tables: Green: Gain: 0: 1024
+          Color Correction: Gamma: Tables: Green: Gain: 1: 1024
+          Color Correction: Gamma: Tables: Green: Gain: 2: 1024
+          Color Correction: Gamma: Tables: Green: Gain: 3: 1024
+          Color Correction: Gamma: Tables: Green: Gain: 4: 1024
+          Color Correction: Gamma: Tables: Green: Gain: 5: 1024
+          Color Correction: Gamma: Tables: Green: Gain: 6: 1024
+          Color Correction: Gamma: Tables: Green: Gain: 7: 1024
+          Color Correction: Gamma: Tables: Green: Gain: 8: 1024
+          Color Correction: Gamma: Tables: Green: Gain: 9: 1024
+          Color Correction: Gamma: Tables: Green: Gain: 10: 1024
+          Color Correction: Gamma: Tables: Green: Gain: 11: 1024
+          Color Correction: Gamma: Tables: Green: Gain: 12: 1024
+          Color Correction: Gamma: Tables: Green: Gain: 13: 1024
+          Color Correction: Gamma: Tables: Green: Gain: 14: 1024
+          Color Correction: Gamma: Tables: Green: Gain: 15: 1024
+          Color Correction: Gamma: Tables: Green: Threshold: 1: 64
+          Color Correction: Gamma: Tables: Green: Threshold: 2: 128
+          Color Correction: Gamma: Tables: Green: Threshold: 3: 192
+          Color Correction: Gamma: Tables: Green: Threshold: 4: 256
+          Color Correction: Gamma: Tables: Green: Threshold: 5: 320
+          Color Correction: Gamma: Tables: Green: Threshold: 6: 384
+          Color Correction: Gamma: Tables: Green: Threshold: 7: 448
+          Color Correction: Gamma: Tables: Green: Threshold: 8: 512
+          Color Correction: Gamma: Tables: Green: Threshold: 9: 576
+          Color Correction: Gamma: Tables: Green: Threshold: 10: 640
+          Color Correction: Gamma: Tables: Green: Threshold: 11: 704
+          Color Correction: Gamma: Tables: Green: Threshold: 12: 768
+          Color Correction: Gamma: Tables: Green: Threshold: 13: 832
+          Color Correction: Gamma: Tables: Green: Threshold: 14: 896
+          Color Correction: Gamma: Tables: Green: Threshold: 15: 960
+          Color Correction: Gamma: Tables: Blue: Gain: 0: 1024
+          Color Correction: Gamma: Tables: Blue: Gain: 1: 1024
+          Color Correction: Gamma: Tables: Blue: Gain: 2: 1024
+          Color Correction: Gamma: Tables: Blue: Gain: 3: 1024
+          Color Correction: Gamma: Tables: Blue: Gain: 4: 1024
+          Color Correction: Gamma: Tables: Blue: Gain: 5: 1024
+          Color Correction: Gamma: Tables: Blue: Gain: 6: 1024
+          Color Correction: Gamma: Tables: Blue: Gain: 7: 1024
+          Color Correction: Gamma: Tables: Blue: Gain: 8: 1024
+          Color Correction: Gamma: Tables: Blue: Gain: 9: 1024
+          Color Correction: Gamma: Tables: Blue: Gain: 10: 1024
+          Color Correction: Gamma: Tables: Blue: Gain: 11: 1024
+          Color Correction: Gamma: Tables: Blue: Gain: 12: 1024
+          Color Correction: Gamma: Tables: Blue: Gain: 13: 1024
+          Color Correction: Gamma: Tables: Blue: Gain: 14: 1024
+          Color Correction: Gamma: Tables: Blue: Gain: 15: 1024
+          Color Correction: Gamma: Tables: Blue: Threshold: 1: 64
+          Color Correction: Gamma: Tables: Blue: Threshold: 2: 128
+          Color Correction: Gamma: Tables: Blue: Threshold: 3: 192
+          Color Correction: Gamma: Tables: Blue: Threshold: 4: 256
+          Color Correction: Gamma: Tables: Blue: Threshold: 5: 320
+          Color Correction: Gamma: Tables: Blue: Threshold: 6: 384
+          Color Correction: Gamma: Tables: Blue: Threshold: 7: 448
+          Color Correction: Gamma: Tables: Blue: Threshold: 8: 512
+          Color Correction: Gamma: Tables: Blue: Threshold: 9: 576
+          Color Correction: Gamma: Tables: Blue: Threshold: 10: 640
+          Color Correction: Gamma: Tables: Blue: Threshold: 11: 704
+          Color Correction: Gamma: Tables: Blue: Threshold: 12: 768
+          Color Correction: Gamma: Tables: Blue: Threshold: 13: 832
+          Color Correction: Gamma: Tables: Blue: Threshold: 14: 896
+          Color Correction: Gamma: Tables: Blue: Threshold: 15: 960
+          Dithering: Enabled: No
+          Dithering: Mode: Truncate
+          Dithering: Pattern A: Pattern 11
+          Dithering: Pattern B: Pattern 11
+          Dithering: Pattern C: Pattern 11
+          Dithering: Pattern D: Pattern 11
           
+          Instance "g_mipi_dsi0 MIPI Display (r_mipi_dsi)"
+            General: Name: g_mipi_dsi0
+            Options: LCD External Clock Hz: 0
+            Low Power: Ultra Low Power State Wakeup Period (us): 1000
+            Clock Lane: Continuous Mode: Enable
+            Data Lane: Number of Data Lanes: 1
+            Video Mode: Pixel Packet: Sync Pulse: HSE and VSE are not transmitted
+            Video Mode: Pixel Packet: Virtual Channel ID: 0
+            Video Mode: Delay Override (0 to disable): 0
+            Video Mode: Prevent LP Transition: 
+            Interrupts: dsi_seq0 Interrupt Priority: Priority 12
+            Interrupts: dsi_seq1 Interrupt Priority: Priority 12
+            Interrupts: dsi_vin1 Interrupt Priority: Priority 12
+            Interrupts: dsi_rcv Interrupt Priority: Priority 12
+            Interrupts: dsi_ferr Interrupt Priority: Priority 12
+            Interrupts: dsi_ppi Interrupt Priority: Priority 12
+            Interrupts: Receive Interrupt Enable: BTA Request End, LP-RX Host Processor Timeout, Turnaround Acknowledge Timeout, Response Packet Receive, EoTp Receive, Tearing Effect Trigger Receive, ACK Trigger Receive, External Tearing Effect Detect, Malform Error, Multi Bit ECC Error, Unexpected Packet Error, Word Count Error, CRC Error, Internal Bus Error, Receive Buffer Overflow Error, Peripheral Response Timeout Error, No Response Error, Retrun Packet Size Error, Single Bit ECC Error, Acknowledge and Error Report Receive
+            Interrupts: Fatal Error Interrupt Enable: HS TX Timeout, LP-RX Host Processor Timeout, Turnaround Acknowledge Timeout, Escape mode Entry Error, LPDT Sync Error, Control Error, LP0 Contention Error, LP1 Contention Error
+            Interrupts: Physical Lane Interrupt Enable: 
+            Interrupts: Video Mode Interrupt Enable: Video Buffer Underflow Error, Video Buffer Overflow Error
+            Interrupts: Sequence Channel 0 Interrupt Enable: All Actions Finish, All Descriptors Finish, Tx Internal Bus Error, Receive Fatal Error, Receive Fail, Receive Packet Data Fail, Receive Correctable Error Interrupt, Receive Acknowledge and Error Report Packet
+            Interrupts: Sequence Channel 1 Interrupt Enable: All Actions Finish, All Descriptors Finish, Packet Size Error, Tx Internal Bus Error, Receive Fatal Error, Receive Fail, Receive Packet Data Fail, Receive Correctable Error Interrupt, Receive Acknowledge and Error Report Packet
+            Interrupts: Callback: mipi_dsi_callback
+            Interrupts: Callback Context: NULL
+            Options: Data Scramble Enable: Disable
+            Options: EoTP Enable: Enable
+            Options: ECC Check Enable: Enable
+            Options: CRC Enable: 
+            Options: Maximum Return Packet Size: 1
+            Options: External Tearing Effect Detection Sense Select: Rising Edge
+            Options: HS-TX Timeout Count (us): 0
+            Options: LP-RX Host Processor Timeout (us): 0
+            Options: Turnaround Acknowledge Timeout (us): 0
+            Options: Peripheral Response Timeout (us): 0
+            Options: LP Write Response Timeout (us): 0
+            Options: LP Read Response Timeout (us): 0
+            Options: HS Write Response Timeout (us): 0
+            Options: HS Read Response Timeout (us): 0
+            
+            Instance "g_mipi_phy0 MIPI Physical Layer (r_mipi_phy)"
+              General: Name: g_mipi_phy0
+              DSI PLL Frequency (MHz): 480.00
+              Timing: LP Clock Divider: 5
+              Timing: TINIT (ns): 600000
+              Timing: THSPREP: ns: 40
+              Timing: THSPREP: UI: 5
+              Timing: THSSETT: ns: 200
+              Timing: THSSETT: UI: 0
+              Timing: THSZERO: ns: 105
+              Timing: THSZERO: UI: 6
+              Timing: THSTRAIL: ns: 60
+              Timing: THSTRAIL: UI: 4
+              Timing: TCLKPOST: ns: 60
+              Timing: TCLKPOST: UI: 52
+              Timing: TCLKPRE: ns: 0
+              Timing: TCLKPRE: UI: 8
+              Timing: TCLKPREP: ns: 75
+              Timing: TCLKPREP: UI: 0
+              Timing: TCLKSETT: ns: 500
+              Timing: TCLKSETT: UI: 0
+              Timing: TCLKMISS: ns: 300
+              Timing: TCLKMISS: UI: 0
+              Timing: TLPX: ns: 50
+              Timing: TLPX: UI: 0
+              Timing: TCLKTRL: ns: 60
+              Timing: TCLKTRL: UI: 0
+              Timing: TCLKZERO: ns: 230
+              Timing: TCLKZERO: UI: 0
+              Timing: THSEXIT: ns: 100
+              Timing: THSEXIT: UI: 0
+              
+        Instance "D/AVE 2D Port Interface (r_drw)"
+          D2 Device Handle Name: d2_handle0
+          DRW Interrupt Priority: Priority 2
+          
+          Instance "D/AVE 2D (r_drw)"
+    Instance "D/AVE 2D Port Interface (r_drw)"
+      D2 Device Handle Name: d2_handle0
+      DRW Interrupt Priority: Priority 2
+      
+      Instance "D/AVE 2D (r_drw)"

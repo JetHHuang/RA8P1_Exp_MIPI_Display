@@ -3,13 +3,21 @@
 #define COMMON_DATA_H_
 #include <stdint.h>
 #include "bsp_api.h"
+#include "dave_driver.h"
 #include "r_mipi_dsi.h"
 #include "r_mipi_dsi_api.h"
 #include "r_glcdc.h"
 #include "r_display_api.h"
+#include "lv_init.h"
+#include "lv_timer.h"
+#include "rm_lvgl_port.h"
 #include "r_ioport.h"
 #include "bsp_pin_cfg.h"
 FSP_HEADER
+#if DRW_CFG_CUSTOM_MALLOC
+void * d1_malloc(size_t size);
+void d1_free(void * ptr);
+#endif
 /* MIPI PHY on MIPI PHY Instance. */
 
 extern const mipi_phy_instance_t g_mipi_phy0;
@@ -53,8 +61,8 @@ extern const display_cfg_t g_display_cfg;
             extern display_clut_cfg_t g_display_clut_cfg_glcdc;
             #endif
 
-#ifndef glcdc_callback
-void glcdc_callback(display_callback_args_t *p_args);
+#ifndef _rm_lvgl_port_display_callback
+void _rm_lvgl_port_display_callback(display_callback_args_t *p_args);
 #endif
 
 #define DISPLAY_IN_FORMAT_16BITS_RGB565_0
@@ -96,6 +104,26 @@ void glcdc_callback(display_callback_args_t *p_args);
 #if GLCDC_CFG_LAYER_2_ENABLE
             extern uint8_t fb_foreground[1][DISPLAY_BUFFER_STRIDE_BYTES_INPUT1 * DISPLAY_VSIZE_INPUT1];
             #endif
+#if (1 == 1)
+#define LVGL_DISPLAY_HSIZE_INPUT                (DISPLAY_HSIZE_INPUT0)
+#define LVGL_DISPLAY_VSIZE_INPUT                (DISPLAY_VSIZE_INPUT0)
+#define LVGL_DISPLAY_BUFFER_STRIDE_BYTES_INPUT  (DISPLAY_BUFFER_STRIDE_BYTES_INPUT0)
+#define LVGL_DISPLAY_BUFFER_STRIDE_PIXELS_INPUT (DISPLAY_BUFFER_STRIDE_PIXELS_INPUT0)
+#else
+                #define LVGL_DISPLAY_HSIZE_INPUT                (DISPLAY_HSIZE_INPUT1)
+                #define LVGL_DISPLAY_VSIZE_INPUT                (DISPLAY_VSIZE_INPUT1)
+                #define LVGL_DISPLAY_BUFFER_STRIDE_BYTES_INPUT  (DISPLAY_BUFFER_STRIDE_BYTES_INPUT1)
+                #define LVGL_DISPLAY_BUFFER_STRIDE_PIXELS_INPUT (DISPLAY_BUFFER_STRIDE_PIXELS_INPUT1)
+            #endif
+
+#ifndef NULL
+extern void NULL(rm_lvgl_port_callback_args_t *p_arg);
+#endif
+
+/* Display callback prototype for LVGL */
+extern void _rm_lvgl_port_display_callback(display_callback_args_t *p_args);
+
+extern void *gp_dave2d_enable;
 #define IOPORT_CFG_NAME g_bsp_pin_cfg
 #define IOPORT_CFG_OPEN R_IOPORT_Open
 #define IOPORT_CFG_CTRL g_ioport_ctrl

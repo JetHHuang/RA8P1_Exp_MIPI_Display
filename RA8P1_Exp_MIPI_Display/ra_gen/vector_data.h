@@ -6,7 +6,7 @@
         #endif
 /* Number of interrupts allocated */
 #ifndef VECTOR_DATA_IRQ_COUNT
-#define VECTOR_DATA_IRQ_COUNT    (8)
+#define VECTOR_DATA_IRQ_COUNT    (9)
 #endif
 /* ISR prototypes */
 void glcdc_line_detect_isr(void);
@@ -17,6 +17,7 @@ void mipi_dsi_vin1_isr(void);
 void mipi_dsi_rcv_isr(void);
 void mipi_dsi_ferr_isr(void);
 void mipi_dsi_ppi_isr(void);
+void drw_int_isr(void);
 
 /* Vector table allocations */
 #define VECTOR_NUMBER_GLCDC_LINE_DETECT ((IRQn_Type) 0) /* GLCDC LINE DETECT (Specified line) */
@@ -35,8 +36,10 @@ void mipi_dsi_ppi_isr(void);
 #define MIPIDSI_FERR_IRQn          ((IRQn_Type) 6) /* MIPIDSI FERR (DSI fatal error interrupt) */
 #define VECTOR_NUMBER_MIPIDSI_PPI ((IRQn_Type) 7) /* MIPIDSI PPI (DSI D-PHY PPI interrupt) */
 #define MIPIDSI_PPI_IRQn          ((IRQn_Type) 7) /* MIPIDSI PPI (DSI D-PHY PPI interrupt) */
+#define VECTOR_NUMBER_DRW_INT ((IRQn_Type) 8) /* DRW INT (DRW interrupt) */
+#define DRW_INT_IRQn          ((IRQn_Type) 8) /* DRW INT (DRW interrupt) */
 /* The number of entries required for the ICU vector table. */
-#define BSP_ICU_VECTOR_NUM_ENTRIES (8)
+#define BSP_ICU_VECTOR_NUM_ENTRIES (9)
 
 #ifdef __cplusplus
         }

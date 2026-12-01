@@ -1,5 +1,7 @@
 /* generated common source file - do not edit */
 #include "common_data.h"
+const uint8_t DRW_INT_IPL = (2);
+d2_device *d2_handle0;
 /* MIPI PHY Macros */
 #define MIPI_PHY_CLKSTPT   ((uint16_t)1279.8333333333333)
 #define MIPI_PHY_CLKBFHT   ((uint8_t)7 + 1)
@@ -343,7 +345,7 @@ const display_cfg_t g_display_cfg =
                     .dithering_on = false },
 
           /** Display device callback function pointer */
-          .p_callback = glcdc_callback,
+          .p_callback = _rm_lvgl_port_display_callback,
           .p_context = NULL,
 
           /** Display device extended configuration */
@@ -433,6 +435,45 @@ const display_cfg_t g_display_cfg =
 /* Instance structure to use this module. */
 const display_instance_t g_display =
 { .p_ctrl = &g_display_ctrl, .p_cfg = (display_cfg_t*) &g_display_cfg, .p_api = (display_api_t*) &g_display_on_glcdc };
+/* Display Driver Frame Buffer 0 Configuration */
+#if (1 == 1) /* Inherit Frame Buffer Name from Graphics Screen 1 */
+#define LVGL_FRAMEBUFFER_0 (&fb_background[0]) /* Always array[0] is used */
+#else /* Inherit Frame Buffer Name from Graphics Screen 2 */
+             #define LVGL_FRAMEBUFFER_0 (&fb_foreground[0]) /* Always array[0] is used */
+            #endif
+
+/* Display Driver Frame Buffer 1 Configuration */
+#if (1 == 1) /* Inherit Frame Buffer Name from Graphics Screen 1 */
+#if (2 > 1) /* Multiple frame buffers are used for Graphics Screen 1 */
+#define LVGL_FRAMEBUFFER_1 (&fb_background[1]) /* Always array[1] is used */
+#else /* Single Frame Buffer is used for Graphics Screen 1 */
+              #define LVGL_FRAMEBUFFER_1 (NULL)
+             #endif
+#else /* Inherit Frame Buffer Name from Graphics Screen 2 */
+             #if (1 > 1) /* Multiple frame buffers are used for Graphics Screen 2 */
+              #define LVGL_FRAMEBUFFER_1 (&fb_foreground[1]) /* Always array[1] is used */
+             #else /* Single Frame Buffer is used for Graphics Screen 2 */
+              #define LVGL_FRAMEBUFFER_1 (NULL)
+             #endif
+            #endif
+
+/** LVGL Port module control block instance */
+rm_lvgl_port_instance_ctrl_t g_lvgl_port_ctrl;
+
+/** LVGL Port module configuration */
+const rm_lvgl_port_cfg_t g_lvgl_port_cfg =
+{ .p_display_instance = (display_instance_t*) &g_display,
+#if (1 == 1)
+  .inherit_frame_layer = DISPLAY_FRAME_LAYER_1,
+#else
+	            .inherit_frame_layer = DISPLAY_FRAME_LAYER_2,
+            #endif
+  .p_framebuffer_0 = LVGL_FRAMEBUFFER_0,
+  .p_framebuffer_1 = LVGL_FRAMEBUFFER_1, .p_callback = NULL, };
+
+/* LVGL Dave2D control */
+extern lv_subject_t dave2d_enable;
+void *gp_dave2d_enable = &dave2d_enable;
 ioport_instance_ctrl_t g_ioport_ctrl;
 const ioport_instance_t g_ioport =
 { .p_api = &g_ioport_on_ioport, .p_ctrl = &g_ioport_ctrl, .p_cfg = &g_bsp_pin_cfg, };

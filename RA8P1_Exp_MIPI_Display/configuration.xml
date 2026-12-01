@@ -282,8 +282,8 @@
       <property id="config.bsp.option_setting_otp.zhuk.zhuken3" value="config.bsp.option_setting_otp.zhuk.zhuken3.disabled"/>
     </config>
     <config id="config.bsp.ra">
-      <property id="config.bsp.common.main" value="0x400"/>
-      <property id="config.bsp.common.heap" value="0"/>
+      <property id="config.bsp.common.main" value="0x10000"/>
+      <property id="config.bsp.common.heap" value="0x10000"/>
       <property id="config.bsp.common.bootloader.xip_enable" value="config.bsp.common.bootloader.xip_enable.disabled"/>
       <property id="config.bsp.common.vcc" value="3300"/>
       <property id="config.bsp.common.checking" value="config.bsp.common.checking.disabled"/>
@@ -457,11 +457,34 @@
       <description>MIPI PHY Host</description>
       <originalPack>Renesas.RA.6.6.0.pack</originalPack>
     </component>
+    <component apiversion="" class="GUI" condition="" group="all" subgroup="lvgl" variant="" vendor="LVGL" version="9.5.0+renesas.1.fsp.6.6.0">
+      <description>LVGL</description>
+      <originalPack>LVGL.lvgl.9.5.0+renesas.1.fsp.6.6.0.pack</originalPack>
+    </component>
+    <component apiversion="" class="Middleware" condition="" group="all" subgroup="rm_lvgl_port" variant="" vendor="Renesas" version="6.6.0">
+      <description>LVGL Port</description>
+      <originalPack>Renesas.RA.6.6.0.pack</originalPack>
+    </component>
+    <component apiversion="" class="HAL Drivers" condition="" group="all" subgroup="r_drw" variant="" vendor="Renesas" version="6.6.0">
+      <description>TES D/AVE 2D Port</description>
+      <originalPack>Renesas.RA.6.6.0.pack</originalPack>
+    </component>
+    <component apiversion="" class="TES" condition="" group="all" subgroup="dave2d" variant="" vendor="Renesas" version="3.8.0+fsp.6.6.0">
+      <description>TES DAVE 2D Drawing Engine</description>
+      <originalPack>TES.Dave2D.3.8.0+fsp.6.6.0.pack</originalPack>
+    </component>
   </raComponentSelection>
   <raElcConfiguration/>
   <raIcuConfiguration/>
   <raLinkMapConfiguration/>
   <raModuleConfiguration>
+    <module id="module.lvgl.lvgl.0"/>
+    <module id="module.middleware.rm_lvgl_port.0">
+      <property id="module.middleware.rm_lvgl_port.name" value="g_rm_lvgl_port0"/>
+      <property id="module.middleware.rm_lvgl_port.display_cfg_inheritance" value="module.middleware.rm_lvgl_port.display_cfg_inheritance.layer1"/>
+      <property id="module.middleware.rm_lvgl_port.p_callback" value="NULL"/>
+      <property id="module.middleware.rm_lvgl_port.p_gpu_control" value="gp_dave2d_enable"/>
+    </module>
     <module id="module.driver.ioport_on_ioport.0">
       <property id="module.driver.ioport.name" value="g_ioport"/>
       <property id="module.driver.ioport.elc_trigger_ioport1" value="_disabled"/>
@@ -714,12 +737,27 @@
       <property id="module.driver.display.dithering_pattern_C" value="module.driver.display.dithering_pattern_C.dithering_pattern_11"/>
       <property id="module.driver.display.dithering_pattern_D" value="module.driver.display.dithering_pattern_D.dithering_pattern_11"/>
     </module>
+    <module id="module.driver.drw.1120178833">
+      <property id="module.driver.drw.handle_name" value="d2_handle0"/>
+      <property id="module.driver.drw.int_ipl" value="board.icu.common.irq.priority2"/>
+    </module>
+    <module id="module.driver.tes.dave2d.901162022"/>
     <context id="_hal.0">
       <stack module="module.driver.ioport_on_ioport.0"/>
-      <stack module="module.driver.display_on_glcdc.564592352">
-        <stack module="module.driver.mipi_dsi.975209795" requires="module.driver.display_on_glcdc.requires.dsi">
-          <stack module="module.driver.mipi_phy.1121163461" requires="module.driver.mipi_dsi.requires.mipi_phy"/>
+      <stack module="module.lvgl.lvgl.0">
+        <stack module="module.middleware.rm_lvgl_port.0" requires="module.lvgl.lvgl.requires.rm_lvgl_port">
+          <stack module="module.driver.display_on_glcdc.564592352" requires="module.middleware.rm_lvgl_port.requires.display">
+            <stack module="module.driver.mipi_dsi.975209795" requires="module.driver.display_on_glcdc.requires.dsi">
+              <stack module="module.driver.mipi_phy.1121163461" requires="module.driver.mipi_dsi.requires.mipi_phy"/>
+            </stack>
+          </stack>
+          <stack module="module.driver.drw.1120178833" requires="module.middleware.rm_lvgl_port.requires.dave2d_port">
+            <stack module="module.driver.tes.dave2d.901162022" requires="module.driver.drw.requires.dave2d_driver"/>
+          </stack>
         </stack>
+      </stack>
+      <stack module="module.driver.drw.1120178833">
+        <stack module="module.driver.tes.dave2d.901162022" requires="module.driver.drw.requires.dave2d_driver"/>
       </stack>
     </context>
     <config id="config.driver.glcdc">
@@ -729,6 +767,77 @@
     <config id="config.driver.ioport">
       <property id="config.driver.ioport.checking" value="config.driver.ioport.checking.system"/>
       <property id="config.driver.ioport.ccd_support_enable" value="config.driver.ioport.ccd_support_enable.disabled"/>
+    </config>
+    <config id="config.lvgl.lvgl">
+      <property id="config.lvgl.lvgl.custom_lv_conf" value="lv_conf_user.h"/>
+      <property id="config.lvgl.lvgl.lv_color_depth" value="16"/>
+      <property id="config.lvgl.lvgl.lv_mem_size" value="0x10000"/>
+      <property id="config.lvgl.lvgl.lv_draw_layer_simple_buf_size" value="0x6000"/>
+      <property id="config.lvgl.lvgl.lv_draw_layer_max_memory" value="0"/>
+      <property id="config.lvgl.lvgl.lv_draw_thread_stack_size" value="0x2000"/>
+      <property id="config.lvgl.lvgl.lv_use_os" value="config.lvgl.lvgl.lv_use_os.lv_os_none"/>
+      <property id="config.lvgl.lvgl.lv_draw_thread_prio" value="config.lvgl.lvgl.lv_draw_thread_prio.lv_thread_prio_high"/>
+      <property id="config.lvgl.lvgl.lv_draw_sw_support_rgb565" value="config.lvgl.lvgl.lv_draw_sw_support_rgb565.enable"/>
+      <property id="config.lvgl.lvgl.lv_draw_sw_support_rgb565_swapped" value="config.lvgl.lvgl.lv_draw_sw_support_rgb565_swapped.enable"/>
+      <property id="config.lvgl.lvgl.lv_draw_sw_support_rgb565a8" value="config.lvgl.lvgl.lv_draw_sw_support_rgb565a8.enable"/>
+      <property id="config.lvgl.lvgl.lv_draw_sw_support_rgb888" value="config.lvgl.lvgl.lv_draw_sw_support_rgb888.enable"/>
+      <property id="config.lvgl.lvgl.lv_draw_sw_support_xrgb8888" value="config.lvgl.lvgl.lv_draw_sw_support_xrgb8888.enable"/>
+      <property id="config.lvgl.lvgl.lv_draw_sw_support_argb8888" value="config.lvgl.lvgl.lv_draw_sw_support_argb8888.enable"/>
+      <property id="config.lvgl.lvgl.lv_draw_sw_support_argb8888_premultiplied" value="config.lvgl.lvgl.lv_draw_sw_support_argb8888_premultiplied.enable"/>
+      <property id="config.lvgl.lvgl.lv_draw_sw_support_l8" value="config.lvgl.lvgl.lv_draw_sw_support_l8.enable"/>
+      <property id="config.lvgl.lvgl.lv_draw_sw_support_al88" value="config.lvgl.lvgl.lv_draw_sw_support_al88.enable"/>
+      <property id="config.lvgl.lvgl.lv_draw_sw_support_a8" value="config.lvgl.lvgl.lv_draw_sw_support_a8.enable"/>
+      <property id="config.lvgl.lvgl.lv_draw_sw_support_i1" value="config.lvgl.lvgl.lv_draw_sw_support_i1.enable"/>
+      <property id="config.lvgl.lvgl.lv_use_draw_dave2d" value="config.lvgl.lvgl.lv_use_draw_dave2d.enable"/>
+      <property id="config.lvgl.lvgl.lv_assert_handler_include" value="&lt;stdint.h&gt;"/>
+      <property id="config.lvgl.lvgl.lv_assert_handler" value=""/>
+      <property id="config.lvgl.lvgl.lv_use_obj_name" value="config.lvgl.lvgl.lv_use_obj_name.enable"/>
+      <property id="config.lvgl.lvgl.lv_use_gesture_recognition" value="config.lvgl.lvgl.lv_use_gesture_recognition.disable"/>
+      <property id="config.lvgl.lvgl.lv_font_montserrat_8" value="config.lvgl.lvgl.lv_font_montserrat_8.enable"/>
+      <property id="config.lvgl.lvgl.lv_font_montserrat_10" value="config.lvgl.lvgl.lv_font_montserrat_10.enable"/>
+      <property id="config.lvgl.lvgl.lv_font_montserrat_12" value="config.lvgl.lvgl.lv_font_montserrat_12.enable"/>
+      <property id="config.lvgl.lvgl.lv_font_montserrat_14" value="config.lvgl.lvgl.lv_font_montserrat_14.enable"/>
+      <property id="config.lvgl.lvgl.lv_font_montserrat_16" value="config.lvgl.lvgl.lv_font_montserrat_16.enable"/>
+      <property id="config.lvgl.lvgl.lv_font_montserrat_18" value="config.lvgl.lvgl.lv_font_montserrat_18.enable"/>
+      <property id="config.lvgl.lvgl.lv_font_montserrat_20" value="config.lvgl.lvgl.lv_font_montserrat_20.enable"/>
+      <property id="config.lvgl.lvgl.lv_font_montserrat_22" value="config.lvgl.lvgl.lv_font_montserrat_22.enable"/>
+      <property id="config.lvgl.lvgl.lv_font_montserrat_24" value="config.lvgl.lvgl.lv_font_montserrat_24.enable"/>
+      <property id="config.lvgl.lvgl.lv_font_montserrat_26" value="config.lvgl.lvgl.lv_font_montserrat_26.enable"/>
+      <property id="config.lvgl.lvgl.lv_font_montserrat_28" value="config.lvgl.lvgl.lv_font_montserrat_28.enable"/>
+      <property id="config.lvgl.lvgl.lv_font_montserrat_30" value="config.lvgl.lvgl.lv_font_montserrat_30.enable"/>
+      <property id="config.lvgl.lvgl.lv_font_montserrat_32" value="config.lvgl.lvgl.lv_font_montserrat_32.enable"/>
+      <property id="config.lvgl.lvgl.lv_font_montserrat_34" value="config.lvgl.lvgl.lv_font_montserrat_34.enable"/>
+      <property id="config.lvgl.lvgl.lv_font_montserrat_36" value="config.lvgl.lvgl.lv_font_montserrat_36.enable"/>
+      <property id="config.lvgl.lvgl.lv_font_montserrat_38" value="config.lvgl.lvgl.lv_font_montserrat_38.enable"/>
+      <property id="config.lvgl.lvgl.lv_font_montserrat_40" value="config.lvgl.lvgl.lv_font_montserrat_40.enable"/>
+      <property id="config.lvgl.lvgl.lv_font_montserrat_42" value="config.lvgl.lvgl.lv_font_montserrat_42.enable"/>
+      <property id="config.lvgl.lvgl.lv_font_montserrat_44" value="config.lvgl.lvgl.lv_font_montserrat_44.enable"/>
+      <property id="config.lvgl.lvgl.lv_font_montserrat_46" value="config.lvgl.lvgl.lv_font_montserrat_46.enable"/>
+      <property id="config.lvgl.lvgl.lv_font_montserrat_48" value="config.lvgl.lvgl.lv_font_montserrat_48.enable"/>
+      <property id="config.lvgl.lvgl.lv_font_dejavu_16_persian_hebrew" value="config.lvgl.lvgl.lv_font_dejavu_16_persian_hebrew.enable"/>
+      <property id="config.lvgl.lvgl.lv_font_source_han_sans_sc_14_cjk" value="config.lvgl.lvgl.lv_font_source_han_sans_sc_14_cjk.enable"/>
+      <property id="config.lvgl.lvgl.lv_font_source_han_sans_sc_16_cjk" value="config.lvgl.lvgl.lv_font_source_han_sans_sc_16_cjk.enable"/>
+      <property id="config.lvgl.lvgl.lv_font_unscii_8" value="config.lvgl.lvgl.lv_font_unscii_8.enable"/>
+      <property id="config.lvgl.lvgl.lv_font_unscii_16" value="config.lvgl.lvgl.lv_font_unscii_16.enable"/>
+      <property id="config.lvgl.lvgl.lv_font_default" value="lv_font_montserrat_14"/>
+      <property id="config.lvgl.lvgl.lv_use_font_placeholder" value="config.lvgl.lvgl.lv_use_font_placeholder.enable"/>
+      <property id="config.lvgl.lvgl.lv_use_bidi" value="config.lvgl.lvgl.lv_use_bidi.disable"/>
+      <property id="config.lvgl.lvgl.lv_use_arabic_persian_chars" value="config.lvgl.lvgl.lv_use_arabic_persian_chars.disable"/>
+      <property id="config.lvgl.lvgl.lv_use_ime_pinyin" value="config.lvgl.lvgl.lv_use_ime_pinyin.disable"/>
+      <property id="config.lvgl.lvgl.lv_ime_pinyin_use_default_dict" value="config.lvgl.lvgl.lv_ime_pinyin_use_default_dict.enable"/>
+      <property id="config.lvgl.lvgl.lv_ime_pinyin_cand_text_num" value="6"/>
+      <property id="config.lvgl.lvgl.lv_ime_pinyin_use_k9_mode" value="config.lvgl.lvgl.lv_ime_pinyin_use_k9_mode.enable"/>
+      <property id="config.lvgl.lvgl.lv_ime_pinyin_k9_cand_text_num" value="3"/>
+      <property id="config.lvgl.lvgl.lv_use_font_manager" value="config.lvgl.lvgl.lv_use_font_manager.disable"/>
+      <property id="config.lvgl.lvgl.lv_font_manager_name_max_len" value="32"/>
+    </config>
+    <config id="config.middleware.rm_lvgl_port">
+      <property id="config.middleware.rm_lvgl_port.param_checking_enable" value="config.middleware.rm_lvgl_port.param_checking_enable.bsp"/>
+      <property id="config.middleware.rm_lvgl_port.provide_tick_callback" value="config.middleware.rm_lvgl_port.provide_tick_callback.enabled"/>
+    </config>
+    <config id="config.driver.drw">
+      <property id="config.driver.drw.indirect" value="config.driver.drw.indirect.on"/>
+      <property id="config.driver.drw.malloc" value="config.driver.drw.malloc.default"/>
     </config>
     <config id="config.driver.mipi_dsi">
       <property id="config.driver.mipi_dsi.param_checking_enable" value="config.driver.mipi_dsi.param_checking_enable.bsp"/>
